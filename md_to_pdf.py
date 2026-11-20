@@ -158,6 +158,6 @@ full_html = f"""<!DOCTYPE html>
 
 print(f"Converting {INPUT} to PDF...")
 from weasyprint import HTML
-HTML(string=full_html).write_pdf(OUTPUT)
+HTML(string=full_html, base_url=os.path.dirname(os.path.abspath(INPUT))).write_pdf(OUTPUT)  # base_url: resolve relative image links next to the .md
 file_size = os.path.getsize(OUTPUT)
 print(f"PDF written to {OUTPUT} ({file_size / 1024:.0f} KB)")
