@@ -1,0 +1,10 @@
+{
+ "factors": {
+  "NVDA": {
+   "factor": 0.832,
+   "note": "2030 values cut 20% for the CEO exit and investigation, then raised 4% for the Nov 17 report (0.80 x 1.04)."
+  }
+ },
+ "changes": [],
+ "upcoming": []
+}

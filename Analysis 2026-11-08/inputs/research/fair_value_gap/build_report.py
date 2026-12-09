@@ -1,17 +1,22 @@
 """Draw the fair-value charts as SVG and write the Markdown report.
 
 Usage (from this folder):
-    python build_report.py fair_value_2026-11-20.json "../../../Deployment Strategy/Fair Value Gap 2026-11-20.md"
+    python build_report.py fair_value_2026-11-30.json "../../../Deployment Strategy/Fair Value Gap 2026-11-30.md" [--prev fair_value_2026-11-20.json]
 
-Reads the rows written by fairvalue_rows.py. Writes fair_value_gap_focus.svg and
-fair_value_gap_all.svg next to this script, and the report at the given path, with
-image links relative to the report.
+Reads the rows written by fairvalue_rows.py. Writes fair_value_gap_focus_<date>.svg and
+fair_value_gap_all_<date>.svg next to this script, and the report at the given path, with
+image links relative to the report. With --prev, adds a "What changed since" section that
+compares against an earlier run.
 """
 import sys, os, json, datetime as dt
 
 data_path, report_path = sys.argv[1], sys.argv[2]
+prev_path = sys.argv[sys.argv.index("--prev") + 1] if "--prev" in sys.argv else None
 here = os.path.dirname(os.path.abspath(__file__))
-rows = json.load(open(data_path, encoding="utf-8"))["rows"]
+data = json.load(open(data_path, encoding="utf-8"))
+rows = data["rows"]
+adj = data.get("adjustments", {"factors": {}, "changes": [], "upcoming": []})
+prev = {r["ticker"]: r for r in json.load(open(prev_path, encoding="utf-8"))["rows"]} if prev_path else {}
 asof = rows[0]["asof"]
 
 # Plan rules: a normal market return is 10%/yr; never pay above the 12%/yr price; buy in full at 18%/yr.
@@ -121,8 +126,8 @@ def chart(sel, title, W=660, row_h=22, fs=11, dot_r=5):
 
 
 focus = [r for r in rows if r["group"] != "Other"]
-svg_focus = os.path.join(here, "fair_value_gap_focus.svg")
-svg_all = os.path.join(here, "fair_value_gap_all.svg")
+svg_focus = os.path.join(here, f"fair_value_gap_focus_{day:%Y-%m-%d}.svg")
+svg_all = os.path.join(here, f"fair_value_gap_all_{day:%Y-%m-%d}.svg")
 open(svg_focus, "w", encoding="utf-8").write(chart(focus, "Discount to fair value: holdings and candidates"))
 open(svg_all, "w", encoding="utf-8").write(chart(rows, "Discount to fair value: all 60 stocks", row_h=12, fs=9.5, dot_r=4))
 
@@ -156,14 +161,70 @@ def table(sel, full=True):
     return "\n".join(out)
 
 
+adjusted = sorted(adj["factors"])
+adj_notes = "".join(f"- **{k} adjustment:** its 2030 values are multiplied by {a['factor']}. {a['note']}\n"
+                    for k, a in sorted(adj["factors"].items()))
+basis = (f"The 2030 forecasts are from the Nov 9 analysis, with {join(adjusted)} adjusted for news (see the notes at the end); every other change is price."
+         if adjusted else "The 2030 forecasts are from the Nov 9 analysis; only prices have changed.")
+
+
+def changed_section():
+    if not prev and not adj["changes"]:
+        return ""
+    out = []
+    if prev:
+        p0 = next(iter(prev.values()))["asof"]
+        pday = " ".join(p0.split(" ")[:2]).rstrip(",")
+        out += [f"## What changed since {pday}", "",
+                "| Stock | Price then | Price now | Change | Below fair value then | Below fair value now | Zone then | Zone now |",
+                "|---|---:|---:|---:|---:|---:|---|---|"]
+        for r in sorted([r for r in rows if r["group"] in ("Holding", "In account", "Candidate")],
+                        key=lambda r: ({"Holding": 0, "In account": 1, "Candidate": 2}[r["group"]], -r["disc_model"])):
+            q = prev.get(r["ticker"])
+            if not q: continue
+            name = f"**{label(r)}**" if r["group"] == "Holding" else label(r)
+            out.append(f"| {name} | {money(q['price'])} | {money(r['price'])} | {'+' if r['price'] >= q['price'] else ''}{pct((r['price'] / q['price'] - 1) * 100)} | "
+                       f"{pct(q['disc_model'])} | {pct(r['disc_model'])} | {q['zone']} | {r['zone']} |".replace("| -", "| −"))
+        note = f"\"Then\" is the {pday} report, with prices from {p0.split(' ', 3)[3]}. Holdings are in bold, then the other stocks in your account, then candidates. Discounts are on the cautious model."
+        if adjusted:
+            note += f" {join(adjusted)}'s fair value also changed (see below), so {'its' if len(adjusted) == 1 else 'their'} discount moved for more than just price."
+        out += ["", note, ""]
+    else:
+        out += ["## What changed", ""]
+    if adj["changes"]:
+        out += ["**News and forecast changes**", ""] + [f"- {c}" for c in adj["changes"]] + [""]
+    if adj["upcoming"]:
+        out += ["**Coming up**", ""] + [f"- {u}" for u in adj["upcoming"]] + [""]
+    return "\n".join(out)
+
+
+def outside_section():
+    if not adj.get("outside"):
+        return ""
+    out = ["## Other names checked", ""]
+    if adj.get("outside_intro"):
+        out += [adj["outside_intro"], ""]
+    out += ["| Stock | What it is | Price | Rough return a year | Verdict |", "|---|---|---:|---|---|"]
+    for o in adj["outside"]:
+        out.append(f"| {o['ticker']} | {o['what']} | {money(o['price']) if o.get('price') else '—'} | {o['returns']} | {o['verdict']} |")
+    return "\n".join(out) + "\n"
+
+
+def checks_section():
+    if not adj.get("checks"):
+        return ""
+    return "\n".join(["## How reliable these numbers are", ""] + [f"- {c}" for c in adj["checks"]]) + "\n"
+
+
 md = f"""# EHF Fair Value Gap
 
-**Prices as of {asof}.** The 2030 forecasts are from the Nov 9 analysis; only prices have changed.
+**Prices as of {asof}.** {basis}
 
 Your {len(held)} plan holdings trade between **{pct(min(r['disc_model'] for r in held))}** and **{pct(max(r['disc_model'] for r in held))}** below fair value on the cautious model, and **{len(strong)}** of them are past the strong-buy line ({join(strong)}). {join(buyz)} {"sits" if len(buyz) == 1 else "sit"} in the buy zone. Among the holdings and candidates, {join(at_or_above)} {"is" if len(at_or_above) == 1 else "are"} at or above fair value.
 
 ![Discount to fair value: holdings and candidates]({rel(svg_focus)})
 
+{changed_section()}
 ## How to read the chart
 
 - **Fair value** is the price at which owning a stock until the end of 2030 would earn a normal 10% a year, given our expected 2030 value. Each dot shows how far today's price sits below it, so further right is cheaper.
@@ -184,6 +245,7 @@ Your {len(held)} plan holdings trade between **{pct(min(r['disc_model'] for r in
 
 {table([r for r in rows if r['group'] == 'Candidate'])}
 
+{outside_section()}
 <div style="page-break-before: always"></div>
 
 ## All 60 stocks
@@ -194,15 +256,15 @@ The other {sum(r['group'] == 'Other' for r in rows)} stocks in the universe:
 
 {table([r for r in rows if r['group'] == 'Other'], full=False)}
 
+{checks_section()}
 ## How the numbers are worked out
 
-- **Expected 2030 value:** the probability-weighted value from the Nov 9 analysis, across the model's scenarios from an AI bust to a 100 GW buildout. Only prices have been updated since.
+- **Expected 2030 value:** the probability-weighted value from the Nov 9 analysis, across the model's scenarios from an AI bust to a 100 GW buildout. {"Prices and the adjustments below have" if adjusted else "Only prices have"} been updated since.
 - **Cautious model:** the adopted model's own scenario weights. **AI-2027 view:** weights centered on AI-2027 arriving within about a year of on time.
 - **Fair value:** the expected 2030 value, discounted at 10% for each year left until Dec 31, 2030 ({T:.2f} years from {day:%b %d, %Y}). **Below fair value:** 1 minus price divided by fair value.
 - **Zone lines:** the max buy price sits {BUY_LINE:.1f}% below fair value and the strong-buy price {STRONG_LINE:.1f}% below, at this date.
 - **Bust:** what the stock would be worth in 2030 if AI spending collapsed, compared with today's price.
-- **NVDA:** its 2030 values are cut 20% for the CEO exit and investigation, then raised 4% for the Nov 17 report.
-- **Rough estimates (\\*)** use a quick screen instead of the full model, so their numbers are less reliable. Stocks marked **†** lose everything in a bust, so the plan doesn't buy them however cheap they look.
+{adj_notes}- **Rough estimates (\\*)** use a quick screen instead of the full model, so their numbers are less reliable. Stocks marked **†** lose everything in a bust, so the plan doesn't buy them however cheap they look.
 - **Prices:** Yahoo Finance, {asof}. The scripts and data are in `{rel(here)}/`.
 """
 open(report_path, "w", encoding="utf-8").write(md)

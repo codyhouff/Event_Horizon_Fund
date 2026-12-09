@@ -1,14 +1,16 @@
 """Fair-value rows for the EHF Fair Value Gap chart.
 
-Usage: python fairvalue_rows.py <step6_out.json> <owner2.py> <quotes.json> <out.json>
+Usage: python fairvalue_rows.py <step6_out.json> <owner2.py> <quotes.json> <out.json> [adjustments.json]
 
 Keeps the adopted Nov 9 (Step 6) terminal values, re-prices them at the quoted prices, and writes
 {rows, meta}. Fair value = expected Dec 31, 2030 value / 1.10^T (a normal 10%/yr market return).
 Discount = 1 - price / fair value. "AI-2027 view" = the owner view in owner2.py (AI-2027 +/- ~1 year).
-NVDA terminal values are cut 20% (CEO exit) and raised 4% (Nov 17 report).
+adjustments.json (optional) scales a stock's terminal values by a factor, with a note saying why,
+and carries the report's "what changed" and "upcoming" bullets through to build_report.py.
 """
 import sys, json, datetime as dt
 step6, owner2, qpath, out = sys.argv[1:5]
+adj = json.load(open(sys.argv[5], encoding="utf-8")) if len(sys.argv) > 5 else {"factors": {}, "changes": [], "upcoming": []}
 self_text = open(__file__, encoding="utf-8").read()
 owner2_text = open(owner2, encoding="utf-8").read()
 sys.argv = [owner2, step6]
@@ -26,7 +28,8 @@ def scale(k, f, price=True):
 for k, v in q.items():  # split adjustment (SNDK 8-for-1)
     if v.get("nov9") and abs(v["nov9"] / d[k]["price"] - 1) > 0.3:
         scale(k, v["nov9"] / d[k]["price"])
-scale("NVDA", 0.80 * 1.04, price=False)
+for k, a in adj["factors"].items():
+    scale(k, a["factor"], price=False)
 
 HOLD = ["NVDA", "META", "VRT", "MU", "NRG", "NVT", "CLS", "STRL"]
 ACCT = ["TSM", "AVGO", "ASML", "ANET"]
@@ -53,12 +56,12 @@ for k in d:
 rows.sort(key=lambda r: -r["disc_model"])
 meta = [
     {"label": "Prices", "value": f"Yahoo Finance chart API, {rows[0]['asof']}"},
-    {"label": "Forecasts", "value": "Adopted Step 6 terminal values from the Nov 9, 2026 analysis (step6_out.json), unchanged"},
+    {"label": "Forecasts", "value": "Adopted Step 6 terminal values from the Nov 9, 2026 analysis (step6_out.json), unchanged except for the adjustments listed here"},
     {"label": "Years to Dec 31, 2030", "value": f"{T:.3f}"},
-    {"label": "NVDA adjustment", "value": "Terminal values x 0.80 (CEO exit) x 1.04 (Nov 17 report)"},
+    *({"label": f"{k} adjustment", "value": f"Terminal values x {a['factor']}. {a['note']}"} for k, a in adj["factors"].items()),
     {"label": "fairvalue_rows.py", "value": self_text, "type": "code", "lang": "python"},
     {"label": "owner2.py (AI-2027 view weights)", "value": owner2_text, "type": "code", "lang": "python"},
 ]
-json.dump({"rows": rows, "meta": meta}, open(out, "w", encoding="utf-8"), indent=1)
+json.dump({"rows": rows, "meta": meta, "adjustments": adj}, open(out, "w", encoding="utf-8"), indent=1)
 print(len(rows), "rows; T =", round(T, 3), "; as of", rows[0]["asof"])
 for r in rows[:5]: print(r)

@@ -1,0 +1,89 @@
+{
+ "factors": {
+  "NVDA": {
+   "factor": 0.988,
+   "note": "Jensen Huang was reinstated as CEO on Nov 22, so the 20% CEO-exit cut is removed. The 4% raise for the Nov 17 report stays. A new 5% cut covers the open issues: the reported SEC probe, the board's investigation, and tighter China export rules (1.04 x 0.95)."
+  }
+ },
+ "changes": [
+  "**The market crashed into Nov 20, then bounced.** The S&P 500 fell 3.7% on Nov 20 alone and 8.6% that week, putting it in a correction. The Nasdaq then rose 6.7% in the week to Nov 27, its best week since April. The SOXX chip fund is up 13% from its Nov 20 close but still 5% below its Nov 9 close.",
+  "**NVDA: Huang is back.** He resigned on Nov 11, and the board reinstated him on Nov 22 (8-K filing); the stock rose 31% on Nov 23. The business is strong: Q3 revenue was $115.8B (up 103%), next quarter's guidance is $130B, and next fiscal year's growth outlook went up to about 75%. Still open: a Reuters-reported SEC probe of its accounting and disclosures, which neither NVIDIA nor the SEC has confirmed and which drove the 14% drop on Nov 20; the board's investigation of Huang; his testimony to House committees on Dec 1; and tighter export rules on Chinese-owned buyers abroad. Its fair value is 19% higher than in the Nov 20 report because the CEO cut is gone. It stays past the strong-buy line unless its 2030 values are cut more than 15% below the Nov 9 forecast; doubling the risk cut to 10% still leaves it 32% below fair value.",
+  "**AVGO** fell 12% on Nov 20 on an unconfirmed report that Google will cut next year's chip orders. It has won back about half of that. Earnings on Dec 9 should settle it.",
+  "**MOD** is up on reported Samsung takeover talks (Bloomberg, Nov 12), but no deal has been signed. If a deal happens, holders get the deal price instead of the 2030 upside shown here.",
+  "**MU:** a DRAM price-fixing lawsuit survived a motion to dismiss on Nov 14. This is headline risk; it doesn't change the forecasts.",
+  "**No other forecast changes.** META, VRT, NRG, NVT, CLS and STRL have had no company news since their October and early-November earnings that would change the 2030 values. NRG's $4B plant sale is already in its forecast."
+ ],
+ "upcoming": [
+  "**Dec 1:** Huang testifies to House committees.",
+  "**Early December:** Credo (CRDO) fiscal Q2 earnings (date not yet confirmed).",
+  "**Dec 9:** Broadcom (AVGO) Q4 earnings, after the close.",
+  "**About Dec 16:** Micron (MU) fiscal Q1 earnings (date estimated from past years)."
+ ],
+ "outside": [
+  {
+   "ticker": "ANT",
+   "what": "Anthropic, the AI lab (listed Nov 19)",
+   "price": 102.36,
+   "returns": "~2% cautious; ~11% AI-2027; bust about −88%",
+   "verdict": "**Not yet.** 12%/yr needs about $99 or less on the AI-2027 view, and $69 on the cautious model. At most a 2–5% Moonshot position. Claude is made by Anthropic, so have Codex check this."
+  },
+  {
+   "ticker": "MSFT",
+   "what": "Already a candidate (in the 60)",
+   "price": 491.42,
+   "returns": "15.4% cautious; 16.8% AI-2027; bust −37%",
+   "verdict": "**Closest to a buy.** Coatue and Appaloosa added in Q3. The Nov 8 re-entry price is about $470, 4% below today."
+  },
+  {
+   "ticker": "CBRS",
+   "what": "Cerebras, AI chips (Altimeter and Tiger Global added)",
+   "price": 98.53,
+   "returns": "Not modeled",
+   "verdict": "**Fully value next cycle.** 12%/yr needs about $7.6B of 2030 revenue against $3.0B expected for 2027. About $24 a share of net cash cushions a bust."
+  },
+  {
+   "ticker": "SKHY",
+   "what": "SK hynix US shares (HBM leader)",
+   "price": 130.21,
+   "returns": "Proxy only",
+   "verdict": "**Not yet.** The US shares cost 40% more than the Seoul shares (61% on Nov 9). The trigger is under 15%; until then MU is the better HBM holding."
+  },
+  {
+   "ticker": "ORCL",
+   "what": "Oracle, AI cloud",
+   "price": 110.7,
+   "returns": "~16% on the Nov 8 screen at today's price",
+   "verdict": "**No.** Cheaper, but riskier: $169B of debt at BBB−, new bonds at 7–8.65%, and OpenAI (half its backlog) raised only half its funding target."
+  },
+  {
+   "ticker": "SPCX",
+   "what": "SpaceX with xAI (listed June)",
+   "price": 136.77,
+   "returns": "Not modeled",
+   "verdict": "**No.** It's $1.9T at 32–47× next year's earnings; analysts disagree widely. It's a bet on Starship and xAI, not a discount."
+  },
+  {
+   "ticker": "WDC, STX",
+   "what": "Hard drives",
+   "price": null,
+   "returns": "Not modeled",
+   "verdict": "**No.** Up about 10% since Nov 9. Nov 8 judged hard drives a weaker bottleneck than MU's memory."
+  },
+  {
+   "ticker": "SHAZ, CLSK, BTDR, FRMI",
+   "what": "SALP's share holdings: a small AI cloud, bitcoin miners, a power developer",
+   "price": null,
+   "returns": "—",
+   "verdict": "**No.** All lose money and can go to $0 in a bust. SharonAI had $12.5M of revenue over the last year."
+  }
+ ],
+ "checks": [
+  "**Prices are right.** Every model price matches Yahoo's Nov 9 close exactly. SNDK's 8-for-1 split is the only split since Nov 9 and is handled. Today's prices match your Fidelity CSV to within 0.2% on all 12 positions.",
+  "**The inputs aren't stale.** For the fully modeled stocks, the plateau case uses this year's analyst EPS, and today's numbers still match: VRT $7.19, NVT $5.38, TSM $17.50, ETN $13.79, META $29.36 against $29.12. NVDA's next-year estimate rose 4.3% to $16.61, which matches its +4% adjustment.",
+  "**Where the model is more cautious than analysts.** MU and SNDK trade at 3.4× and 2.5× next year's analyst EPS. The model assumes memory profits fall back by 2030 (MU's 2030 base case is $110 a share, against $204 expected next year), so if the memory boom lasts, both are cheaper than shown. MOD's 2030 base case is below next year's estimate even after the stock-pay cut, and CRDO's is only 6% above it.",
+  "**News since Nov 9.** NVDA is the only stock whose 2030 forecast needed changing. MSFT lost OpenAI exclusivity in April, so that is already in its forecast. CRWV, NBIS, AMAT, POWL, PANW, CRWD and DELL reported after Nov 9, but they are far above fair value or can go to $0, so a revised forecast wouldn't change a decision. HPE reported on Nov 23; I couldn't find coverage of the results, and it sits 0.6% below fair value on a rough estimate.",
+  "**31 of the 60 are rough estimates (\\*).** These include GOOGL, AMZN, AMD, ANET, SNDK, FN and HPE. Their dots are approximate, so fully value one before buying it.",
+  "**The math checks out.** Re-running the Nov 20 report from scratch reproduces every number exactly."
+ ],
+ "outside_intro": "The Q3 13F filings came out in mid-November. Aschenbrenner's Situational Awareness holds SharonAI shares plus calls on BE, NBIS, SNDK and a memory ETF. Thiel Macro's biggest holding is now a chip ETF. Altimeter and Tiger Global added Cerebras, and Coatue and Appaloosa added MSFT and META. Most of this overlaps the 60; the table checks the rest against the same rules."
+}
