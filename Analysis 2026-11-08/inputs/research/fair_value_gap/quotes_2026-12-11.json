@@ -1,0 +1,542 @@
+{
+ "NVDA": {
+  "price": 127.79,
+  "name": "NVIDIA Corporation",
+  "chg": 1.768,
+  "nov9": 178.6699981689453,
+  "hi52": 243.37,
+  "lo52": 123.88,
+  "time": 1797020815
+ },
+ "AVGO": {
+  "price": 346.95,
+  "name": "Broadcom Inc.",
+  "chg": 7.528,
+  "nov9": 319.4800109863281,
+  "hi52": 495.0,
+  "lo52": 278.0,
+  "time": 1797020815
+ },
+ "VRT": {
+  "price": 170.985,
+  "name": "Vertiv Holdings, LLC",
+  "chg": 0.308,
+  "nov9": 200.47000122070312,
+  "hi52": 379.935,
+  "lo52": 147.82,
+  "time": 1797020816
+ },
+ "CLS": {
+  "price": 200.13,
+  "name": "Celestica, Inc.",
+  "chg": 0.872,
+  "nov9": 222.9199981689453,
+  "hi52": 474.03,
+  "lo52": 169.54,
+  "time": 1797020811
+ },
+ "NVT": {
+  "price": 108.97,
+  "name": "nVent Electric plc",
+  "chg": -0.147,
+  "nov9": 114.44000244140625,
+  "hi52": 184.64,
+  "lo52": 93.22,
+  "time": 1797020812
+ },
+ "MU": {
+  "price": 753.18,
+  "name": "Micron Technology, Inc.",
+  "chg": 6.116,
+  "nov9": 733.1500244140625,
+  "hi52": 1255.0,
+  "lo52": 221.69,
+  "time": 1797020817
+ },
+ "TSM": {
+  "price": 330.24,
+  "name": "Taiwan Semiconductor Manufactur",
+  "chg": 1.844,
+  "nov9": 388.6199951171875,
+  "hi52": 487.47,
+  "lo52": 275.08,
+  "time": 1797020816
+ },
+ "ASML": {
+  "price": 1301.21,
+  "name": "ASML Holding N.V. - New York Re",
+  "chg": 4.346,
+  "nov9": 1513.25,
+  "hi52": 1999.96,
+  "lo52": 1010.01,
+  "time": 1797020817
+ },
+ "CEG": {
+  "price": 228.693,
+  "name": "Constellation Energy Corporatio",
+  "chg": -1.916,
+  "nov9": 276.0899963378906,
+  "hi52": 380.78,
+  "lo52": 226.36,
+  "time": 1797020818
+ },
+ "COHR": {
+  "price": 250.755,
+  "name": "Coherent Corp.",
+  "chg": 4.835,
+  "nov9": 225.19000244140625,
+  "hi52": 440.0,
+  "lo52": 160.23,
+  "time": 1797020818
+ },
+ "CRDO": {
+  "price": 87.65,
+  "name": "Credo Technology Group Holding ",
+  "chg": 1.003,
+  "nov9": 132.88999938964844,
+  "hi52": 308.67,
+  "lo52": 85.03,
+  "time": 1797020812
+ },
+ "SNPS": {
+  "price": 436.235,
+  "name": "Synopsys, Inc.",
+  "chg": -1.387,
+  "nov9": 466.9700012207031,
+  "hi52": 539.48,
+  "lo52": 362.55,
+  "time": 1797020808
+ },
+ "ETN": {
+  "price": 319.18,
+  "name": "Eaton Corporation, PLC",
+  "chg": -0.234,
+  "nov9": 359.29998779296875,
+  "hi52": 478.0,
+  "lo52": 301.43,
+  "time": 1797020815
+ },
+ "PWR": {
+  "price": 596.805,
+  "name": "Quanta Services, Inc.",
+  "chg": -0.295,
+  "nov9": 591.47998046875,
+  "hi52": 788.75,
+  "lo52": 408.36,
+  "time": 1797020797
+ },
+ "KTOS": {
+  "price": 32.32,
+  "name": "Kratos Defense & Security Solut",
+  "chg": -1.852,
+  "nov9": 37.689998626708984,
+  "hi52": 134.0,
+  "lo52": 26.6,
+  "time": 1797020810
+ },
+ "MP": {
+  "price": 34.79,
+  "name": "MP Materials Corp.",
+  "chg": -4.133,
+  "nov9": 37.75,
+  "hi52": 76.8,
+  "lo52": 31.9,
+  "time": 1797020820
+ },
+ "LRCX": {
+  "price": 181.02,
+  "name": "Lam Research Corporation",
+  "chg": 1.771,
+  "nov9": 221.30999755859375,
+  "hi52": 438.5,
+  "lo52": 153.6,
+  "time": 1797020821
+ },
+ "META": {
+  "price": 681.715,
+  "name": "Meta Platforms, Inc.",
+  "chg": 4.986,
+  "nov9": 641.3699951171875,
+  "hi52": 779.82,
+  "lo52": 520.26,
+  "time": 1797020821
+ },
+ "MSFT": {
+  "price": 441.0,
+  "name": "Microsoft Corporation",
+  "chg": -0.136,
+  "nov9": 545.1799926757812,
+  "hi52": 559.15,
+  "lo52": 349.2,
+  "time": 1797020814
+ },
+ "MOD": {
+  "price": 253.59,
+  "name": "Modexus Solutions, Inc.",
+  "chg": 0.233,
+  "nov9": 106.1500015258789,
+  "hi52": 323.25,
+  "lo52": 87.84,
+  "time": 1797020816
+ },
+ "VRSK": {
+  "price": 212.27,
+  "name": "Verisk Analytics, Inc.",
+  "chg": 0.464,
+  "nov9": 200.60000610351562,
+  "hi52": 226.39,
+  "lo52": 155.94,
+  "time": 1797020809
+ },
+ "STRL": {
+  "price": 285.24,
+  "name": "Sterling Infrastructure, Inc.",
+  "chg": 3.867,
+  "nov9": 290.6700134277344,
+  "hi52": 1005.68,
+  "lo52": 236.0,
+  "time": 1797020817
+ },
+ "WCC": {
+  "price": 295.355,
+  "name": "WESCO International, Inc.",
+  "chg": -0.874,
+  "nov9": 316.4700012207031,
+  "hi52": 388.64,
+  "lo52": 243.24,
+  "time": 1797020802
+ },
+ "RELX": {
+  "price": 41.84,
+  "name": "RELX PLC PLC",
+  "chg": -0.924,
+  "nov9": 40.02000045776367,
+  "hi52": 43.7,
+  "lo52": 27.57,
+  "time": 1797020791
+ },
+ "NRG": {
+  "price": 97.3,
+  "name": "NRG Energy, Inc.",
+  "chg": -0.947,
+  "nov9": 97.4000015258789,
+  "hi52": 189.96,
+  "lo52": 79.65,
+  "time": 1797020813
+ },
+ "VST": {
+  "price": 126.03,
+  "name": "Vistra Corp.",
+  "chg": -4.247,
+  "nov9": 133.9199981689453,
+  "hi52": 182.56,
+  "lo52": 110.89,
+  "time": 1797020825
+ },
+ "TLN": {
+  "price": 359.385,
+  "name": "Talen Energy Corporation",
+  "chg": 0.393,
+  "nov9": 363.1300048828125,
+  "hi52": 449.841,
+  "lo52": 279.77,
+  "time": 1797020822
+ },
+ "CRWV": {
+  "price": 41.375,
+  "name": "CoreWeave, Inc.",
+  "chg": -5.816,
+  "nov9": 48.97999954223633,
+  "hi52": 138.25,
+  "lo52": 37.4,
+  "time": 1797020825
+ },
+ "BNTX": {
+  "price": 88.28,
+  "name": "BioNTech SE",
+  "chg": -1.131,
+  "nov9": 87.51000213623047,
+  "hi52": 124.0,
+  "lo52": 79.52,
+  "time": 1797020819
+ },
+ "GOOGL": {
+  "price": 268.16,
+  "name": "Alphabet Inc.",
+  "chg": -1.405,
+  "nov9": 288.1499938964844,
+  "hi52": 408.61,
+  "lo52": 262.07,
+  "time": 1797020826
+ },
+ "AMZN": {
+  "price": 252.22,
+  "name": "Amazon.com, Inc.",
+  "chg": 0.932,
+  "nov9": 266.92999267578125,
+  "hi52": 287.2,
+  "lo52": 196.0,
+  "time": 1797020826
+ },
+ "DELL": {
+  "price": 297.615,
+  "name": "Dell Technologies Inc.",
+  "chg": -9.811,
+  "nov9": 346.30999755859375,
+  "hi52": 595.51,
+  "lo52": 110.22,
+  "time": 1797020828
+ },
+ "HPE": {
+  "price": 42.015,
+  "name": "Hewlett Packard Enterprise Comp",
+  "chg": -3.988,
+  "nov9": 47.540000915527344,
+  "hi52": 73.56,
+  "lo52": 19.84,
+  "time": 1797020824
+ },
+ "KLAC": {
+  "price": 140.75,
+  "name": "KLA Corporation",
+  "chg": 3.303,
+  "nov9": 151.3800048828125,
+  "hi52": 307.37,
+  "lo52": 116.939,
+  "time": 1797020798
+ },
+ "FN": {
+  "price": 329.245,
+  "name": "Fabrinet",
+  "chg": 1.057,
+  "nov9": 365.94000244140625,
+  "hi52": 748.89,
+  "lo52": 264.25,
+  "time": 1797020819
+ },
+ "ANET": {
+  "price": 188.36,
+  "name": "Arista Networks, Inc.",
+  "chg": 0.154,
+  "nov9": 186.1699981689453,
+  "hi52": 217.41,
+  "lo52": 115.42,
+  "time": 1797020825
+ },
+ "MSI": {
+  "price": 548.79,
+  "name": "Motorola Solutions, Inc.",
+  "chg": 0.758,
+  "nov9": 527.969970703125,
+  "hi52": 574.52,
+  "lo52": 359.36,
+  "time": 1797020777
+ },
+ "BE": {
+  "price": 175.1,
+  "name": "Bloom Energy Corporation",
+  "chg": -2.889,
+  "nov9": 193.8800048828125,
+  "hi52": 351.28,
+  "lo52": 75.7,
+  "time": 1797020829
+ },
+ "CDNS": {
+  "price": 300.63,
+  "name": "Cadence Design Systems, Inc.",
+  "chg": 1.11,
+  "nov9": 336.5299987792969,
+  "hi52": 416.69,
+  "lo52": 262.75,
+  "time": 1797020812
+ },
+ "AMAT": {
+  "price": 307.72,
+  "name": "Applied Materials, Inc.",
+  "chg": 3.644,
+  "nov9": 370.54998779296875,
+  "hi52": 739.67,
+  "lo52": 246.92,
+  "time": 1797020809
+ },
+ "GEV": {
+  "price": 688.78,
+  "name": "GE Vernova Inc.",
+  "chg": -0.431,
+  "nov9": 829.3400268554688,
+  "hi52": 1195.94,
+  "lo52": 613.09,
+  "time": 1797020829
+ },
+ "MRVL": {
+  "price": 147.28,
+  "name": "Marvell Technology, Inc.",
+  "chg": 1.453,
+  "nov9": 154.60000610351562,
+  "hi52": 329.88,
+  "lo52": 70.69,
+  "time": 1797020830
+ },
+ "AVAV": {
+  "price": 134.76,
+  "name": "AeroVironment, Inc.",
+  "chg": -3.633,
+  "nov9": 126.95999908447266,
+  "hi52": 408.25,
+  "lo52": 84.27,
+  "time": 1797020815
+ },
+ "LITE": {
+  "price": 565.1,
+  "name": "Lumentum Holdings Inc.",
+  "chg": 2.261,
+  "nov9": 596.1599731445312,
+  "hi52": 1143.0,
+  "lo52": 309.07,
+  "time": 1797020831
+ },
+ "IREN": {
+  "price": 12.235,
+  "name": "IREN LIMITED",
+  "chg": -10.953,
+  "nov9": 21.40999984741211,
+  "hi52": 70.707,
+  "lo52": 11.343,
+  "time": 1797020831
+ },
+ "CORZ": {
+  "price": 10.685,
+  "name": "Core Scientific, Inc.",
+  "chg": -3.652,
+  "nov9": 12.720000267028809,
+  "hi52": 30.46,
+  "lo52": 9.96,
+  "time": 1797020829
+ },
+ "GEN": {
+  "price": 31.57,
+  "name": "Gen Digital Inc.",
+  "chg": -0.817,
+  "nov9": 29.799999237060547,
+  "hi52": 33.07,
+  "lo52": 17.78,
+  "time": 1797020832
+ },
+ "PLTR": {
+  "price": 179.96,
+  "name": "Palantir Technologies Inc.",
+  "chg": -0.503,
+  "nov9": 169.1999969482422,
+  "hi52": 212.94,
+  "lo52": 106.37,
+  "time": 1797020823
+ },
+ "CCJ": {
+  "price": 63.72,
+  "name": "Cameco Corporation",
+  "chg": 1.789,
+  "nov9": 75.37000274658203,
+  "hi52": 135.24,
+  "lo52": 56.75,
+  "time": 1797020833
+ },
+ "APLD": {
+  "price": 10.695,
+  "name": "Applied Digital Corporation",
+  "chg": -8.119,
+  "nov9": 16.719999313354492,
+  "hi52": 50.725,
+  "lo52": 10.665,
+  "time": 1797020833
+ },
+ "POWL": {
+  "price": 147.66,
+  "name": "Powell Industries, Inc.",
+  "chg": 0.21,
+  "nov9": 141.64999389648438,
+  "hi52": 328.0,
+  "lo52": 103.667,
+  "time": 1797020809
+ },
+ "AMD": {
+  "price": 415.058,
+  "name": "Advanced Micro Devices, Inc.",
+  "chg": 1.867,
+  "nov9": 508.5799865722656,
+  "hi52": 658.52,
+  "lo52": 188.22,
+  "time": 1797020835
+ },
+ "INTC": {
+  "price": 54.28,
+  "name": "Intel Corporation",
+  "chg": 1.877,
+  "nov9": 59.369998931884766,
+  "hi52": 142.35,
+  "lo52": 34.95,
+  "time": 1797020834
+ },
+ "NBIS": {
+  "price": 84.16,
+  "name": "Nebius Group N.V.",
+  "chg": -6.727,
+  "nov9": 141.4499969482422,
+  "hi52": 299.86,
+  "lo52": 73.52,
+  "time": 1797020834
+ },
+ "PANW": {
+  "price": 441.56,
+  "name": "Palo Alto Networks, Inc.",
+  "chg": 0.556,
+  "nov9": 330.8900146484375,
+  "hi52": 481.24,
+  "lo52": 139.57,
+  "time": 1797020834
+ },
+ "MRNA": {
+  "price": 233.98,
+  "name": "Moderna, Inc.",
+  "chg": -1.977,
+  "nov9": 269.0,
+  "hi52": 280.8,
+  "lo52": 28.66,
+  "time": 1797020835
+ },
+ "CRWD": {
+  "price": 231.1,
+  "name": "CrowdStrike Holdings, Inc.",
+  "chg": -1.479,
+  "nov9": 228.5800018310547,
+  "hi52": 286.99,
+  "lo52": 85.68,
+  "time": 1797020837
+ },
+ "AXON": {
+  "price": 393.26,
+  "name": "Axon Enterprise, Inc.",
+  "chg": 2.063,
+  "nov9": 303.17999267578125,
+  "hi52": 665.07,
+  "lo52": 289.69,
+  "time": 1797020817
+ },
+ "ALAB": {
+  "price": 182.87,
+  "name": "Astera Labs, Inc.",
+  "chg": 1.877,
+  "nov9": 216.8699951171875,
+  "hi52": 499.476,
+  "lo52": 97.89,
+  "time": 1797020834
+ },
+ "SNDK": {
+  "price": 85.54,
+  "name": "Sandisk Corporation",
+  "chg": 0.117,
+  "nov9": 110.81375122070312,
+  "hi52": 294.299,
+  "lo52": 24.938,
+  "time": 1797020837
+ }
+}

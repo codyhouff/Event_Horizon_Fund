@@ -6,7 +6,7 @@ step6, out = sys.argv[1], sys.argv[2]
 tickers = list(json.load(open(step6))['R'].keys())
 res = {}
 for t in tickers:
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=1mo&interval=1d"
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=3mo&interval=1d"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         j = json.loads(urllib.request.urlopen(req, timeout=20).read())

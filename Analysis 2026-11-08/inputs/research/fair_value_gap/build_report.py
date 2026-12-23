@@ -6,7 +6,8 @@ Usage (from this folder):
 Reads the rows written by fairvalue_rows.py. Writes fair_value_gap_focus_<date>.svg and
 fair_value_gap_all_<date>.svg next to this script, and the report at the given path, with
 image links relative to the report. With --prev, adds a "What changed since" section that
-compares against an earlier run.
+compares against an earlier run. An optional "recheck" list in the adjustments (with
+"recheck_intro") adds a "Rechecking the <previous> report" section above it.
 """
 import sys, os, json, datetime as dt
 
@@ -138,10 +139,15 @@ held = sorted([r for r in rows if r["group"] == "Holding"], key=lambda r: -r["di
 strong = [r["ticker"] for r in held if r["zone"] == "Strong buy"]
 buyz = [r["ticker"] for r in held if r["zone"] == "Buy zone"]
 at_or_above = sorted([r["ticker"] for r in focus if r["disc_model"] <= 5], key=lambda t: t)
+other_strong = [r["ticker"] for r in sorted(focus, key=lambda r: -r["disc_model"]) if r["group"] != "Holding" and r["zone"] == "Strong buy"]
 
 
 def join(names):
     return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+other_line = (f" Outside your plan, {join(other_strong)} {'is' if len(other_strong) == 1 else 'are'} past the strong-buy line too."
+              if other_strong else "")
 
 
 def table(sel, full=True):
@@ -161,11 +167,34 @@ def table(sel, full=True):
     return "\n".join(out)
 
 
-adjusted = sorted(adj["factors"])
+deals = adj.get("deals", {})
+adjusted = sorted(set(adj["factors"]) | set(deals))
 adj_notes = "".join(f"- **{k} adjustment:** its 2030 values are multiplied by {a['factor']}. {a['note']}\n"
                     for k, a in sorted(adj["factors"].items()))
+adj_notes += "".join(f"- **{k} takeover:** valued at the {money(a['price'])} cash deal price, paid at closing (expected about "
+                     f"{dt.date.fromisoformat(a['close']):%b %Y}), with the cash then earning the normal 10% a year. Its bust shows the deal "
+                     f"failing and AI spending collapsing. {a['note']}\n" for k, a in sorted(deals.items()))
 basis = (f"The 2030 forecasts are from the Nov 9 analysis, with {join(adjusted)} adjusted for news (see the notes at the end); every other change is price."
          if adjusted else "The 2030 forecasts are from the Nov 9 analysis; only prices have changed.")
+
+
+def bullets(items):
+    """One bullet per item; items starting with four spaces are sub-bullets and pass through as written."""
+    return [c if c.startswith("    ") else f"- {c}" for c in items]
+
+
+p0 = next(iter(prev.values()))["asof"] if prev else ""
+pday = " ".join(p0.split(" ")[:2]).rstrip(",") if prev else ""
+
+
+def recheck_section():
+    """Optional "recheck" key: a verdict on each call in the previous report."""
+    if not adj.get("recheck"):
+        return ""
+    out = [f"## Rechecking the {pday} report" if prev else "## Rechecking the last report", ""]
+    if adj.get("recheck_intro"):
+        out += [adj["recheck_intro"], ""]
+    return "\n".join(out + bullets(adj["recheck"])) + "\n\n"
 
 
 def changed_section():
@@ -173,8 +202,6 @@ def changed_section():
         return ""
     out = []
     if prev:
-        p0 = next(iter(prev.values()))["asof"]
-        pday = " ".join(p0.split(" ")[:2]).rstrip(",")
         out += [f"## What changed since {pday}", "",
                 "| Stock | Price then | Price now | Change | Below fair value then | Below fair value now | Zone then | Zone now |",
                 "|---|---:|---:|---:|---:|---:|---|---|"]
@@ -187,14 +214,15 @@ def changed_section():
                        f"{pct(q['disc_model'])} | {pct(r['disc_model'])} | {q['zone']} | {r['zone']} |".replace("| -", "| −"))
         note = f"\"Then\" is the {pday} report, with prices from {p0.split(' ', 3)[3]}. Holdings are in bold, then the other stocks in your account, then candidates. Discounts are on the cautious model."
         if adjusted:
-            note += f" {join(adjusted)}'s fair value also changed (see below), so {'its' if len(adjusted) == 1 else 'their'} discount moved for more than just price."
+            note += (f" {adjusted[0]}'s fair value also changed (see below), so its discount moved for more than just price." if len(adjusted) == 1 else
+                     f" The fair values of {join(adjusted)} also changed (see below), so their discounts moved for more than just price.")
         out += ["", note, ""]
     else:
         out += ["## What changed", ""]
     if adj["changes"]:
-        out += ["**News and forecast changes**", ""] + [f"- {c}" for c in adj["changes"]] + [""]
+        out += ["**News and forecast changes**", ""] + bullets(adj["changes"]) + [""]
     if adj["upcoming"]:
-        out += ["**Coming up**", ""] + [f"- {u}" for u in adj["upcoming"]] + [""]
+        out += ["**Coming up**", ""] + bullets(adj["upcoming"]) + [""]
     return "\n".join(out)
 
 
@@ -213,18 +241,18 @@ def outside_section():
 def checks_section():
     if not adj.get("checks"):
         return ""
-    return "\n".join(["## How reliable these numbers are", ""] + [f"- {c}" for c in adj["checks"]]) + "\n"
+    return "\n".join(["## How reliable these numbers are", ""] + bullets(adj["checks"])) + "\n"
 
 
 md = f"""# EHF Fair Value Gap
 
 **Prices as of {asof}.** {basis}
 
-Your {len(held)} plan holdings trade between **{pct(min(r['disc_model'] for r in held))}** and **{pct(max(r['disc_model'] for r in held))}** below fair value on the cautious model, and **{len(strong)}** of them are past the strong-buy line ({join(strong)}). {join(buyz)} {"sits" if len(buyz) == 1 else "sit"} in the buy zone. Among the holdings and candidates, {join(at_or_above)} {"is" if len(at_or_above) == 1 else "are"} at or above fair value.
+Your {len(held)} plan holdings trade between **{pct(min(r['disc_model'] for r in held))}** and **{pct(max(r['disc_model'] for r in held))}** below fair value on the cautious model, and **{len(strong)}** of them are past the strong-buy line ({join(strong)}). {join(buyz)} {"sits" if len(buyz) == 1 else "sit"} in the buy zone.{other_line} Among the holdings and candidates, {join(at_or_above)} {"is" if len(at_or_above) == 1 else "are"} at or above fair value.
 
 ![Discount to fair value: holdings and candidates]({rel(svg_focus)})
 
-{changed_section()}
+{recheck_section()}{changed_section()}
 ## How to read the chart
 
 - **Fair value** is the price at which owning a stock until the end of 2030 would earn a normal 10% a year, given our expected 2030 value. Each dot shows how far today's price sits below it, so further right is cheaper.

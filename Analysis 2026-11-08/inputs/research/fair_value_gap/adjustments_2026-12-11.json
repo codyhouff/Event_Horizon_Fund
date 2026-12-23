@@ -1,0 +1,132 @@
+{
+ "factors": {
+  "NVDA": {
+   "factor": 0.936,
+   "note": "The 4% raise for the Nov 17 report stays. The risk cut doubles from 5% to 10% (1.04 x 0.90), because the open issues are now confirmed and wider. The late quarterly filing (Dec 9) reported material weaknesses in internal controls. It also named SEC, Justice Department, Commerce Department and state investigations into Megaspeed, export compliance and Huang's conduct. Congress referred conflicting testimony to the Justice Department, and NVIDIA warned of possibly material fines. Analysts haven't cut earnings estimates."
+  },
+  "AVGO": {
+   "factor": 1.04,
+   "note": "Raised 4% for the Dec 9 report. Q4 beat, and next quarter's guidance came in 4% above estimates. The fiscal 2027 AI revenue target went to $125B from $115B, plus a $20B buyback. This is the same raise NVDA got for its Nov 17 report."
+  }
+ },
+ "deals": {
+  "MOD": {
+   "price": 267.35,
+   "close": "2027-06-30",
+   "note": "Samsung agreed on Dec 8 to buy Modine (renamed Modexus) for cash on hand. Both boards approved; shareholders and regulators still have to. Today's price is about 5% below the deal price, which works out to roughly 10% a year until closing. That's the normal market return, so there's no discount left to capture."
+  }
+ },
+ "changes": [
+  "**The AI trade sold off.**",
+  "    - On Dec 3 the Wall Street Journal reported that OpenAI's annualized revenue has been flat at about $50B since September, roughly 20% below its internal target, after a slow start for its latest model. The Nasdaq fell 2.4% on Dec 4 and Korean memory stocks fell 6%.",
+  "    - On Dec 9 the Fed raised rates a quarter point to 4.00–4.25%, its second hike this year. Hotter inflation data on Dec 10 then took the S&P 500 down 2.9% and the Nasdaq down 3.0%.",
+  "    - The same day, Nscale paused building an Anthropic data center in West Virginia while it seeks about $30B of financing.",
+  "    - Stocks bounced on Dec 11. The SOXX chip fund closed at $128.74 on Dec 10, 12.3% below its Nov 9 close, past the 8% line in the Deployment Strategy's Scenario G.",
+  "**The falls are price, not forecasts.**",
+  "    - Analysts haven't cut this year's or next year's earnings estimates for any holding; all are within 0.3% of Nov 30.",
+  "    - The OpenAI report is the first hard sign of the plateau path. The model already gives the bust and plateau cases 25% weight, so one flat quarter doesn't change the 2030 values.",
+  "    - If OpenAI and Anthropic revenue are still flat at the January reports, those weights should go up. See the stress test below.",
+  "**NVDA: the risks are confirmed.**",
+  "    - **Testimony:** Huang testified to House and Senate committees in early December, and the stock fell 5.5% after the House session. Congress referred the conflict between his account and the general counsel's to the Justice Department. NVIDIA warned of possibly material fines and reportedly said it would overhaul its overseas chip sales.",
+  "    - **Late filing (Dec 9):** the quarterly report came five days late. It disclosed material weaknesses in internal controls (management \"failed to set an appropriate tone at the top\") but no restatement. It also disclosed SEC, Justice, Commerce and state investigations and a grand jury subpoena from December 2025, and Huang's salary is now $1.",
+  "    - **The business itself is unchanged:** Q3 revenue was $115.8B and estimates are flat. So the risk cut doubles to 10% instead of cutting the forecast.",
+  "    - It stays past the strong-buy line unless its 2030 values are cut more than 29% below the Nov 9 forecast.",
+  "**AVGO beat and raised (Dec 9).**",
+  "    - Q4 revenue was $35.4B (up 97%), and AI chip sales were $22.3B (up 245%).",
+  "    - Next quarter's guidance is $38.7B against $37.2B expected, and the fiscal 2027 AI target rose to $125B from $115B. It also announced a $20B buyback.",
+  "    - Fair value is raised 4%.",
+  "**MOD: Samsung deal signed (Dec 8).** The price is $267.35 a share in cash, about $14.5B, closing around mid-2027. The stock is up 77% since Nov 30. It's now valued at the deal price, which earns about 10% a year until closing and nothing beyond that.",
+  "**CRDO fell 28%.**",
+  "    - Its Dec 1 results beat: revenue roughly doubled to $540M, and EPS of $1.36 topped $1.29.",
+  "    - Next quarter's revenue guidance of $645–655M was in line.",
+  "    - But it guided gross margin lower as a new optics line ramps up.",
+  "    - SpaceX (with xAI) was 51% of revenue, and the top three customers were 75%.",
+  "    - It is down about 70% from June.",
+  "    - Analysts didn't cut estimates (next year +1%), so the model is unchanged, and CRDO is now the deepest discount among the candidates.",
+  "    - With one customer at half of sales, it stays past the strong-buy line unless its 2030 values are cut more than 14%.",
+  "**MSFT fell 10%.** The reasons:",
+  "    - the OpenAI report (Stifel estimates about $500M less Azure growth this quarter);",
+  "    - the EU naming Azure a \"gatekeeper\" under its Digital Markets Act on Dec 8, with six months to comply;",
+  "    - two actively exploited security flaws.",
+  "    - Its estimates are unchanged. At $441.00 it is below the Nov 8 re-entry price of about $470 and just past the strong-buy line. A forecast cut of more than 2% would drop it back to the buy zone.",
+  "**META rose 8%** on the EU launch of its Muse AI agent (Dec 7), a cheaper Muse model and a Scotiabank upgrade. **MU rose 8%** ahead of earnings; in September it guided this quarter to $60–63B of revenue at about an 86% gross margin.",
+  "**No other forecast changes.**",
+  "    - VRT, CLS and TSM fell with the AI trade, with no company news.",
+  "    - NRG disclosed a customer-data breach and expects no material impact.",
+  "    - STRL raised its 2026 guidance with Q3 results and presented at investor conferences this week.",
+  "    - NVT had no news."
+ ],
+ "upcoming": [
+  "**Dec 14:** Oracle earnings. OpenAI is about half its backlog, and options are pricing a 17% move. It is the first read on whether OpenAI's slowdown is reaching its suppliers.",
+  "**About Dec 16:** Micron (MU) fiscal Q1 earnings (date not yet confirmed).",
+  "**Late January:** Microsoft, Meta, Alphabet and Amazon Q4 reports and 2027 spending plans. This is the main test after the OpenAI report. The Fed also meets again; markets expect two more hikes.",
+  "**Q1 2027:** Nscale's financing for the Anthropic site."
+ ],
+ "outside_intro": "Names outside the 60, rechecked at today's prices.",
+ "outside": [
+  {
+   "ticker": "ANT",
+   "what": "Anthropic, the AI lab",
+   "price": 120.80,
+   "returns": "about −2% cautious; about 7% AI-2027",
+   "verdict": "**No.** Up 18% since Nov 30 while OpenAI stalls; now $1.6T. 12%/yr needs about $99 on the AI-2027 view. Analysts cut next year's EPS estimate 16%. Claude is made by Anthropic, so have Codex check this."
+  },
+  {
+   "ticker": "ORCL",
+   "what": "Oracle, AI cloud",
+   "price": 96.90,
+   "returns": "about 20% on the Nov 8 screen at today's price",
+   "verdict": "**Wait for Dec 14 earnings.** Down 12.5% since Nov 30 on the OpenAI report. OpenAI is about half its backlog, and it carries $169B of debt. The low price reflects real risk."
+  },
+  {
+   "ticker": "CBRS",
+   "what": "Cerebras, AI chips",
+   "price": 103.20,
+   "returns": "Not modeled",
+   "verdict": "**Fully value next cycle.** Unchanged from Nov 30."
+  },
+  {
+   "ticker": "SKHY",
+   "what": "SK hynix US shares (HBM leader)",
+   "price": 127.25,
+   "returns": "Proxy only",
+   "verdict": "**Not yet.** The US shares now cost about 47% more than the Seoul shares (40% on Nov 30). The trigger is under 15%; until then MU is the better HBM holding."
+  },
+  {
+   "ticker": "SPCX",
+   "what": "SpaceX with xAI",
+   "price": 140.78,
+   "returns": "Not modeled",
+   "verdict": "**No.** $1.9T at about 48× next year's earnings. It is also CRDO's largest customer."
+  },
+  {
+   "ticker": "WDC, STX",
+   "what": "Hard drives",
+   "price": null,
+   "returns": "Not modeled",
+   "verdict": "**No.** Down 7–10% since Nov 30 and back near their Nov 9 prices. Nov 8 judged hard drives a weaker bottleneck than MU's memory."
+  },
+  {
+   "ticker": "Bio",
+   "what": "AGI bio screen: Insilico, XtalPi, Recursion, Tempus AI, Twist, Lilly and others",
+   "price": null,
+   "returns": "Best: Insilico about 10% cautious, about 35% AI-2027",
+   "verdict": "**No.** None passes the 12% max-buy line on the cautious model, and AGI's payoff in drugs mostly lands after 2030. See the AGI Bio Screen 2026-12-11."
+  }
+ ],
+ "checks": [
+  "**Prices are right.** Every model price still matches Yahoo's Nov 9 close, and SNDK's 8-for-1 split is handled.",
+  "**The inputs aren't stale.**",
+  "    - For all 60, this year's and next year's analyst EPS estimates are within about 2% of Nov 30. The exceptions are fiscal-year rollovers (AVGO, SNPS, DELL) and names that are far above fair value or can go to $0 (MRVL, CRWV, NBIS).",
+  "    - The plateau inputs still match: VRT $7.19, NVT $5.38, TSM $17.50, META $29.36 against $29.12, and MSFT $20.08 against $20.01.",
+  "**Where the model is more cautious than analysts.**",
+  "    - MU trades at 4.3× this fiscal year's EPS estimate ($175) and SNDK at 3.0×. The model assumes memory profits fall back by 2030 (MU's 2030 base case is $110), so if the boom lasts, both are cheaper than shown.",
+  "    - AVGO's 2030 base, even after the 4% raise, is only about 5% above analysts' fiscal 2028 estimate. CRDO's is also about 5% above its fiscal 2028 estimate after the stock-pay cut.",
+  "**Stress test: what if the plateau gets more likely?** Moving 15 points of weight from the bull case to the bear case (bear 40%, bull 10%) cuts the holdings' cautious returns by 6–7 points:",
+  "    - NVDA 19.0%, CRDO 15.1%, STRL 13.4% and MSFT 12.4% still clear the 12% max-buy line, and VRT 12.0% sits right on it.",
+  "    - NRG 11.5%, CLS 11.2%, TSM 11.2%, ASML 9.7%, NVT 9.4%, MU 7.0%, META 6.9% and AVGO 5.9% fall below it.",
+  "    - If January's reports confirm the slowdown, the first group is where new money should go.",
+  "**31 of the 60 are rough estimates (\\*).** These include GOOGL, AMZN, AMD, ANET, SNDK, FN and HPE. Their dots are approximate, so fully value one before buying it.",
+  "**The math checks out.** Re-running the Nov 20 and Nov 30 reports with today's updated scripts reproduces every number exactly."
+ ]
+}

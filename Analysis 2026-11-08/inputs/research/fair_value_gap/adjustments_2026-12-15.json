@@ -1,0 +1,136 @@
+{
+ "factors": {
+  "NVDA": {
+   "factor": 0.889,
+   "note": "The 4% raise for the Nov 17 report stays. The risk cut goes from 10% to 15% (1.04 x 0.90 x 0.95). The first 10% (Dec 11) covers the late filing, the material weaknesses, the federal and state investigations and possible fines. The extra 5% (Dec 15) covers China. Reuters reported that NVIDIA has stopped shipping four export-compliant chips to Chinese customers, and four senators asked Commerce to suspend or revoke its licences for China and Southeast Asian intermediaries. Customers headquartered in China and Hong Kong were about 10% of last quarter's revenue. Losing most of that for good would cut the 2030 values by about 10%; the 5% assumes even odds. Analysts haven't cut estimates yet."
+  },
+  "AVGO": {
+   "factor": 1.04,
+   "note": "Raised 4% for the Dec 9 report. Q4 beat, and next quarter's guidance came in 4% above estimates. The fiscal 2027 AI revenue target went to $125B from $115B, plus a $20B buyback. This is the same raise NVDA got for its Nov 17 report. Rechecked Dec 15 and kept."
+  }
+ },
+ "deals": {
+  "MOD": {
+   "price": 267.35,
+   "close": "2027-06-30",
+   "note": "Samsung agreed on Dec 8 to buy Modine (renamed Modexus) for cash on hand. Both boards approved; shareholders and regulators still have to. Today's price is about 5% below the deal price, which works out to roughly 10% a year until closing. That's the normal market return, so there's no discount left to capture."
+  }
+ },
+ "recheck_intro": "You asked whether I still agree with the Dec 11 report. Mostly yes. I changed three things: a bigger NVDA risk cut, weaker wording on \"price, not forecasts\", and a size limit on CRDO.",
+ "recheck": [
+  "**NVDA's 10% risk cut is now too small, so I raised it to 15%.** On Dec 11 the business itself looked unchanged. Since then NVIDIA has stopped shipping four China-compliant chips, and senators want its China and Southeast Asia licences pulled. NVDA is still the deepest discount, and it stays a strong buy unless its 2030 values fall more than 33% below the Nov 9 forecast, so the call stands. Your plan caps it at 8%, and Lutnick's hearing on Dec 17 is the next risk.",
+  "**AVGO's 4% raise: agree.** The beat was real and estimates held. At $352 it earns 12.2% a year, barely inside the buy zone, so a forecast cut of 1% would push it out. Its AI growth also leans on custom chips for AI labs, including OpenAI, so the OpenAI slowdown is its risk too.",
+  "**MOD at the deal price: agree.** At $253.60 it is 5% below the $267.35 deal price, about 10% a year until mid-2027. That's just the market return, so there's nothing to buy. If you own it, holding to the close is fine.",
+  "**CRDO unchanged: agree with the numbers, not with how high I ranked it.**",
+  "    - Credo has always leaned on a few big customers. Analysts haven't cut estimates; the price-target cuts (BofA to $105, Needham to $200, Susquehanna to $170) come from lower multiples, not lower earnings.",
+  "    - But one customer at 51% of sales can halve revenue on its own, and the model's bust case doesn't capture that. It still earns 16.0% in the stress test.",
+  "    - I'd keep it to Moonshot size (2% or less), not a core position.",
+  "**MSFT unchanged: agree.** Estimates are flat, and JPMorgan added it to its focus list with a $625 target. The Azure outage doesn't change 2030. At $430 it has more room than on Dec 11: it stays a strong buy unless its forecast is cut more than about 5% (was 2%). Your Continuity Fund already owns some through FSKAX.",
+  "**\"The falls are price, not forecasts\": true, but weaker evidence than I made it sound.** Analysts are slow: NVIDIA's next-year estimate moved 0.2% on the day it stopped China shipments. The fairer wording is that analysts haven't cut forecasts yet. Oracle's results cut both ways. Cloud revenue up 146% with new Meta and Google contracts says demand is real. Burning $24.4B of cash in one quarter says paying for it is the weak point.",
+  "**The stress test: agree, re-run below.** NVDA, CRDO, MSFT, STRL, TSM and VRT still clear 12% when the bear case gets 40%. CLS, ASML, NRG, NVT, META, MU and AVGO don't.",
+  "**The facts: one fix.** Micron reports on Dec 17, not \"about Dec 16\". Its guidance (about $61.5B of revenue at about 86% gross margin) and the Fed's hike to 4.00–4.25% are confirmed by several sources.",
+  "**Scenario G is still triggered.** SOXX is $129.59, 11.7% below its Nov 9 close, and next year's estimates for NVDA, MU and CLS are flat. If analysts cut NVDA's next-year estimate more than 5% after the China news, the second condition fails.",
+  "**Bottom line: the buy list still holds.** First come STRL, VRT and NVDA (up to its 8% cap), which clear 12% even in the stress test. Then CLS, NRG, NVT, META and MU, which are in the buy zone on the cautious model but fall below 12% in the stress test. MU is only just in the buy zone, and it reports on Dec 17."
+ ],
+ "changes": [
+  "**The AI selloff continued on Dec 14.**",
+  "    - The S&P 500 fell 1.15% to 6,984.58 and the Nasdaq 1.18%, as worries about how AI build-outs get paid for and more Fed hikes returned. The S&P 500 is down 4.4% in December.",
+  "    - SOXX is $129.59, 11.7% below its Nov 9 close.",
+  "**NVDA: China shipments stopped.**",
+  "    - **Dec 15:** Reuters reported that NVIDIA told Chinese customers it is suspending four export-compliant chips, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled December shipments of the RTX Pro 5500. It isn't clear why or for how long. It had already stopped H200 sales to China in November.",
+  "    - **Dec 14:** Senators Warren, Kim, Banks and Kennedy asked Commerce Secretary Lutnick to suspend or revoke NVIDIA's licences for China and Southeast Asian intermediaries, and to decide whether its leaders misled officials. He testifies on Dec 17.",
+  "    - Customers headquartered in China and Hong Kong were $11.05B of last quarter's $115.8B revenue, about 10%.",
+  "    - The stock fell 3.1% on Dec 14 to $123.62, its lowest close since May 2025, and is $120.16 now. Analysts haven't moved their estimates yet.",
+  "    - The risk cut goes to 15%, which lowers fair value about 5%.",
+  "**Oracle beat (Dec 14).**",
+  "    - Revenue was $22.09B (up 38%) against $21.32B expected, and EPS was $2.04 against $1.89.",
+  "    - Cloud infrastructure revenue rose 146% to $10.04B. It signed new cloud contracts with Meta and Google and kept its fiscal 2027 revenue guidance above $90B.",
+  "    - But free cash flow was −$24.4B, with $31B of capital spending in the quarter.",
+  "    - The stock is up about 9% today, to about $108.",
+  "**CRDO fell another 5% on Dec 14** to a new low of $83.70, as AI networking stayed weak after Ciena's Dec 10 earnings miss. Piper Sandler started coverage at Overweight ($115 target), and BofA cut its target to $105. Estimates are unchanged.",
+  "**MSFT fell 2.7% on Dec 14** after an Azure storage outage on Dec 13–14; Microsoft says it wasn't a cyberattack. JPMorgan added it to its focus list with a $625 target. Estimates are unchanged.",
+  "**META fell 4% on Dec 14** after an outage hit Instagram, Facebook and WhatsApp (Meta blamed an internal system fault), and it went ex-dividend. No forecast change.",
+  "**NRG is up 5% since Dec 11** with other power producers, with no company news. PJM's next capacity auction (for 2029–30) is due this month.",
+  "**CLS slipped to the buy zone on rounding.** At $202.36 it earns 17.98% a year, a hair under the 18% strong-buy line. Nothing changed at the company.",
+  "**No other forecast changes.** VRT, NVT, STRL, TSM and ASML had no company news, and MU reports on Dec 17."
+ ],
+ "upcoming": [
+  "**Dec 15–21:** Anthropic's first IPO lockup expiry (today), then it joins the Nasdaq-100 on Dec 21.",
+  "**Dec 17:** Micron (MU) fiscal Q1 earnings after the close. Guidance was $61.5B ± $1.5B of revenue and EPS of $38.15 ± $1; analysts expect about $62B. The same day, Lutnick testifies to the Senate Banking Committee on chip export controls, with NVIDIA's licences in question.",
+  "**Dec 18:** the BIOSECURE list, which decides whether Insilico (from the bio screen) is investable.",
+  "**About Dec 22:** results of PJM's capacity auction for 2029–30 (NRG, VST, TLN); one source gives that date.",
+  "**Late January:** Microsoft, Meta, Alphabet and Amazon Q4 reports and 2027 spending plans, the main test after the OpenAI report. The Fed also meets; its projections show two more hikes in 2027.",
+  "**Q1 2027:** Nscale's financing for the Anthropic site."
+ ],
+ "outside_intro": "Names outside the 60, rechecked at today's prices.",
+ "outside": [
+  {
+   "ticker": "ANT",
+   "what": "Anthropic, the AI lab",
+   "price": 129.93,
+   "returns": "about −4% cautious; about 5% AI-2027",
+   "verdict": "**No.** Up another 8% since Dec 11, to $1.74T. Yahoo's analyst average now shows a loss next year (−$0.39 a share, from +$0.48 on Dec 11). Lockups start expiring today and it joins the Nasdaq-100 on Dec 21, which can move the price either way. 12% a year needs about $100 on the AI-2027 view. Claude is made by Anthropic, so have Codex check this."
+  },
+  {
+   "ticker": "ORCL",
+   "what": "Oracle, AI cloud",
+   "price": 107.76,
+   "returns": "about 17% on the Nov 8 screen at today's price",
+   "verdict": "**Fully value it before buying.** The Dec 14 results passed the first test, and the stock is up 11% since Dec 11. But it burned $24.4B of cash in one quarter, OpenAI is still about half its backlog, and the quick screen doesn't model its debt."
+  },
+  {
+   "ticker": "CBRS",
+   "what": "Cerebras, AI chips",
+   "price": 105.98,
+   "returns": "Not modeled",
+   "verdict": "**Fully value next cycle.** Little changed since Dec 11."
+  },
+  {
+   "ticker": "SKHY",
+   "what": "SK hynix US shares (HBM leader)",
+   "price": 121.54,
+   "returns": "Proxy only",
+   "verdict": "**Not yet.** The US shares cost about 43% more than the Seoul shares (47% on Dec 11). The trigger is under 15%; until then MU is the better HBM holding."
+  },
+  {
+   "ticker": "SPCX",
+   "what": "SpaceX with xAI",
+   "price": 148.73,
+   "returns": "Not modeled",
+   "verdict": "**No.** $2.0T at about 51× next year's earnings. It is also CRDO's largest customer."
+  },
+  {
+   "ticker": "WDC, STX",
+   "what": "Hard drives",
+   "price": null,
+   "returns": "Not modeled",
+   "verdict": "**No.** Up 5–9% since Dec 11. Nov 8 judged hard drives a weaker bottleneck than MU's memory."
+  },
+  {
+   "ticker": "Bio",
+   "what": "AGI bio screen: Insilico, XtalPi, Recursion, Tempus AI, Twist, Lilly and others",
+   "price": null,
+   "returns": "Best: Insilico about 10% cautious, about 35% AI-2027",
+   "verdict": "**No.** None passes the 12% max-buy line on the cautious model. Insilico is little changed; the BIOSECURE list is due Dec 18. See the AGI Bio Screen 2026-12-11."
+  }
+ ],
+ "checks": [
+  "**Prices are right.** Every model price still matches Yahoo's Nov 9 close, and SNDK's 8-for-1 split is handled.",
+  "**The inputs aren't stale, but they lag.**",
+  "    - For all 60, this year's and next year's analyst EPS estimates are within 1% of Dec 11. The exceptions are MOD (valued at its deal price anyway) and names that are above the max buy price or can go to $0 (AVAV, MP, IREN, CORZ, APLD). Yahoo switched AVGO's and SNPS's fiscal-year labels back, but the values are unchanged.",
+  "    - Estimates are slow to react. NVIDIA's moved 0.2% on the day it stopped China shipments, which is why the risk cut is a manual adjustment.",
+  "**Where the model is more cautious than analysts.**",
+  "    - MU trades at 4.3× this fiscal year's EPS estimate ($175). The model assumes memory profits fall back by 2030 (MU's 2030 base case is $110), so if the boom lasts, MU is cheaper than shown.",
+  "    - AVGO's 2030 base, even after the 4% raise, is only about 5% above analysts' fiscal 2028 estimate. CRDO's is also about 5% above its fiscal 2028 estimate after the stock-pay cut.",
+  "**Stress test: what if the plateau gets more likely?** Moving 15 points of weight from the bull case to the bear case (bear 40%, bull 10%) cuts cautious returns by 6–7 points:",
+  "    - NVDA 19.3%, CRDO 16.0%, MSFT 13.1%, STRL 13.0%, TSM 12.2% and VRT 12.1% still clear the 12% max-buy line.",
+  "    - CLS 10.9%, ASML 10.1%, NRG 10.1%, NVT 9.1%, META 7.6%, MU 6.9% and AVGO 5.5% fall below it.",
+  "    - If January's reports confirm the slowdown, the first group is where new money should go.",
+  "**How much room the strong buys have.** This is how far the 2030 values could fall before each drops out of strong buy:",
+  "    - NVDA 25% more, which is 33% below the Nov 9 forecast once the risk cut is counted.",
+  "    - CRDO 17%, STRL 7%, MSFT 5% and VRT 3%.",
+  "    - CLS is 0.1% short of the line.",
+  "**31 of the 60 are rough estimates (\\*).** These include GOOGL, AMZN, AMD, ANET, SNDK, FN and HPE. Their dots are approximate, so fully value one before buying it.",
+  "**The math checks out.** Re-running the Nov 20, Nov 30 and Dec 11 reports with today's updated scripts reproduces every number exactly."
+ ]
+}
