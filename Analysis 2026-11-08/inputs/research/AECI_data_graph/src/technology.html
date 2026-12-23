@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AECI · Technology benchmarks</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183241;background:#f5f7f6;font:15px/1.48 "Segoe UI",Arial,sans-serif}
+main{max-width:1320px;margin:auto;padding:24px 4% 60px}header,.tools,.foot,.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #d5dfdd;padding-bottom:18px}
+.eyebrow,.col{font-weight:700;letter-spacing:1.5px;color:#196358;font-size:12px;text-transform:uppercase}
+a{color:#086c61;text-underline-offset:3px}nav a{margin-right:16px;font-size:14px}
+h1{font:normal clamp(34px,4vw,52px)/1.08 Georgia,serif;margin:26px 0 12px;letter-spacing:-1px}
+p{margin:8px 0} .intro{font-size:17px;max-width:870px}details{padding:12px 0;max-width:950px}summary{font-weight:600;color:#14695e;cursor:pointer}
+small,.meta,.muted{font-size:13px;color:#536878}details ul{padding-left:22px}details li{padding:3px}
+.tools{margin:10px 0 0;background:#143343;color:white;border-radius:10px 10px 0 0;padding:16px 20px}
+label{display:grid;gap:6px;font-weight:600;font-size:13px}.tools label:first-child{flex:1;min-width:180px}
+input,select,button{font:inherit;min-height:36px;border:1px solid #b3c5ca;border-radius:5px;background:white;color:#143343;padding:7px 10px}
+button{cursor:pointer;align-self:flex-end;border-color:#75939a;color:#fff;background:transparent}
+button:hover{background:#2b505e}.top{justify-content:space-between;padding:12px 20px;border-bottom:1px solid #dce5e6;font-size:13px}
+section{background:white;border:1px solid #dae5e3;border-radius:0 0 10px 10px}
+.row{display:grid;grid-template-columns:24% 25% 1fr;gap:24px;align-items:center;padding:16px 20px;border-bottom:1px solid #e0e8e9}
+.row:last-child{border-bottom:none}.row:hover{background:#f6faf9}.row>div{min-width:0}.row b{font-size:16px} .row small{display:block;margin-top:5px}
+.col{font-size:11px;color:#516c75;padding-block:10px;background:#eff5f4}
+.rating{display:flex;justify-content:space-between;align-items:baseline;gap:6px;color:#006e5e}
+.rating strong{font-size:19px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:6px;background:#e5edee;border-radius:6px;margin:11px 4px 7px}
+.range{position:absolute;background:#79cbb6;height:100%;border-radius:6px}
+.dot{position:absolute;top:-4px;margin-left:-7px;width:14px;height:14px;border-radius:50%;background:#006e5e;border:2px solid white;box-shadow:0 0 0 1px #006e5e}
+.unknown{color:#78512a;font-weight:600}.meta{margin:12px 0}.foot{margin:18px 0;font-size:13px}
+#tiers{display:grid;grid-template-columns:48px 1fr;gap:4px 10px;margin:15px 0}
+#tiers b{color:#07675a}#scale{background:#eaf1ef;padding:10px 16px;border-radius:6px;margin:10px 0}
+@media(max-width:810px){.row{grid-template-columns:1fr 1fr;gap:10px 16px}.row>div:last-child{grid-column:1/-1}.col{display:none}.tools{gap:10px}.tools label{flex:1}main{padding:18px 3%}.row{padding:15px}.top{gap:2px}}
+@media(max-width:480px){.row{display:block}.rating{margin-top:6px}.track{margin-bottom:14px}.tools label{min-width:100%;width:100%}.unknown{margin:8px 0}.row b{font-size:17px}#count{display:block}}
+@media print{body{background:white;font-size:11px}.tools,nav,.foot{display:none}.row{break-inside:avoid;padding:10px}.row small{font-size:10px}}
+</style>
+<main>
+<header><div class="eyebrow">Event Horizon Fund &nbsp; / &nbsp; AI research</div>
+<nav><a href="AECI_2030.html">Forecast dashboard</a><a href="AECI_technology_benchmarks.csv" download>Download CSV ↓</a></nav></header>
+<h1>What could an AI research lead tackle?</h1>
+<p class="intro">Each score is my guess at when to test a model as the lead researcher. Assume an expert team, equipment, funding and time for independent checks. The model must choose the approach, respond to failures and produce a solution that survives those checks.</p>
+<p><b>These scores are hypotheses.</b> AECI has no validated conversion to scientific discoveries, medical outcomes or deployment at scale.</p>
+<details><summary>How I chose the scores and what the bands mean</summary>
+<p>I matched each project’s hardest research problem to one of the following levels. The first three reuse the chart’s AGI, Strong AGI and ASI assumptions. Each successive description is a judgment about research difficulty. Physical scale alone does not raise the score.</p>
+<div id="tiers"></div>
+<p>The green interval shifts the estimate one level in either direction. It shows how changing a judgment moves the score. It carries no probability. The outer endpoints are 180 and 450. An unscored project lacks a credible mapping to this scale.</p>
+<p><b>How to test an estimate.</b> Give multiple models the same unseen research briefs and resources. Have independent experts check the results against predefined tests. Compare replicated success across model scores. One success cannot establish a minimum score.</p>
+<p><b>Workload cross-check.</b> The dashboard uses 186.3 + 5 × log₂(person-weeks) for illustrative workloads. Here is what it would give for selected effort budgets at 52 weeks per person-year.</p>
+<div id="scale"></div>
+<p><a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=6">Anthropic’s paper, p. 6</a> discusses a historical association with software-task duration at 50% success. <a href="https://metr.org/time-horizons/">METR describes its limits</a>. Multiplying the size of a manufacturing run increases total work even if the design is unchanged. The estimates below therefore use the research judgments above.</p>
+</details>
+<div class="tools">
+<label>Find a technology<input type="search" id="query" placeholder="Try fusion, baldness or Mars"></label>
+<label>Field<select id="field"><option value="">All fields</option></select></label>
+<label>Estimated AECI<select id="filter"><option value="">All estimates and unscored</option><option value="scored">Scored only</option><option value="na">Unscored only</option></select></label>
+<button id="reset">Reset</button>
+</div>
+<section>
+<div class="top"><b id="count" aria-live="polite"></b><span class="muted">Dot = working estimate &nbsp; · &nbsp; Band = one level lower or higher</span></div>
+<div class="row col"><span>Technology</span><span>AECI &nbsp; / &nbsp; 180 to 450</span><span>Success test and main limitation</span></div>
+<div id="list"></div>
+</section>
+<p class="meta">For projects with uncertain feasibility, the estimate assumes a physically viable solution exists. Even a successful design may need long trials, industrial capacity or public approval.</p>
+<div class="foot">Background reading
+<a href="https://www.cancer.gov/about-cancer/understanding/what-is-cancer">Cancer types</a>
+<a href="https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis">Remission and cure</a>
+<a href="https://www.energy.gov/fusion/fusion-energy">Fusion engineering</a>
+<a href="https://www.lightsail.caltech.edu/">Lightsails</a>
+<a href="https://arxiv.org/abs/2405.02709">Sublight warp geometry</a>
+<a href="https://imagine.gsfc.nasa.gov/ask_astro/relativity.html">Relativity</a></div>
+</main>
+<script>
+const {items,tiers,scale}=/* BENCHMARKS */;
+const $=id=>document.getElementById(id)
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const pos=n=>100*(n-180)/270
+for(const f of [...new Set(items.map(t=>t.field))].sort()) $('field').add(new Option(f,f))
+for(const [score,meaning] of tiers.slice(1,-1)){
+  $('filter').add(new Option(score+' AECI',score))
+  $('tiers').insertAdjacentHTML('beforeend','<b>'+score+'</b><span>'+esc(meaning)+'</span>')
+}
+$('scale').textContent=scale.map(([years,score])=>years.toLocaleString('en-US')+' person-year'+(years===1?'':'s')+' → '+score+' AECI').join('   ·   ')
+function rating(t){
+  if(t.target===null)return '<div class="unknown">Unscored</div>'
+  return '<div><div class="rating"><strong>'+t.target+'</strong><span class="muted">'+t.lo+'–'+t.hi+'</span></div>'+
+    '<div class="track" aria-hidden="true"><div class="range" style="left:'+pos(t.lo)+'%;width:'+(pos(t.hi)-pos(t.lo))+'%"></div><div class="dot" style="left:'+pos(t.target)+'%"></div></div></div>'
+}
+function draw(){
+  const q=$('query').value.trim().toLowerCase(),f=$('field').value,s=$('filter').value
+  const subset=items.filter(t=>(!f||t.field===f)&&(!q||t.name.toLowerCase().includes(q))&&
+    (!s||(s==='na'?t.target===null:s==='scored'?t.target!==null:t.target===+s)))
+  $('count').textContent=subset.length+' of '+items.length+' benchmarks · '+subset.filter(t=>t.target===null).length+' unscored'
+  $('list').innerHTML=subset.map(t=>'<article class="row"><div><b>'+esc(t.name)+'</b><small>'+esc(t.field)+'</small></div>'+rating(t)+
+    '<div>'+esc(t.test)+'<small>'+esc(t.limit)+'</small></div></article>').join('')||'<p style="padding:18px">No matching technologies. Try a shorter search or reset the filters.</p>'
+}
+$('query').oninput=$('field').onchange=$('filter').onchange=draw
+$('reset').onclick=()=>{$('query').value=$('field').value=$('filter').value='';draw()}
+draw()
+</script>
+</html>

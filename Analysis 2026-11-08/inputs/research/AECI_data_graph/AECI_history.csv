@@ -1,0 +1,22 @@
+﻿Month,Decimal_year,Model,AECI,Figure_2_group,Date_basis,New_high,Running_max_AECI,Note,Source
+2023-07,2023.523,Claude 2,117.0,Top released,Public release,Yes,117.0,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2024-02,2024.162,Claude 3 Opus,124.2,Top released,Internal release,Yes,124.2,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2024-06,2024.457,3.5 Sonnet,130.0,Top released,Internal release,Yes,130.0,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2024-10,2024.775,3.6 Sonnet,132.9,Top released,Internal release,Yes,132.9,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2025-02,2025.134,3.7 Sonnet,140.5,Top released,Internal release,Yes,140.5,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2025-05,2025.378,Opus 4,143.5,Top released,Internal release,Yes,143.5,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2025-07,2025.572,Opus 4.1 (no thinking),139.4,Other released,Internal release,No,143.5,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2025-09,2025.723,Sonnet 4.5,148.0,Top released,Internal release,Yes,148.0,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2025-11,2025.882,Opus 4.5,151.8,Top released,Internal release,Yes,151.8,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-01,2026.063,Opus 4.6,157.6,Top released,Internal release,Yes,157.6,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-04,2026.246,Mythos Preview,168.0,Other released,Internal release,Yes,168.0,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-04,2026.274,Opus 4.7,161.1,Top released,Internal release,No,168.0,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-05,2026.378,Opus 4.8,164.4,Top released,Internal release,No,168.0,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-06,2026.413,Fable 5,169.9,Top released,Internal release,Yes,169.9,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-07,2026.539,Opus 5,170.7,Top released,Internal release,Yes,170.7,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-08,2026.597,Fable 5.1,174.6,Top released,Internal release,Yes,174.6,Earlier internal version,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-08,2026.597,Internal model Aug 2026,175.8,Internal,Internal release,Yes,175.8,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-09,2026.687,Opus 5.5,177.4,Top released,Internal release,Yes,177.4,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-09,2026.723,Fable 5.2,179.4,Top released,Internal release,Yes,179.4,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-09,2026.731,Internal model Sep 2026,181.8,Internal,Internal release,Yes,181.8,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time
+2026-11,2026.857,Internal model Nov 2026,186.3,Internal,Internal release,Yes,186.3,,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier#loss-and-eci-trends-over-time

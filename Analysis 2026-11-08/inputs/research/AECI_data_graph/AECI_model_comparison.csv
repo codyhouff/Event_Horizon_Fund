@@ -1,0 +1,31 @@
+Figure2_model,Figure2_month,AECI,ECI_H_model_id,ECI_H_median,ECI_H_benchmark_observations,ECI_H_scale_anchor,AECI_minus_ECI_H,Included_in_primary_comparison
+Claude 2,Jul 2023,117.0,claude-2.0,118.54683,6,no,-1.54683,no
+GPT-4,Jun 2023,120.2,gpt-4-0613,120.47216,24,no,-0.27216,yes
+GPT-4 Turbo,Nov 2023,123.3,gpt-4-1106-preview,122.29154,4,no,1.00846,no
+Claude 3 Opus,Feb 2024,124.2,claude-3-opus-20240229,125.63725,31,no,-1.43725,yes
+GPT-4o,May 2024,127.3,gpt-4o-2024-05-13,128.15501,31,no,-0.85501,yes
+3.5 Sonnet,Jun 2024,130.0,claude-3-5-sonnet-20240620,130.00000,26,yes,0.00000,no
+o1-preview,Sep 2024,134.4,o1-preview-2024-09-12,136.12966,21,no,-1.72966,yes
+Opus 4.1 (no thinking),Jul 2025,139.4,claude-opus-4-1-20250805_none,140.69034,10,no,-1.29034,yes
+3.7 Sonnet,Feb 2025,140.5,claude-3-7-sonnet-20250219_16K,140.92658,20,no,-0.42658,yes
+o1,Dec 2024,142.5,o1-2024-12-17_high,140.58254,10,no,1.91746,yes
+Opus 4,May 2025,143.5,claude-opus-4-20250514,143.52195,7,no,-0.02195,no
+Sonnet 4.5,Sep 2025,148.0,claude-sonnet-4-5-20250929,147.02716,11,no,0.97284,yes
+o3,Apr 2025,148.8,o3-2025-04-16_high,147.54976,18,no,1.25024,yes
+GPT-5,Aug 2025,151.6,gpt-5-2025-08-07_high,150.00000,19,yes,1.60000,no
+Opus 4.5,Nov 2025,151.8,claude-opus-4-5-20251101_high,153.97347,5,no,-2.17347,no
+GPT-5.2,Dec 2025,156.4,gpt-5.2-2025-12-11_high,153.64718,8,no,2.75282,no
+Opus 4.6,Jan 2026,157.6,claude-opus-4-6_max,155.33263,17,no,2.26737,yes
+GPT-5.4,Mar 2026,160.2,gpt-5.4-2026-03-05_high,154.63223,7,no,5.56777,no
+Opus 4.7,Apr 2026,161.1,claude-opus-4-7_max,158.10613,12,no,2.99387,yes
+GPT-5.5,Apr 2026,162.6,gpt-5.5_high,161.89948,7,no,0.70052,no
+Opus 4.8,May 2026,164.4,claude-opus-4-8_max,161.41069,16,no,2.98931,yes
+GPT-5.6 Sol,Jul 2026,165.8,gpt-5.6-sol_max,166.23569,21,no,-0.43569,yes
+Mythos Preview,Apr 2026,168.0,claude-mythos-preview,168.91576,5,no,-0.91576,no
+Fable 5,Jun 2026,169.9,claude-fable-5_max,168.01757,17,no,1.88243,yes
+Opus 5,Jul 2026,170.7,claude-opus-5_max,167.94861,20,no,2.75139,yes
+GPT-6 Astra,Sep 2026,173.6,gpt-6-astra_max,176.12531,24,no,-2.52531,yes
+Fable 5.1,Aug 2026,174.6,claude-fable-5-1_max,170.83137,19,no,3.76863,yes
+GPT-6.2 Astra,Nov 2026,176.4,gpt-6.2-astra_max,180.22747,17,no,-3.82747,yes
+Opus 5.5,Sep 2026,177.4,claude-opus-5-5_max,174.27858,21,no,3.12142,yes
+Fable 5.2,Sep 2026,179.4,claude-fable-5-2_max,181.22234,19,no,-1.82234,yes

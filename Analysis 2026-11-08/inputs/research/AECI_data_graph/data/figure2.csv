@@ -1,0 +1,35 @@
+series,x,y,label,labelPlacement,xLabel
+ant,2023.523,117.0,Claude 2,below,Jul 2023
+ant,2024.162,124.2,Claude 3 Opus,hidden,Feb 2024
+ant,2024.457,130.0,3.5 Sonnet,hidden,Jun 2024
+ant,2024.775,132.9,3.6 Sonnet,hidden,Oct 2024
+ant,2025.134,140.5,3.7 Sonnet,hidden,Feb 2025
+ant,2025.378,143.5,Opus 4,below,May 2025
+ant,2025.723,148.0,Sonnet 4.5,hidden,Sep 2025
+ant,2025.882,151.8,Opus 4.5,hidden,Nov 2025
+ant,2026.063,157.6,Opus 4.6,hidden,Jan 2026
+ant,2026.274,161.1,Opus 4.7,hidden,Apr 2026
+ant,2026.378,164.4,Opus 4.8,hidden,May 2026
+ant,2026.413,169.9,Fable 5,hidden,Jun 2026
+ant,2026.539,170.7,Opus 5,hidden,Jul 2026
+ant,2026.597,174.6,Fable 5.1,hidden,Aug 2026
+ant,2026.687,177.4,Opus 5.5,hidden,Sep 2026
+ant,2026.723,179.4,Fable 5.2,hidden,Sep 2026
+oai,2023.446,120.2,GPT-4,,Jun 2023
+oai,2023.846,123.3,GPT-4 Turbo,hidden,Nov 2023
+oai,2024.364,127.3,GPT-4o,hidden,May 2024
+oai,2024.698,134.4,o1-preview,hidden,Sep 2024
+oai,2024.961,142.5,o1,,Dec 2024
+oai,2025.287,148.8,o3,hidden,Apr 2025
+oai,2025.597,151.6,GPT-5,,Aug 2025
+oai,2025.942,156.4,GPT-5.2,hidden,Dec 2025
+oai,2026.172,160.2,GPT-5.4,hidden,Mar 2026
+oai,2026.307,162.6,GPT-5.5,hidden,Apr 2026
+oai,2026.517,165.8,GPT-5.6 Sol,hidden,Jul 2026
+oai,2026.671,173.6,GPT-6 Astra,hidden,Sep 2026
+oai,2026.876,176.4,GPT-6.2 Astra,below,Nov 2026
+oth,2025.572,139.4,Opus 4.1 (no thinking),hidden,Jul 2025
+oth,2026.246,168.0,Mythos Preview,hidden,Apr 2026
+int,2026.597,175.8,Internal model Aug 2026,hidden,Aug 2026
+int,2026.731,181.8,Internal model Sep 2026,hidden,Sep 2026
+int,2026.857,186.3,Internal model Nov 2026,hidden,Nov 2026

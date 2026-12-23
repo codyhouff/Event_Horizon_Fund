@@ -1,0 +1,15 @@
+﻿Reference,Illustration_type,AECI,People_input,Weeks_input,Score_basis,First_observed_model,Plotted,rising_month,pooled_month,constant_month,pace_month,Date_basis,Legacy_training_report_only,combined_first_month_or_quarter,moderate_first_month_or_quarter,linear_first_month_or_quarter
+Average human,Human,120,,,Assumption,Claude 3 Opus,Yes,Feb 2024,Feb 2024,Feb 2024,Feb 2024,Observed,Archived columns follow,Feb 2024,Feb 2024,Feb 2024
+Human expert,Human,170,,,Assumption,Opus 5,Yes,Jul 2026,Jul 2026,Jul 2026,Jul 2026,Observed,Archived columns follow,Jul 2026,Jul 2026,Jul 2026
+AGI,Milestone,195,,,Assumption,,Yes,Jan 2027,Jan 2027,Feb 2027,Mar 2027,Estimated from curves,Archived columns follow,Q1 2027,Q1 2027,Q1 2027
+Average tech company (US),Workload,211.3,32,1,186.3 + 5 * log2(people * weeks),,Yes,May 2027,May 2027,Jun 2027,Sep 2027,Estimated from curves,Archived columns follow,Q2 2027,Q2 2027,Q3 2027
+Strong AGI,Milestone,220,,,Assumption,,Yes,Jun 2027,Jul 2027,Sep 2027,Dec 2027,Estimated from curves,Archived columns follow,Q3 2027,Q3 2027,Q4 2027
+ASI,Milestone,250,,,Assumption,,Yes,Oct 2027,Dec 2027,Apr 2028,Nov 2028,Estimated from curves,Archived columns follow,Q4 2027,Q2 2028,Q4 2028
+Top tech company,Workload,270.7,121000,1,186.3 + 5 * log2(people * weeks),,Yes,Dec 2027,Mar 2028,Aug 2028,Jul 2029,Estimated from curves,Archived columns follow,Q1 2028,Q3 2028,Q3 2029
+All U.S. tech companies,Workload,297.9,5200000,1,186.3 + 5 * log2(people * weeks),,Yes,Jan 2028,Jun 2028,Feb 2029,May 2030,Estimated from curves,Archived columns follow,Q2 2028,Q1 2029,Q2 2030
+Extreme ASI,Milestone,300,,,Assumption,,Yes,Jan 2028,Jun 2028,Feb 2029,Jun 2030,Estimated from curves,Archived columns follow,Q2 2028,Q1 2029,Q2 2030
+Entire U.S. workforce,Workload,323,163493000,1,186.3 + 5 * log2(people * weeks) (nearest whole point),,Yes,Feb 2028,Sep 2028,Jul 2029,Not by 2030,Extrapolation after 300,Archived columns follow,Q3 2028,Q3 2029,Not by 2030
+Entire global workforce,Workload,345,3600000000,1,186.3 + 5 * log2(people * weeks) (nearest whole point),,Yes,Feb 2028,Oct 2028,Nov 2029,Not by 2030,Extrapolation after 300,Archived columns follow,Q4 2028,Q4 2029,Not by 2030
+Civilization-scale intelligence,Milestone,375,,,Assumption,,Yes,Mar 2028,Dec 2028,Apr 2030,Not by 2030,Extrapolation after 300,Archived columns follow,Q4 2028,Q2 2030,Not by 2030
+Post-human intelligence,Milestone,400,,,Assumption,,Yes,Mar 2028,Feb 2029,Sep 2030,Not by 2030,Extrapolation after 300,Archived columns follow,Q1 2029,Q4 2030,Not by 2030
+Beyond human comprehension,Milestone,450,,,Assumption,,Yes,Mar 2028,May 2029,Not by 2030,Not by 2030,Extrapolation after 300,Archived columns follow,Q3 2029,Not by 2030,Not by 2030

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AECI through 2030 · Event Horizon Fund</title>
+<style>
+:root{--ink:#152c3b;--muted:#536879;--teal:#006c60;--paper:#f4f6f6;--rule:#dbe3e5;--soft:#f7f9fa}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1530px;padding:0 3.25% 50px;margin:auto}
+header,.row,.group,.switches,.downloads,.stats,.stat,.check,.controls{display:flex;align-items:center}
+header,.row{justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:18px 0;border-bottom:1px solid #d6dfe1}
+.group,.switches,.downloads,.stats,.controls{gap:10px;flex-wrap:wrap}
+button,input{font:inherit;color:inherit;accent-color:var(--teal)}
+button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:white;border:1px solid #cfdadc;border-radius:6px;font-weight:600;padding:8px 14px;font-size:13px}
+button:hover{background:#eef4f4;border-color:#aabdbf}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #5daea3;outline-offset:3px}
+button.dark{background:#132e3d;color:#fff;border-color:#132e3d}
+button.dark:hover{background:var(--teal)}
+button.link{padding:4px 1px;background:none;border:none;color:var(--teal)}
+button.link:hover{text-decoration:underline}
+a{color:var(--teal);text-underline-offset:3px}
+.small,small{font-size:13px;color:var(--muted)}
+.tag,.brand{font-size:11px;letter-spacing:1.45px;font-weight:700;text-transform:uppercase;color:var(--teal)}
+.brand{font-size:13px;color:var(--ink);letter-spacing:1.6px}
+.div{height:17px;width:1px;background:#c6d3d6;margin:0 6px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(33px,3.2vw,48px);line-height:1.12;letter-spacing:-1.4px;font-family:Georgia,serif;font-weight:500}
+h2{font-size:23px;font-weight:650;letter-spacing:-.5px}
+h3{font-size:16px}
+.heading{padding:23px 2px 22px}
+.heading p{margin-top:7px;color:var(--muted);font-size:14px}
+.stats{gap:25px}
+.stat{gap:12px;line-height:1.35;padding-left:23px;border-left:1px solid #ccdadb}
+.stat b{font-size:28px;font-weight:600;letter-spacing:-.7px}
+.stat div{font-size:12px;color:var(--muted)}
+.stat strong{display:block;color:var(--ink);font-size:13px;font-weight:600}
+section,details{border:1px solid var(--rule);background:white;border-radius:13px;box-shadow:0 2px 4px #19303804;margin-bottom:20px;overflow:hidden}
+.chartbar{padding:13px 21px;border-bottom:1px solid #e4eaeb;gap:10px}
+.switches{gap:18px}
+.check{gap:7px;font-size:13px;font-weight:600;white-space:nowrap;cursor:pointer}
+.check input{margin:0;width:15px;height:15px;cursor:pointer;accent-color:var(--c,var(--teal))}
+.check:has(input:not(:checked)){color:var(--muted);font-weight:400}
+.tabs{display:flex;padding:3px;background:#edf1f3;border-radius:7px}
+.tabs button{background:transparent;border-color:transparent;padding:5px 12px;color:var(--muted);font-size:12px}
+.tabs [aria-pressed=true]{color:var(--ink);background:white;box-shadow:0 1px 4px #0d2b3d1b}
+.tabs button:hover{color:var(--teal)}
+.scroll{overflow-x:auto}
+#plotArea{padding:4px 12px 0}
+#chart{min-width:1000px;position:relative;touch-action:pan-x pan-y}
+#chart svg{display:block}
+#chart [data-ref]{cursor:pointer}
+[role=tooltip]{pointer-events:none;display:none;position:absolute;z-index:3;color:white;background:#122d3bf7;border:1px solid #163849;border-radius:8px;box-shadow:0 5px 20px #06202222;padding:12px 14px;font-size:12px;min-width:196px;max-width:325px}
+[role=tooltip] strong{color:#9eddd4;display:block;font-size:11px;text-transform:uppercase;letter-spacing:.8px;margin-bottom:6px}
+[role=tooltip] p{display:flex;justify-content:space-between;gap:20px;line-height:1.8}
+[role=tooltip] span{display:block;color:#d4e1e3;margin-top:5px;font-size:11px}
+#guide,.paperGuide{position:absolute;width:1px;pointer-events:none;display:none;border-left:1px dashed #334f5daa}
+.notes{display:flex;flex-wrap:wrap;align-items:center;gap:8px 19px;padding:6px 22px 9px;border-top:1px solid #e2e9eb;font-size:12px;color:var(--muted)}
+.notes span{display:inline-flex;align-items:center;gap:7px}
+.key{display:inline-block;width:9px;height:9px;border-radius:50%;background:#1574b5}
+.hollow{background:white;border:1.6px solid #1574b5}
+.diamond{background:#de651c;border-radius:0;transform:rotate(45deg);margin-right:1px}
+.fitkey{width:18px;height:3px;background:#cd3645}
+.plotKeys,.bands{display:flex;align-items:center;flex-wrap:wrap;gap:7px 15px}
+.plotKeys{background:#fafcfd;padding:9px 21px;border-bottom:1px solid #e4eaeb;font-size:12px;color:var(--muted)}
+.plotKeys>span{display:inline-flex;align-items:center;gap:6px}
+.bands{flex:1 1 auto}
+.bands .check{font-size:12px}
+.bands[hidden]{display:none}
+.bands label{color:var(--c)}
+.bands a{margin-left:auto;font-weight:600}
+.bandLegend{display:inline-flex;gap:7px;align-items:center}
+.bandLegend i{width:16px;height:14px;display:inline-block;background:#405b792e;border-radius:3px}
+.bandLegend .middle{background:#405b7973}
+.bandLegend .median{width:20px;height:0;border-top:2.5px dashed #536879}
+#paperGraph{min-width:1110px;position:relative}
+#paperGraph svg{display:block}
+#paperSection .lead{border-bottom:1px solid var(--rule)}
+.paperTitle{padding-top:7px;margin:6px 0 0;border-top:1px solid #ffffff36}
+[role=tooltip] p{white-space:nowrap}
+strong+.paperTitle{margin-top:0;border:none;padding-top:0}
+@media print{#paperGraph{min-width:0}#paperGraph svg{width:100%;height:auto}}
+#chart [data-model]{cursor:help}
+.notes .hint{margin:0 auto}
+.emphasis{background:#f5f9f9;color:#395567;padding:12px 22px;font-size:13px;border-top:1px solid #e2e9eb}
+.emphasis b{color:#183e46}
+.lead{padding:20px 23px 16px;align-items:flex-start}
+.lead p{color:var(--muted);font-size:14px;margin-top:4px;max-width:870px}
+table{width:100%;text-align:left;font-size:14px;border-collapse:collapse;white-space:nowrap}
+th{font-weight:600;color:var(--muted);font-size:12px;background:var(--soft)}
+td,th{padding:10px 16px;border-top:1px solid #e5ebed;text-align:right}
+td:first-child,th:first-child{text-align:left;padding-left:23px}
+td:last-child,th:last-child{padding-right:24px}
+tr:hover td{background:#f7fafb}
+#levels td{padding-top:8px;padding-bottom:8px}
+#levels .check{font-size:14px;gap:10px}
+#levels td:nth-child(2),#levels th:nth-child(2){text-align:left}
+td.observed{color:var(--muted)}
+.number{padding:5px 7px;border:1px solid #cdd9dc;background:#fbfcfd;border-radius:5px;text-align:right;width:78px;font-size:14px;font-variant-numeric:tabular-nums}
+.number:focus{background:white}
+.number:invalid{border-color:#bd5035}
+.people{width:128px;font-size:13px}
+#levels tr:has(input[type=checkbox]:not(:checked)) td{color:#697c8a}
+.work{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.work .link{font-size:12px}
+.after{padding:16px 23px 18px;background:#fafcfc;border-top:1px solid var(--rule)}
+.after p{max-width:1080px;margin-top:7px;font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px}
+#annual th,#annual td{text-align:right}
+#annual th:first-child,#annual td:first-child{text-align:left}
+#annual-pooled td{background:#f1f7f6;font-weight:650}
+.context{padding:20px 23px}
+.context p{margin:9px 0 0;font-size:14px;color:var(--muted)}
+.context strong{color:var(--ink)}
+.research{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;padding:17px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);gap:10px}
+.research b,.research span{display:block}
+.research b{font-size:19px;letter-spacing:-.4px}
+.research span{font-size:12px;color:var(--muted)}
+summary{cursor:pointer;padding:17px 23px;font-size:16px;font-weight:600}
+details summary:hover{background:#fafcfc}
+.details{padding:0 23px 20px;font-size:14px}
+.details p{max-width:1070px;color:var(--muted);margin:9px 0}
+#rawHistory td:nth-child(2),#rawHistory th:nth-child(2){text-align:left}
+#quarterTable tr:nth-child(4n) td{background:#f2f7f7;font-weight:600}
+footer{font-size:12px;color:var(--muted)}
+@media(max-width:1120px){.stat:first-child{padding-left:0;border:none}.stats{gap:18px}.grid{grid-template-columns:1fr;gap:0}.notes .hint{margin-left:0}.stat b{font-size:24px}main{padding:0 12px 28px}}
+@media(max-width:760px){header{gap:12px}.heading{padding:17px 4px}.stats{gap:12px}.stat{gap:6px;padding-left:10px}.stat b{font-size:21px}.stat strong,.stat div{font-size:11px}.brand{font-size:11px}.switches{gap:12px}.lead,.context,.chartbar,.notes,.after,.emphasis{padding:14px}.notes{gap:8px 15px}.research b{font-size:16px}.group .tag,.group .div{display:none}.heading p{font-size:13px}#plotArea{padding:0}.tabs button{padding:6px 10px}h2{font-size:20px}}
+@media print{body{background:white}main{padding:0}header button,.downloads,.hint,button.link,.tabs{display:none}section{break-inside:avoid}#chart{min-width:0}#chart svg{width:100%;height:auto}.scroll{overflow:visible}td,th{padding:6px}table{font-size:11px}.grid{display:block}details:not([open]){display:none}@page{size:landscape;margin:10mm}}
+#weightCheck{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px}
+#weightCheck label{display:flex;align-items:center;gap:12px}
+#risingWeight{accent-color:#155eaa;width:180px}
+#weightResult{font-size:15px;color:#155eaa;font-weight:650}
+#outlook svg{display:block;width:100%;height:auto;min-width:970px}
+#levels td,#levels th,#quarterTable td,#quarterTable th{padding-left:9px;padding-right:9px}
+#levels td:first-child,#levels th:first-child,#quarterTable td:first-child,#quarterTable th:first-child{padding-left:18px}
+#levels .cross-pooled,#levels th:nth-child(5),#quarterTable :is(th,td):nth-child(3){background:#e8f6f2;color:#006656;font-weight:650}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="group">
+    <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#162f3e"/><circle cx="20" cy="20" r="10" stroke="#93ddce" stroke-width="1.8" fill="none"/><ellipse cx="20" cy="20" rx="21" ry="4" transform="rotate(-28 20 20)" stroke="#f4f6f6" stroke-width="1.5" fill="none"/></svg>
+    <span class="brand">Event Horizon Fund</span><i class="div"></i><span class="tag">AI Research</span>
+  </div>
+  <div class="downloads">
+    <span class="small">23 Dec 2026</span><i class="div"></i>
+    <button id="reset">Reset</button>
+    <button id="save" class="dark"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 6l4 4 4-4M2 10v4h12v-4" stroke="currentColor" fill="none" stroke-width="1.5"/></svg>Save scenario PNG</button>
+  </div>
+</header>
+<div class="row heading">
+  <div><h1>AECI through 2030</h1>
+    <p>Anthropic’s version of the Epoch Capabilities Index · Forecast review and long-range scenarios.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="latest"></b><div><strong>Latest internal</strong>Nov 2026</div></div>
+    <div class="stat"><b id="released"></b><div><strong>Highest released</strong>Fable 5.2 · Sep 2026</div></div>
+  </div>
+</div>
+<section aria-label="Forecast comparison">
+  <div class="scroll" id="outlook"></div>
+  <div class="row lead">
+    <div><h2>Use both elasticity assumptions</h2>
+    <p>The pooled median reaches 300 in June 2028 assuming no deliberate delays. The rising and constant paths reach it 13 months apart. <a href="#annualSection">See year-end values</a> and test optional overrides.</p>
+    <p><a href="#references">Compare threshold dates</a> · <a href="#paperSection">Inspect the source ranges</a> · <a href="#qData">See quarterly values</a></p></div>
+    <div class="controls"><button data-csv="quarterly">Forecast CSV</button><button class="dark" id="outlookSave">Save outlook PNG</button></div>
+  </div>
+  <div class="after">
+    <div id="weightCheck">
+      <label for="risingWeight"><b>Weight on rising elasticity</b><input id="risingWeight" type="range" min="0" max="100" step="25" value="50"></label>
+      <output id="weightResult" for="risingWeight"></output>
+    </div>
+    <p>Only this date changes. The rest of the weight goes to constant elasticity. The chart and tables always weight the two groups equally in the pooled estimate.</p>
+    <p><b>What might push the date back?</b> Anthropic <a href="https://www.anthropic.com/news/risk-report-updates">delayed pretraining</a> and <a href="https://www.anthropic.com/news/piloting-a-speed-limit">tested a 14-day wait</a> for capabilities research. The effect on AECI is still unknown.</p>
+  </div>
+</section>
+<section aria-label="AECI graph">
+  <div class="lead"><h2>Model history and four forecasts through 2030</h2>
+    <p>Dashed curves extend the forecasts above 300. Arrows show when they leave the chart. <a href="#annualSection">See year-end values</a></p></div>
+  <div class="row chartbar">
+    <div id="switches" class="switches"></div>
+    <div class="tabs" aria-label="Chart range">
+      <button data-view="full" aria-pressed="true">Full range</button>
+      <button data-view="focus" aria-pressed="false">Tall chart</button>
+      <button data-view="zoom" aria-pressed="false">100–450</button>
+      <button data-view="history" aria-pressed="false">History</button>
+    </div>
+  </div>
+  <div class="plotKeys">
+    <span><i class="fitkey"></i>Historical fit</span>
+    <span><i class="key"></i>Released high</span>
+    <span><i class="key hollow"></i>Below prior high</span>
+    <span><i class="key diamond"></i>Internal model</span>
+    <span id="oaiKey" style="display:none">▲ OpenAI comparator</span>
+  <div id="bands" class="bands">
+    <b>Anthropic ranges</b>
+    <label class="check" style="--c:#bc4c18"><input type="checkbox" data-band="constant" checked>Constant</label>
+    <label class="check" style="--c:#155eaa"><input type="checkbox" data-band="rising" checked>Rising</label>
+    <span class="bandLegend"><i class="median"></i>Above 300</span>
+    <span class="bandLegend"><i class="middle"></i>Middle 50%</span>
+    <span class="bandLegend"><i></i>All 108 cases</span>
+    <a href="#paperSection">Compare ↓</a>
+  </div>
+  </div>
+  <div class="scroll" id="plotArea"><div id="chart"></div></div>
+  <div class="notes">
+    <span class="hint" id="hint">Hover or tap a date to inspect it. Select a line label to edit its value.</span>
+  </div>
+  <div class="emphasis"><b>Horizontal lines are hypothetical.</b> Company and workforce scores illustrate workloads. <span id="bandNote">Shading shows the two families of cases in Anthropic’s Figure 2 and stops at 300 AECI.</span></div>
+</section>
+<section id="paperSection">
+  <div class="row lead">
+    <div><h2>Anthropic’s paths to 300 AECI</h2>
+    <p>Each shaded panel covers 108 cases without deliberate pacing. The green lines show three examples of uneven progress. Hover or tap a forecast to inspect a quarter.</p></div>
+    <div class="controls"><button id="paperCsv">Ranges CSV</button><button class="dark" id="paperSave">Save comparison PNG</button></div>
+  </div>
+  <div class="scroll"><div id="paperGraph"></div></div>
+  <div class="emphasis">The percentages describe shares of modeled cases. They do not measure probabilities. Values are approximate and stop at 300 AECI, the upper limit of <a data-source="figure">Anthropic’s Figure 2 on page 5</a>.</div>
+</section>
+<section id="references">
+  <div class="row lead">
+    <div><h2>When does each path cross a line?</h2>
+      <p>Change a score or hide its line. Dates show the first observed month or the estimated crossing month. Dates above 300 use extrapolations. “Outside range” means a path reached the reporting limit of 650 before the requested score.</p></div>
+    <div class="controls"><button id="lines">Hide lines</button><button data-csv="crossings">Crossings CSV</button></div>
+  </div>
+  <div class="scroll"><table id="levels"><thead><tr><th>Reference line</th><th>Basis</th><th>AECI</th><th>Rising elasticity</th><th>Pooled median</th><th>Constant elasticity</th><th>Steady 2026 pace</th></tr></thead><tbody></tbody></table></div>
+  <div class="after">
+    <div class="work"><b>Company and workforce comparisons</b><label>Weeks per person <input class="number" type="number" id="weeks" min="0.1" max="520" step="0.1" value="1"></label>
+      <button class="link" id="recalc">Recalculate all five</button></div>
+    <p>One person-week starts at 186.3. Each doubling adds five points. The formula treats all work as one long software task. This ignores parallel execution, coordination, judgment and reliability. Edit headcounts or type a score to override the formula.</p>
+    <p>The average U.S. tech company uses <a data-source="census">32 jobs per high-tech firm</a>. The other examples use <a data-source="microsoft">Microsoft’s U.S. workforce</a> and about <a data-source="industry">5.2 million U.S. tech-industry jobs</a>. Each source defines its workforce differently.</p>
+    <p>The two workforce lines use <a data-source="bls">163.5 million employed people in the U.S.</a> and <a data-source="ilo">roughly 3.6 billion worldwide</a>. Their scores round to whole points. The labels at 375, 400 and 450 are speculative and have no measured AECI equivalents.</p>
+  </div>
+</section>
+<div class="grid" id="annualSection">
+  <section>
+    <div class="lead"><h2>Year-end scenarios</h2><p>Auto continues each curve. To test a fixed annual gain after 300, type the number of points per year. Clear the field to restore the curve.</p></div>
+    <div class="scroll"><table id="annual"><thead><tr><th>Path</th><th>2027</th><th>2028</th><th>Override / yr</th><th>2029</th><th>2030</th></tr></thead><tbody></tbody></table></div>
+    <div class="after"><p>* Extrapolated above 300. The faster scenarios can grow without bound. We report 650+ after a path reaches 650 and leave larger scores unspecified.</p></div>
+  </section>
+  <section class="context">
+    <span class="tag">Research context</span><h2>What the paper says about 300</h2>
+    <div class="research">
+      <div><span>Rising elasticity</span><b>Jan 2028</b><span>94% by end 2028</span></div>
+      <div><span>Baseline</span><b>Jun 2028</b><span>69% by end 2028</span></div>
+      <div><span>Constant elasticity</span><b>Feb 2029</b><span>44% by end 2028</span></div>
+    </div>
+    <p>These are median dates and shares of simulated cases in <a data-source="paper">Anthropic’s working paper</a> without deliberate pacing. The percentages describe the authors’ parameter choices. They do not give probabilities.</p>
+    <p><strong>300 is a research reference.</strong> Calling it “Extreme ASI” is an editable interpretation. The dashed extensions above 300 are local scenarios.</p>
+  </section>
+</div>
+<details id="qData">
+  <summary>Quarterly forecasts · 2027–2030</summary>
+  <div class="row details"><span class="small">* Extrapolated above 300. The reporting limit is 650.</span><button data-csv="quarterly">Forecast CSV</button></div>
+  <div class="scroll"><table id="quarterTable"><thead><tr><th>Quarter end</th><th>Rising elasticity</th><th>Pooled median</th><th>Constant elasticity</th><th>Steady 2026 pace</th></tr></thead><tbody></tbody></table></div>
+</details>
+<details>
+  <summary>Historical scores · 21 Anthropic models</summary>
+  <div class="row details"><span class="small">A record is the highest Anthropic score so far, including internal models.</span><button data-csv="history">History CSV</button></div>
+  <div class="scroll"><table id="rawHistory"><thead><tr><th>Month</th><th>Model</th><th>Figure 2 group</th><th>AECI</th><th>Running high</th><th>Date basis</th></tr></thead><tbody></tbody></table></div>
+</details>
+<details id="methods">
+  <summary>Sources, assumptions and calculation notes</summary>
+  <div class="details">
+    <p><a data-source="history">Anthropic, Measuring model capabilities for pacing the frontier, Figure 2</a> (4 Dec 2026). Historical coordinates use the embedded chart data. Claude 2 uses public release, other Claude points use internal dates and Fable 5.1 is an early version. Two August 2026 points share a date.</p>
+    <p>The optional OpenAI triangles show 13 public-setting comparisons from the same figure. Anthropic used its best internal settings. The two series are not directly comparable. Only Anthropic observations determine the running high and historical crossing dates.</p>
+    <p>We extracted the contours from the <a data-source="figure">paper’s Figure 2</a> and read the quarterly values by linear interpolation. “300+” means a path reached the chart ceiling by that date. The darker band spans the 25th to 75th percentiles and the lighter band spans the minimum to maximum within each family. These ranges describe modeled cases under each compute assumption. The separate panels retain the paper’s historical points and pace lines. Manual overrides leave the paper’s curves unchanged.</p>
+    <p><a data-source="paper">Jones et al., Recursive Self-Improvement and the Pace of AI Progress</a> (10 Dec 2026), Figure 2 and sections 1 and 7. The pooled median reaches 300 in June 2028. The forecasting paper and the December 4 article use slightly different data vintages.</p>
+    <p>For the outlook we fit 108 constant and 108 rising cases to the paper’s 18 frontier points, using the midpoint of each interval in the grid for research returns. The pooled curve uses the median crossing time at each score. The steady path continues the paper’s fitted 2026 pace.</p>
+    <p>Above 300, we continue the same 216 fitted cases and recompute the median time to each score within each family and across all cases. The extensions align with the date and slope of each solid line at 300. The steady pace continues at about 32.3 points per year. A manual override replaces the selected dashed curve with a straight line. All values above 300 are local estimates.</p>
+    <p>The red historical fit uses the reference chart’s rounded equation, 57.8 + 379 / (2029.825 − year). It summarizes the 18 record highs and leaves the individual observations and crossing dates unchanged. The historical fit ends at the final model observation.</p>
+    <p>Workload scores equal 186.3 + 5 × log₂(people × weeks). Company scores round to tenths and workforce scores to whole points. The paper associates roughly five points with a doubling of the human time needed for software tasks completed at 50% success. Applying that relationship to aggregated work is an illustrative extrapolation. It cannot establish that an AI could operate or replace a company.</p>
+    <p>The <a data-source="bls">U.S. Bureau of Labor Statistics</a> reports 163,493,000 employed people in 2025, excluding October. The <a data-source="ilo">ILO’s 2026 projections</a> imply about 3.6 billion employed people worldwide after subtracting 186 million unemployed from a labor force of about 3.8 billion.</p>
+    <p>For the average firm, the <a data-source="census">Census Bureau’s 2023 high-tech series</a> counts 7,769,229 jobs across 243,414 firms. The mean rounds to 32 jobs per firm. Census classifies industries by their share of STEM jobs.</p>
+    <p>Microsoft reported about 121,000 full-time U.S. employees as of 30 June in its <a data-source="microsoft">2026 annual report</a>. <a data-source="industry">CompTIA’s March 2026 release</a> reported more than 5.2 million people at U.S. tech companies in February, including nontechnical roles. Its industry definition differs from the Census definition.</p>
+    <p>Edits last for this session. Save a PNG or CSV to keep them. Reset restores all defaults.</p>
+  </div>
+</details>
+<footer class="row"><span>Event Horizon Fund &nbsp; / &nbsp; AI capabilities &nbsp; · &nbsp; 23 December 2026</span><a href="#references">Edit reference lines ↑</a></footer>
+</main>
+<script type="module">
+/* ANALYSIS */
+/* CHART */
+const data = /* DATA */
+/* CONTROLS */
+</script>
+</body>
+</html>

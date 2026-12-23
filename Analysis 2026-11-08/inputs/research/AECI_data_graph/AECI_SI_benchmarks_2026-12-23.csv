@@ -1,0 +1,10 @@
+SI_snapshot,ID,Benchmark,Scored_models,SI_midpoint,Site_est_AECI_midpoint,Site_est_AECI_p05,Site_est_AECI_p95,Slope,Highest_in_snapshot,Highest_pct_in_snapshot,Illustrative_pct_190,Illustrative_pct_195,Illustrative_pct_200,Illustrative_pct_210,Illustrative_pct_220,Source
+2026-12-23,bg-remote-labor-index,Remote Labor Index,17,176.652,180.6,,,0.163,Fable 5.2,41.3,82.23,91.27,95.94,99.18,99.84,https://www.remotelabor.ai/
+2026-12-23,terminalbench-4.1,Terminal-Bench 4.1,67,166.1783,169.4577213,165.1268625,177.6895836,0.1319198755,Opus 5.6,73.0,93.76,96.67,98.25,99.53,99.87,https://www.tbench.ai/
+2026-12-23,gdpx-software-engineering,GDPx: Software engineering,32,177.1515,180.4487063,175.8510861,188.6109405,0.2619044765,Sonnet 5.6,66.67,92.42,97.84,99.41,99.96,100.0,https://gdpx.semianalysis.com
+2026-12-23,gdpx-chip-design,GDPx: Chip design,33,178.6482,182.0585727,177.6325272,190.3353954,0.3067418804,Opus 5.6,61.05,91.95,98.15,99.59,99.98,100.0,https://gdpx.semianalysis.com
+2026-12-23,gdpx-rsi,GDPx: Recursive self-improvement,32,183.808,187.2904619,181.9228251,195.7722216,0.09336153906,GPT-6.3 Astra,38.71,56.29,67.26,76.61,89.29,95.49,https://gdpx.semianalysis.com
+2026-12-23,swe-sweep,SWE-Sweep,32,190.0343,193.5468008,186.6409098,202.5375536,0.1157075651,GPT-6.3 Astra,13.9,39.88,54.19,67.85,87.03,95.52,https://swesweep.com/
+2026-12-23,gdpx-legal,GDPx: Legal,32,205.2214,209.4107098,187.5266246,259.3264116,0.1812558659,GPT-6.2 Astra,1.67,2.88,6.84,15.37,52.67,87.21,https://gdpx.semianalysis.com
+2026-12-23,blind-hard,GameFeel RE Blind Hard v1.5.3,36,199.252,203.7,188.4,266.5,0.123,Opus 5.6-preview,11.14,15.64,25.54,38.81,68.46,88.13,https://kodasdream.github.io/gamefeel-benchmark/
+2026-12-23,blind-extra-hard,GameFeel RE Blind Extra Hard,17,209.2777,213.5921986,190.1336024,257.1711168,0.1530038744,Gemini 4 Neon,1.18,2.63,5.5,11.11,36.6,72.72,https://kodasdream.github.io/gamefeel-benchmark/#explorer/re/score/blind-extra-hard
