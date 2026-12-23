@@ -3,6 +3,7 @@
 Thumbs.db
 .vscode/
 .idea/
+Personal_Workspace*.code-workspace
 
 # Cursor local state
 .cursor/
@@ -33,6 +34,12 @@ Archive/
 
 # Sensitive deployment planning details
 **/Deployment Strategy/
+**/forecast_audit/pre_revision/Deployment Strategy *.md
+**/forecast_audit/pre_revision/Deployment Strategy *.pdf
+
+# Local PDF review images can include private deployment pages
+**/codex_initial_deep_dive/deployment_preview_*.png
+**/codex_final_review/data/preview_*.png
 
 # Confidential third-party investor letters (not ours to publish)
 **/Leopold_Aschenbrenner/
