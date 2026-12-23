@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compute after ASI · Event Horizon Fund</title>
+<style>
+:root{--navy:#123549;--green:#006c60;--grey:#496677;--paper:#f3f6f5;--line:#d8e3e2;--gold:#a34b28}
+*{box-sizing:border-box}
+body{margin:0;color:var(--navy);background:var(--paper);font:16px/1.48 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102f44;color:white;border-bottom:4px solid #6fc7a8}main,.head{max-width:1150px;margin:auto;padding:28px clamp(14px,4vw,40px)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,4vw,48px);line-height:1.2;letter-spacing:-1px;margin:14px 0 6px}
+h2{font-size:clamp(23px,3.2vw,30px);line-height:1.2;letter-spacing:-.65px;margin-bottom:7px}
+h3{font-size:17px;margin:20px 0 6px}
+.intro{max-width:770px;color:#d7e8ea}
+a{color:var(--green);text-underline-offset:3px}
+header a{color:#fff}nav,.buttons,.row,.barlabel{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row,.barlabel{justify-content:space-between}
+nav{margin-top:20px;gap:12px 20px;font-size:14px}
+button,select{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #b2c7c5;border-radius:6px;background:white;color:var(--navy);cursor:pointer}
+button:hover,button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+header button{background:transparent;color:white}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d79a2e;outline-offset:3px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:1.55px;text-transform:uppercase;color:var(--green);margin-bottom:9px}
+header .kicker{color:#a8e2d3;margin:0}
+section{padding:clamp(16px,3vw,30px);border:1px solid var(--line);border-radius:13px;background:white;margin-bottom:22px;scroll-margin-top:10px}
+.split{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.26fr);gap:clamp(20px,4vw,44px);margin:24px 0 16px}
+.buttons{margin-top:20px}
+small,footer,.minor{font-size:14px;color:var(--grey)}
+label{font-size:15px;display:block;font-weight:600}
+label+label{margin-top:13px}
+output{color:var(--green)}
+input[type=range]{display:block;width:100%;height:22px;accent-color:var(--green);margin:2px 0 0}
+.result{background:#f0f6f5;padding:clamp(14px,2vw,22px);border-radius:8px;min-width:0}
+.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:14px;border-bottom:1px solid #cbdedb}
+.metric{font-size:13px;font-weight:600;color:var(--grey)}
+.metric span{display:block;font-size:clamp(22px,3vw,31px);letter-spacing:-.75px;line-height:1.15;color:var(--green);font-weight:700;margin-top:3px}
+.metric .loss{color:var(--gold)}
+.track{background:#d8e6e6;border-radius:3px;height:14px;margin:4px 0 9px;overflow:hidden;display:flex}
+.band{height:100%;background:var(--green)}.band.slate{background:#46778e}.band.gold{background:#c27342}
+.barlabel{font-size:14px}
+.result p{font-size:15px;margin-top:12px}
+details{padding-top:13px;border-top:1px solid var(--line);font-size:14px}
+summary{font-weight:600;color:var(--green);cursor:pointer}details p{margin:8px 0}
+.scroll{overflow:auto;max-width:100%;margin:9px 0}
+table{width:100%;text-align:right;border-collapse:collapse;white-space:nowrap;background:white;font-size:14px}
+th,td{padding:7px 9px;border-bottom:1px solid #d0e1df}
+th{color:white;background:#183e55}
+td:last-child{color:var(--green);font-weight:bold}
+th:first-child,td:first-child{text-align:left}
+tr:last-child{background:#e1efea}
+footer{padding-bottom:20px}
+@media(max-width:740px){.split{grid-template-columns:1fr}.buttons{gap:6px}main,.head{padding:18px 12px}.row{gap:6px}label{font-size:14px}.metrics{gap:12px}section{margin-bottom:14px}nav{gap:8px 14px}}
+@media print{body{background:white;print-color-adjust:exact}nav,button{display:none}section{break-inside:avoid}.split{grid-template-columns:1fr 1.4fr}.scroll{overflow:visible}table{font-size:11px}}
+</style>
+</head>
+<body>
+<header id="top"><div class="head">
+<div class="row"><span class="kicker">Event Horizon Fund &nbsp; / &nbsp; Research 02</span><button id="reset" type="button">Reset all</button></div>
+<h1>Compute after ASI</h1>
+<p class="intro">How much useful work can a site deliver? Who earns money when demand grows? Try two independent scenarios. The assumptions illustrate possible outcomes for superintelligence.</p>
+<nav><a href="#site">Work and energy</a><a href="#market">Supplier economics</a><a href="Compute_after_ASI.pdf">Read the note ↗</a><a href="compute/supplier_tests.csv">13 company tests</a></nav>
+</div></header>
+<main>
+<noscript>Please enable JavaScript for the controls. The PDF contains worked examples.</noscript>
+<section id="site">
+<div class="kicker">01 &nbsp; / &nbsp; One operating site</div>
+<h2>Could a data center match a company’s workload?</h2>
+<p>Compare accepted work with 121,000 people working 40 hours a week. Count every GPU-hour spent on attempts and retries. Review time reduces the human hours saved.</p>
+<div class="split">
+<div id="sinputs"></div>
+<div class="result" id="sresults" aria-live="polite"></div>
+</div>
+<details><summary>How we count the work and costs</summary>
+<p>One accepted hour is output that would take a skilled person one hour to achieve at the same quality. The model assumes divisible, independent tasks and enough paying demand. It cannot estimate the performance of a real company or the number of jobs displaced.</p>
+<p>The site averages 0.4 kW per idle unit and 1.4 kW per busy unit including host equipment. Facility power is 1.20 times IT power. Each unit costs $40,000 installed with a 10% annual cost of capital, zero residual value and $4,000 of other annual costs excluding power and human review. The model deducts review effort from output at equal labor value. Training and any extra rights fees are excluded.</p>
+<a href="compute/site_cases.csv">Download the site cases</a>
+</details>
+</section>
+<section id="market">
+<div class="kicker">02 &nbsp; / &nbsp; A four-year industry scenario</div>
+<h2>Does more work translate into supplier profits?</h2>
+<p>Each scenario starts at 1×. Compare stronger demand with a loss of pricing power. Choose two 30× demand cases to see why the supplier’s outcome can change.</p>
+<div class="buttons" id="presets"></div>
+<div class="split">
+<div id="finputs"></div>
+<div class="result" id="fresults" aria-live="polite"></div>
+</div>
+<details><summary>How the fleet and supplier are modeled</summary>
+<p>The starting fleet is mature. Annual purchases initially replace 25% of installed units. Retire one quarter each year and buy enough new units to fill any gap. Unused survivors stay installed. Active units equal job volume divided by software efficiency and throughput per unit. The whole fleet receives those improvements, a simplification for older hardware.</p>
+<p>The vendor sells a component for each unit it wins. Its component price moves with equipment prices. Market share retained is relative to its starting share. Retaining 75% of a 20% share gives 15%. Volume, price, share and efficiencies compound to the selected levels over four years. Gross margin moves in equal steps from 60% and excludes operating costs, capital spending and tax. All prices are hypothetical.</p>
+<a href="compute/fleet_paths.csv">Download all annual paths</a>
+</details>
+</section>
+<footer>Event Horizon Fund · 21 December 2026 · Works offline. Changes reset on reload. <a href="#top">Back to top</a></footer>
+</main>
+<script>
+/*MODEL*/
+const el=id=>document.getElementById(id);
+const num=(n,d=0)=>n.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});
+const mult=x=>num(x,x>0&&x<.1?3:2)+"×";
+const siteSpecs=[
+ ["chips","GPUs installed",10000,500000,10000,x=>num(x)],
+ ["use","Utilization",.10,1,.05,x=>num(x*100)+"%"],
+ ["gpuHours","GPU-hours per accepted hour",.1,15,.1,x=>num(x,1)],
+ ["review","Human review per hour",0,.9,.05,x=>num(x*60)+" min"],
+ ["usdMwh","Electricity price",20,250,5,x=>"$"+num(x)+"/MWh"],
+ ["life","Useful life",2,8,1,x=>num(x)+" years"]
+];
+const fleetSpecs=[
+ ["jobs","Completed work",1,100,1,x=>x+"×"],
+ ["software","Software efficiency",1,16,.5,x=>x+"×"],
+ ["speed","Throughput per unit",1,6,.5,x=>x+"×"],
+ ["price","Unit price vs. starting price",.1,1.5,.05,x=>num(100*x)+"%"],
+ ["share","Starting market share retained",.1,1,.05,x=>num(100*x)+"%"],
+ ["margin","Final gross margin",.05,.85,.05,x=>num(100*x)+"%"]
+];
+function addInputs(prefix,specs,source) {
+ for(const [key,title,min,max,step] of specs) {
+  const label=document.createElement("label");
+  label.htmlFor=key;
+  label.innerHTML='<span class="row"><span>'+title+'</span><output id="'+key+'Value" for="'+key+'"></output></span>'+
+   '<input type="range" min="'+min+'" max="'+max+'" step="'+step+'" id="'+key+'" value="'+source[key]+'">';
+  el(prefix+"inputs").appendChild(label);
+  el(key).addEventListener("input",update);
+ }
+}
+function inputs(specs) {
+ const data={};
+ for(const [key,,,,,format] of specs) {
+  data[key]=Number(el(key).value);
+  el(key+"Value").value=format(data[key]);
+  el(key).setAttribute('aria-valuetext',format(data[key]));
+ }
+ return data;
+}
+function metric(label,value,loss=false){
+ return '<div class="metric">'+label+'<span class="'+(loss?'loss':'')+'">'+value+'</span></div>';
+}
+function bar(label,n,maximum,description,style=""){
+ return '<div class="barlabel"><span>'+label+'</span><b>'+description+'</b></div><div class="track" aria-hidden="true"><div class="band '+style+'" style="width:'+n*100/maximum+'%"></div></div>';
+}
+function update(){
+ const s=site(inputs(siteSpecs)),p=inputs(fleetSpecs),series=fleet(p),t=series[4];
+ const max=Math.max(s.grossWorkweeks,121000);
+ el("sresults").innerHTML='<div class="metrics">'+metric("Net 40-hour weeks per week",num(s.netWorkweeks))+
+ metric("Cost per net hour","$"+num(s.usdPerNetHour,2))+metric("Average site load",num(s.avgMw,1)+" MW")+
+ metric("Electricity per year",num(s.annualTwh,2)+" TWh")+'</div><h3>Weekly work at equal quality</h3>'+
+ bar("Company comparison",121000,max,"121,000","slate")+
+ bar("Accepted before review",s.grossWorkweeks,max,num(s.grossWorkweeks),"slate")+
+ bar("After human review",s.netWorkweeks,max,num(s.netWorkweeks))+
+ '<p>At this scale the site delivers <b>'+num(100*s.netWorkweeks/121000,1)+'%</b> of the reference workload. Matching it requires at most <b>'+num(s.maxGpuHoursAt121k,3)+'</b> GPU-hours per accepted hour.</p>'+
+ '<p>Annual electricity costs <b>$'+num(s.energyUsd/1e6,1)+'M</b>, or '+num(s.energyShare*100,1)+'% of the modeled cost. Each net hour consumes '+num(s.kwhPerNetHour,2)+' kWh.</p>';
+
+ const max2=Math.max(1,t.shipmentIndex,t.supplierSales,t.supplierGrossProfit);
+ el("fresults").innerHTML='<div class="metrics">'+metric("Active units",mult(t.activeUnits))+
+ metric("Fleet replacement value",mult(t.activeFleetValue))+metric("Supplier revenue",mult(t.supplierSales))+
+ metric("Supplier gross profit",mult(t.supplierGrossProfit),t.supplierGrossProfit<1)+'</div><h3>Year four vs. the starting year</h3>'+
+ bar("Starting level",1,max2,"1.00×","slate")+
+ bar("Industry shipments",t.shipmentIndex,max2,mult(t.shipmentIndex),"slate")+
+ bar("Supplier revenue",t.supplierSales,max2,mult(t.supplierSales))+
+ bar("Supplier gross profit",t.supplierGrossProfit,max2,mult(t.supplierGrossProfit),t.supplierGrossProfit<1?"gold":"")+
+ '<p>Gross profit '+(Math.abs(t.supplierGrossProfit-1)<0.00001?"is unchanged":(t.supplierGrossProfit>1?"rises ":"falls ")+num(Math.abs(100*(t.supplierGrossProfit-1)),1)+"%")+
+ '. Keeping fleet replacement value flat requires <b>'+mult(p.software*p.speed/p.price)+'</b> as many jobs.</p>'+
+ '<div class="scroll" role="region" tabindex="0" aria-label="Annual path"><table><thead><tr><th>Year</th><th>Active</th><th>Shipments</th><th>Sales</th><th>Gross profit</th></tr></thead><tbody>'+
+ series.map(r=>'<tr><td>'+r.year+'</td>'+[r.activeUnits,r.shipmentIndex,r.supplierSales,r.supplierGrossProfit].map(y=>'<td>'+mult(y)+'</td>').join("")+'</tr>').join("")+
+ '</tbody></table></div><small>Active units and annual flow measures each have their own starting value of 1×.</small>';
+ for(const btn of el("presets").children){
+   const target={...fleetBase,...cases[btn.dataset.name]};
+   btn.setAttribute('aria-pressed',Object.keys(p).every(k=>p[k]===target[k]));
+ }
+}
+function apply(specs,source){
+ for(const [key] of specs) el(key).value=source[key];
+ update();
+}
+addInputs('s',siteSpecs,siteBase);
+addInputs('f',fleetSpecs,fleetBase);
+for(const [name,text] of [["Efficiency wins","3× work"],["Flat fleet value","10× work"],["Strong rebound","30× work"],["Demand grows but economics weaken","30× with severe competition"],["Extreme rebound","100× work"]]){
+ const button=document.createElement('button');
+ button.type='button';button.dataset.name=name;button.textContent=text;
+ button.addEventListener('click',()=>apply(fleetSpecs,{...fleetBase,...cases[name]}));
+ el("presets").appendChild(button);
+}
+el("reset").addEventListener("click",()=>{apply(siteSpecs,siteBase);apply(fleetSpecs,fleetBase)});
+update();
+</script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>From blueprint to production · Opportunity lab</title>
+<style>
+:root{--ink:#133447;--accent:#006758;--dim:#506578;--bg:#f5f6f2;--line:#d4e0de;--pale:#e1f3eb;--burnt:#a04622}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:16px/1.48 system-ui,"Segoe UI",sans-serif;color:var(--ink)}
+main,header>div{max-width:1180px;margin:auto;padding:0 28px}
+header{color:#f7faf5;background:#102f40;padding:26px 0 30px}
+.row,nav,.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.row{justify-content:space-between}
+.tag{font-size:12px;font-weight:750;letter-spacing:1.7px;text-transform:uppercase;color:#87debf}
+h1{font:normal clamp(32px,4.8vw,50px)/1.13 Georgia,serif;margin:16px 0 6px}
+h2{font-size:23px;letter-spacing:-.5px;margin:0 0 8px}
+h3{margin:0 0 12px;font-size:18px}
+p{margin:8px 0}
+header p,header a{color:#dbebee}
+a{color:var(--accent);text-underline-offset:3px}
+header a,small,.small,footer{font-size:14px}
+nav{gap:24px;border-bottom:1px solid #bbc9c8;margin-bottom:24px}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{font-size:14px;font-weight:650;padding:8px 14px;border:1px solid #c5d3d0;border-radius:7px;background:#fff}
+button:hover{background:#ecfaf5}
+nav button{font-size:16px;background:none;padding:16px 0 13px;border:0;border-bottom:3px solid transparent;border-radius:0;color:var(--dim)}
+nav button[aria-pressed="true"]{color:var(--accent);border-color:var(--accent)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #dc852d;outline-offset:3px}
+.grid{display:grid;grid-template-columns: minmax(310px, .84fr) minmax(0,1.32fr);gap:18px;margin:16px 0}
+.card{border:1px solid var(--line);background:#fff;border-radius:14px;padding:21px;margin-bottom:16px;min-width:0}
+.grid .card{margin:0}
+label{display:flex;flex-direction:column;justify-content:flex-end;gap:5px;font-size:14px;font-weight:600}
+input,select{width:100%;background:#fafcfb;border:1px solid #b2c5c8;font-weight:500;font-size:16px;padding:8px 9px;border-radius:6px;min-width:0}
+input:invalid{border-color:var(--burnt);background:#fff2ea}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 13px}
+.wide{grid-template-columns:repeat(3,minmax(0,1fr))}
+.small,small,footer{color:var(--dim)}
+.summary{padding:17px 19px;background:var(--pale);border-radius:9px;color:#065d51}
+.big{font:normal clamp(34px,4vw,45px)/1.25 Georgia,serif;letter-spacing:-.7px;overflow-wrap:anywhere}
+.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 16px}
+.metric{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--dim)}
+.metric b{display:block;font-size:21px;color:var(--ink);font-weight:650;overflow-wrap:anywhere}
+.negative,.metric b.negative{color:var(--burnt)}
+.bar{display:flex;background:#eff3f3;height:10px;border-radius:2px;overflow:hidden}
+.bar i{background:#078977}
+.bar i.down{background:#c96d3e}
+.barrow{margin:9px 0;font-size:14px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;margin:10px 0}
+th,td{padding:10px 9px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:#fff;background:var(--ink);font-size:13px}
+td:first-child,th:first-child{text-align:left;font-weight:650}
+tbody tr:nth-child(even){background:#f6f8f7}
+td.hot{background:var(--pale);font-weight:700}
+footer{margin:24px 0;padding-top:15px;border-top:1px solid var(--line)}
+.role{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.role p{max-width:67ch}
+summary{font-weight:600;cursor:pointer}
+@media(max-width:850px){.grid,.role{grid-template-columns:1fr} .wide{grid-template-columns:1fr 1fr} nav{gap:14px}}
+@media(max-width:570px){main,header>div{padding:0 14px}header{padding:18px 0}.card{padding:15px}nav{gap:4px;justify-content:space-between}nav button{font-size:14px;padding:12px 2px}.row{gap:5px}.buttons{gap:6px}button{padding:7px 9px}.metric b{font-size:18px}.fields{gap:10px}label{font-size:13px}.tag{font-size:11px}.big{font-size:31px}input{padding:7px 6px}}
+@media print{nav,.buttons{display:none}header{color:#123;background:#fff}header p,header a,.tag{color:#123}.grid{grid-template-columns:1fr}.card{break-inside:avoid}th,td{font-size:10px;padding:5px}th{color:#123}}
+</style></head>
+<body>
+<header><div>
+<div class="row"><span class="tag">Event Horizon Fund &nbsp; / &nbsp; Research 03</span><a href="From_blueprint_to_production.pdf">Read the full report ↗</a></div>
+<h1>From blueprint to production</h1><p>Compare the value of ownership, the capacity to test new ideas and the price of public stocks.</p>
+</div></header>
+<main>
+<nav aria-label="Choose a calculation">
+<button data-panel="offer" aria-pressed="true">Startup offers</button>
+<button data-panel="queue" aria-pressed="false">Validation queue</button>
+<button data-panel="stocks" aria-pressed="false">Stocks</button></nav>
+<noscript>Enable JavaScript to calculate scenarios or open the PDF for the static results.</noscript>
+<section id="offer">
+<div class="row"><h2>How much must your grant pay?</h2>
+<div class="buttons"><button id="arden">Arden example</button><button id="bucket">Bucket example</button><button id="public">Public alternative</button><button id="resetOffer">Reset</button></div></div>
+<p class="small">Compare four years of work. The examples use posted salary ranges. The public alternative assumes $250k of stock at year four for illustration. All values are pretax USD.</p>
+<div class="grid">
+<div class="card"><h3>Offer assumptions</h3>
+<div class="fields">
+<label>Alternative salary ($/yr)<input id="alt" type="number" min="0" max="10000000" step="any" value="325000"></label>
+<label>Startup salary ($/yr)<input id="cash" type="number" min="0" max="10000000" step="any" value="180000"></label>
+<label>Initial grant (%)<input id="grant" type="number" min="0" max="100" step="any" value="1"></label>
+<label>Total dilution (%)<input id="dil" type="number" min="0" max="100" step="any" value="50"></label>
+<label>Grant vested (%)<input id="vest" type="number" min="0" max="100" step="any" value="100"></label>
+<label>Exercise cost ($)<input id="cost" type="number" min="0" max="100000000" step="any" value="20000"></label>
+<label>Liquidity in year<input id="years" type="number" min="4" max="30" step="1" value="4"></label>
+<label>Pay reinvested at (%/yr)<input id="rate" type="number" min="0" max="40" step="any" value="5"></label>
+<label>Alternative equity at exit ($)<input id="other" type="number" min="0" max="1000000000" step="any" value="0"></label>
+<label>Startup exit value ($M)<input id="exit" type="number" min="0" max="1000000" step="any" value="1000"></label>
+</div>
+<p class="small">Use common-equivalent exit value. Multiply the proceeds per common share after investor rights and debt by the fully diluted shares at exit.</p></div>
+<div class="card" id="offerOut" aria-live="polite"></div></div>
+<div class="card"><div class="role"><div><h3>Which roles would you compare?</h3>
+<label>Employer and role<select id="role"></select></label><p id="terms"></p><p class="small">This selector shows recruiting information. It leaves your assumptions above unchanged.</p>
+<a href="implementation/employers.csv">Open all 12 employer profiles</a></div>
+<div id="pitch"></div></div></div>
+<details class="card"><summary>Model assumptions and limitations</summary>
+<p>Reinvest the difference in annual pay at each year end through year four. Assume equal cash compensation thereafter. Add any net alternative grant proceeds valued at the same liquidity date. No adjustments for relocation, taxes, benefits or job loss. Enter the total strike cost of the portion expected to vest. Exercise happens at exit only if profitable. Early exercise can put cash at risk.</p>
+<p>Initial ownership is fully diluted at grant. Multiply it by the percentage left after dilution and the vested fraction. A real payout requires a share-by-share analysis of the exit terms. The two-outcome illustration allows only the selected outcome or worthless stock. It cannot estimate your probability of success.</p></details>
+</section>
+<section id="queue" hidden>
+<div class="row"><h2>What is waiting to be tested?</h2>
+<div class="buttons"><button id="baseQueue">Design accelerates</button><button id="doubleQueue">Double capacity</button><button id="autoQueue">Labs catch up</button></div></div>
+<p class="small">Count only distinct, funded projects. Each project uses one equivalent validation slot. Start with no waiting work.</p>
+<div class="grid"><div class="card">
+<h3>Research assumptions</h3><div class="fields">
+<label>Projects per year<input id="projects" type="number" min="0" max="10000000" value="500"></label>
+<label>Slots per year<input id="slots" type="number" min="0" max="10000000" value="100"></label>
+<label>Screened out (%)<input id="filter" type="number" min="0" max="100" step="any" value="0"></label>
+<label>Pass validation (%)<input id="pass" type="number" min="0" max="100" step="any" value="20"></label>
+<label>Years of arrivals<input id="duration" type="number" min="1" max="30" value="5"></label>
+</div><p>Improving screening reduces the queue. Improving the pass rate increases useful results from completed tests.</p><p class="small">A successful test may still leave regulatory approval, plant construction, customer adoption and delivery ahead.</p>
+</div><div class="card" id="queueOut" aria-live="polite"></div></div>
+<div class="card"><h3>What would prove there is a bottleneck?</h3>
+<p>Look for funded projects waiting longer to use the same equipment, repeat orders and a rising price per instrument-hour. Compare those observations with the cost of adding capacity and how fast new designs become obsolete.</p>
+<p class="small">Projects, capacity and rates stay constant within a scenario. The queue ignores cancellations, rework and unequal test lengths. Results are expected counts. For uneven workloads, enter weighted project equivalents.</p></div>
+</section>
+<section id="stocks" hidden>
+<div class="row"><h2>Which earnings assumptions justify the price?</h2><button id="resetStocks">Reset</button></div>
+<p class="small">Closing prices on December 22, 2026 · Trailing diluted earnings per share · Exit on December 31, 2030</p>
+<div class="card"><div class="fields wide">
+<label>Target price return (%/yr)<input id="want" type="number" min="-50" max="100" step="any" value="12"></label>
+<label>Exit price / earnings multiple<input id="multiple" type="number" min="1" max="200" step="any" value="25"></label>
+<label>Assumed EPS growth (%/yr)<input id="growth" type="number" min="-90" max="200" step="any" value="15"></label>
+</div><div id="stocksOut" aria-live="polite"></div>
+<p class="small">The highlighted column gives the annual EPS growth needed for the target return. The last column uses your assumed earnings growth instead. These are price sensitivities. They exclude dividends, fees and taxes. Select a ticker to read the issuer report.</p></div>
+<div class="card"><label>Review company evidence<select id="stock"></select></label>
+<div id="evidence"></div>
+<p class="small">A single P/E assumption across sectors is a stress test. Check normalized earnings and per-share cash generation, especially when profits are tiny or near a cycle peak. Quotes are a dated snapshot.</p>
+<a href="implementation/companies.csv">Input data and sources</a> · <a href="implementation/hurdles.csv">20×, 25× and 30× comparisons</a></div>
+</section>
+<footer>Research snapshot · December 23, 2026 · Works offline. Inputs stay in this page and reset on reload. External sources require a connection.</footer>
+</main>
+<script>
+"use strict";
+const data={"stocks": [{"ticker": "ROK", "company": "Rockwell Automation", "close_date": "2026-12-22", "close_usd": "397.36", "ttm_end": "2026-09", "ttm_eps_usd": "12.54", "exposure": "Controls and plant software", "issuer_evidence": "FY26 organic sales +8%, organic annual recurring revenue +5%.", "why_it_could_win": "Installed controls and technician training protect repeat upgrades.", "monitor": "Software growth, segment margin and cash conversion", "failure_case": "Software becomes interchangeable and projects require more custom engineering.", "issuer_source": "https://www.rockwellautomation.com/en-id/company/news/press-releases/Rockwell-Automation-Reports-Fourth-Quarter-and-Full-Year-2026-Results-Introduces-Fiscal-2027-Guidance.html", "price_source": "https://stockanalysis.com/stocks/rok/history/", "eps_source": "https://stockanalysis.com/stocks/rok/financials/"}, {"ticker": "CGNX", "company": "Cognex", "close_date": "2026-12-22", "close_usd": "48.64", "ttm_end": "2026-10", "ttm_eps_usd": "1.43", "exposure": "Machine vision", "issuer_evidence": "Q3 revenue $313M, up 13%. RealSense closed Dec 2.", "why_it_could_win": "Inspection can scale across production lines.", "monitor": "Organic growth, operating margins and RealSense cash returns", "failure_case": "Low-cost cameras or general vision models take the pricing premium.", "issuer_source": "https://investor.cognex.com/2026-11-04-Cognex-Reports-Third-Quarter-2026-Results", "price_source": "https://stockanalysis.com/stocks/cgnx/history/", "eps_source": "https://stockanalysis.com/stocks/cgnx/financials/"}, {"ticker": "KLAC", "company": "KLA", "close_date": "2026-12-22", "close_usd": "138.40", "ttm_end": "2026-09", "ttm_eps_usd": "3.99", "exposure": "Semiconductor inspection", "issuer_evidence": "FY27 Q1 revenue $4.14B and free cash flow $1.34B.", "why_it_could_win": "More complex manufacturing increases the importance of process control.", "monitor": "Process control spending, service cash and customer capex", "failure_case": "Equipment downturn, export limits or multiple compression.", "issuer_source": "https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000032/exhibit991earningsrelease0.htm", "price_source": "https://stockanalysis.com/stocks/klac/history/", "eps_source": "https://stockanalysis.com/stocks/klac/financials/"}, {"ticker": "TER", "company": "Teradyne", "close_date": "2026-12-22", "close_usd": "223.92", "ttm_end": "2026-09", "ttm_eps_usd": "8.71", "exposure": "Chip test and industrial robotics", "issuer_evidence": "Q3 robotics $96M, semiconductor test $1072M, total $1306M.", "why_it_could_win": "Test intensity can rise with complexity. Robotics is smaller upside.", "monitor": "Through-cycle test earnings, robotics profit and recurring demand", "failure_case": "Peak semiconductor earnings overstate normalized profit.", "issuer_source": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results", "price_source": "https://stockanalysis.com/stocks/ter/history/", "eps_source": "https://stockanalysis.com/stocks/ter/financials/"}, {"ticker": "ETN", "company": "Eaton", "close_date": "2026-12-22", "close_usd": "329.44", "ttm_end": "2026-09", "ttm_eps_usd": "10.01", "exposure": "Plant electrification", "issuer_evidence": "Q3 Electrical backlog +46% year over year.", "why_it_could_win": "Electrical gear is needed across many new industrial sites.", "monitor": "Backlog conversion, segment margin, working capital", "failure_case": "Order duplication or supply catching up compresses pricing.", "issuer_source": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-reports-record-third-quarter-2026-results.html", "price_source": "https://stockanalysis.com/stocks/etn/history/", "eps_source": "https://stockanalysis.com/stocks/etn/financials/"}, {"ticker": "VRT", "company": "Vertiv", "close_date": "2026-12-22", "close_usd": "181.71", "ttm_end": "2026-09", "ttm_eps_usd": "5.35", "exposure": "Data center power and cooling", "issuer_evidence": "Q3 organic orders up over 100% year over year.", "why_it_could_win": "Deployment needs supported critical equipment.", "monitor": "Organic orders converted into cash and service renewals", "failure_case": "Customers slow builds or standardize equipment.", "issuer_source": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx", "price_source": "https://stockanalysis.com/stocks/vrt/history/", "eps_source": "https://stockanalysis.com/stocks/vrt/financials/"}, {"ticker": "TMO", "company": "Thermo Fisher", "close_date": "2026-12-22", "close_usd": "718.05", "ttm_end": "2026-09", "ttm_eps_usd": "18.97", "exposure": "Lab equipment, services and consumables", "issuer_evidence": "Q3 organic revenue +6% and total revenue $12.14B.", "why_it_could_win": "More funded experiments can increase consumable and service volume.", "monitor": "Organic growth versus recurring spend and instrument utilization", "failure_case": "Better simulation reduces experiments per successful result.", "issuer_source": "https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Reports-Third-Quarter-2026-Results/", "price_source": "https://stockanalysis.com/stocks/tmo/history/", "eps_source": "https://stockanalysis.com/stocks/tmo/financials/"}, {"ticker": "DHR", "company": "Danaher", "close_date": "2026-12-22", "close_usd": "237.43", "ttm_end": "2026-09", "ttm_eps_usd": "6.10", "exposure": "Life science tools and process equipment", "issuer_evidence": "Q3 core revenue +3% and operating cash flow $1.9B.", "why_it_could_win": "Qualified tools and recurring supplies could benefit from scale-up.", "monitor": "Consumable growth and cash return on acquisitions", "failure_case": "Funding pressure, destocking or costly acquisitions dilute gains.", "issuer_source": "https://investors.danaher.com/2026-10-21-Danaher-Reports-Third-Quarter-2026-Results", "price_source": "https://stockanalysis.com/stocks/dhr/history/", "eps_source": "https://stockanalysis.com/stocks/dhr/financials/"}, {"ticker": "ISRG", "company": "Intuitive Surgical", "close_date": "2026-12-22", "close_usd": "431.72", "ttm_end": "2026-09", "ttm_eps_usd": "8.27", "exposure": "Procedure-based robotics", "issuer_evidence": "Q3 combined procedures +15% approximately. Instruments and accessories revenue $1.80B.", "why_it_could_win": "An installed system generates usage-driven sales.", "monitor": "Utilization, procedure growth and price per procedure", "failure_case": "Competition, reimbursement or slowing utilization.", "issuer_source": "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-announces-third-quarter-earnings-6", "price_source": "https://stockanalysis.com/stocks/isrg/history/", "eps_source": "https://stockanalysis.com/stocks/isrg/financials/"}, {"ticker": "SYM", "company": "Symbotic", "close_date": "2026-12-22", "close_usd": "34.03", "ttm_end": "2026-09", "ttm_eps_usd": "0.21", "exposure": "Warehouse automation", "issuer_evidence": "FY26 Walmart represented about 87% of revenue and 47% of backlog.", "why_it_could_win": "More sites can spread standardized system costs.", "monitor": "Customer diversification, acceptance timing and cash per deployment", "failure_case": "A single buyer gains bargaining power. Project delays consume cash.", "issuer_source": "https://ir.symbotic.com/static-files/84f81582-e836-4c1c-8e21-b9cfc9f21065#page=23", "price_source": "https://stockanalysis.com/stocks/sym/history/", "eps_source": "https://stockanalysis.com/stocks/sym/financials/"}], "roles": [{"priority": "1", "company": "Periodic Labs", "role": "Software Engineer, Autonomous Lab", "location": "Menlo Park, CA", "listed_usd_low": "300000", "listed_usd_high": "350000", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "On-site", "category": "Lab automation", "pitch": "Model instrument state, data provenance and recovery with Python and SQL. Target the lab information platform.", "verify": "Show schema migrations and reliable distributed workflows. Verify how much of the job involves instruments versus web administration.", "role_source": "https://jobs.ashbyhq.com/periodic-labs/08f2c766-fdab-41d8-b261-cfb0190a8481/"}, {"priority": "2", "company": "Arden", "role": "Founding Engineer", "location": "San Francisco, CA", "listed_usd_low": "160000", "listed_usd_high": "200000", "listed_equity_pct_low": "0.5", "listed_equity_pct_high": "1.5", "work_pattern": "Plant travel", "category": "Factory software", "pitch": "Own reusable machine integrations and production scheduling. Lead with PLC, Python and operator tools.", "verify": "How many paid plants expanded? What percent of revenue covers custom services? Ask for one reference and the share count.", "role_source": "https://www.ycombinator.com/companies/arden/jobs/ft1wAaN-founding-engineer"}, {"priority": "3", "company": "Physical Intelligence", "role": "Deployments Software Engineer", "location": "San Francisco, CA", "listed_usd_low": "", "listed_usd_high": "", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "Verify", "category": "Robot deployment", "pitch": "Connect manipulation research with Linux vision, distributed tracing and failure recovery.", "verify": "Show tail-latency profiling. Ask how much deployment work returns to the shared runtime and how concessions affect reliability.", "role_source": "https://jobs.ashbyhq.com/physicalintelligence/1e8a741a-d415-4c34-9ac8-eda4c5393e41"}, {"priority": "4", "company": "Hadrian", "role": "Software Engineer, Cell Orchestration", "location": "Los Angeles or Bay Area, CA", "listed_usd_low": "268000", "listed_usd_high": "321000", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "On-site factory work", "category": "Factory software", "pitch": "Build machine interfaces and fault handling. Bring a working orchestration demo and evidence of software depth.", "verify": "Confirm exact level, what the band covers and export eligibility. Test 4+ years of software depth, backend TypeScript and industrial protocols.", "role_source": "https://jobs.ashbyhq.com/hadrian-automation/de3a8ce3-f688-41bc-b2e9-33bd0f3e0782"}, {"priority": "5", "company": "Bucket Robotics", "role": "Forward Deploy Engineer", "location": "San Francisco, CA", "listed_usd_low": "100000", "listed_usd_high": "120000", "listed_equity_pct_low": "0.25", "listed_equity_pct_high": "1.2", "work_pattern": "Up to 30%", "category": "Machine vision", "pitch": "Use multi-camera deployments and automatic capture recovery to build repeatable inspection deployments.", "verify": "Can the deployment team commit production code? Ask for repeat orders, false rejects and installation labor per line.", "role_source": "https://www.ycombinator.com/companies/bucket-robotics/jobs/va6hXZz-forward-deploy-engineer"}, {"priority": "6", "company": "Figure", "role": "Software Integration Engineer", "location": "San Jose, CA", "listed_usd_low": "130000", "listed_usd_high": "250000", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "On-site", "category": "Robot integration", "pitch": "Integrate C++ and Python across controls, hardware and AI. Lead with tests and recovery from interrupted runs.", "verify": "Ask for versioned hardware tests, per-shift intervention rates and access to the production codebase.", "role_source": "https://job-boards.greenhouse.io/figureai/jobs/4618234006"}, {"priority": "7", "company": "Charge Robotics", "role": "Senior Robotics Software Engineer", "location": "San Leandro, CA", "listed_usd_low": "175000", "listed_usd_high": "200000", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "About 10%", "category": "Construction robotics", "pitch": "Connect equipment, motion and sensing on utility solar sites. Show robust robotics software in messy settings.", "verify": "Verify the five-year experience bar, cost per installed unit, field downtime and the ownership grant.", "role_source": "https://www.ycombinator.com/companies/charge-robotics/jobs/puq65cb-senior-robotics-software-engineer"}, {"priority": "8", "company": "Intelligence Factory", "role": "Founding Engineer, Manipulation", "location": "New York, NY", "listed_usd_low": "80000", "listed_usd_high": "200000", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "Verify", "category": "Robot learning", "pitch": "Use published manipulation and visual force research to pursue policy reliability on real robots.", "verify": "Listing header says 0.10\u20132.50%, body 0.10\u20132%. Get written terms. Test training depth, runway and independent customer acceptance.", "role_source": "https://www.ycombinator.com/companies/intelligence-factory/jobs/gTQaSpW-founding-engineer-manipulation"}, {"priority": "9", "company": "Amazon Robotics", "role": "Software Development Engineer, Amazon Robotics", "location": "North Reading or Westboro, MA", "listed_usd_low": "143700", "listed_usd_high": "194400", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "Verify", "category": "Public benchmark", "pitch": "Develop edge and cloud robotics software. Present systems design for many installations and fleet-level monitoring.", "verify": "Request four annual schedules for cash, sign-on and restricted stock. Check the software engineering requirements.", "role_source": "https://www.amazon.jobs/en/jobs/10450137/software-development-engineer-amazon-robotics"}, {"priority": "10", "company": "KLA", "role": "Embedded Software Engineer", "location": "Milpitas, CA", "listed_usd_low": "", "listed_usd_high": "", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "Verify", "category": "Semiconductor inspection", "pitch": "High-speed image capture on Linux fits industrial vision. A systems integration role may fit better than this senior opening.", "verify": "Verify five years of embedded work, kernel drivers and real-time C++. Target an adjacent level if needed.", "role_source": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Embedded-Software-Engineer_2636490"}, {"priority": "11", "company": "NVIDIA", "role": "System Software Engineer, Data Center GPU Compute Diagnostics", "location": "Durham, NC", "listed_usd_low": "", "listed_usd_high": "", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "Verify", "category": "Compute systems", "pitch": "Extend GPU server and Linux testing into rack-level diagnostics.", "verify": "Check depth required in computer architecture, DMA and PCIe. Consider a validation role if device-level work is a gap.", "role_source": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaExternalCareerSite/job/US-NC-Durham/System-Software-Engineer---Data-Center-GPU-Compute-Diagnostics_JR2028394"}, {"priority": "12", "company": "Lila Sciences", "role": "Automation Engineer I/II, Sustaining Engineering & Lab Operations", "location": "Cambridge, MA", "listed_usd_low": "75600", "listed_usd_high": "124800", "listed_equity_pct_low": "", "listed_equity_pct_high": "", "work_pattern": "Second shift on-site", "category": "Lab automation", "pitch": "Use as a comparison for hands-on instrument reliability and support.", "verify": "Seek a platform role with ownership of repeatable tooling. Compare shift and compensation costs.", "role_source": "https://job-boards.greenhouse.io/lilasciences/jobs/4414378009"}], "end": "2030-12-31", "rate": 0.12};
+const el=id=>document.getElementById(id);
+const val=id=>el(id).valueAsNumber;
+const num=(x,n=1)=>x.toLocaleString('en-US',{maximumFractionDigits:n});
+const pct=x=>x.toFixed(1)+'%';
+const usd=(x,n=0)=>x.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:n,minimumFractionDigits:n});
+const compact=x=>!Number.isFinite(x)?'Unreachable':Math.abs(x)>=1e9?usd(x/1e9,3)+'B':Math.abs(x)>=1e6?usd(x/1e6,2)+'M':usd(x);
+const tone=x=>x<0?'negative':'';
+const metric=(label,v,color='')=>'<div class="metric">'+label+'<b class="'+color+'">'+v+'</b></div>';
+const big=(label,v,detail)=>'<div class="summary">'+label+'<div class="big">'+v+'</div>'+detail+'</div>';
+function bar(label,v,max,fmt){
+ return '<div class="barrow"><div class="row"><span>'+label+'</span><b class="'+tone(v)+'">'+fmt(v)+'</b></div><div class="bar"><i class="'+(v<0?'down':'')+'" style="width:'+100*Math.min(1,Math.abs(v)/(max||1))+'%"></i></div></div>';
+}
+function guard(section){
+ const bad=Array.from(el(section).querySelectorAll('input')).find(x=>!x.validity.valid||!Number.isFinite(x.valueAsNumber));
+ if(bad)el(section+'Out').textContent='Enter a valid value for '+bad.parentElement.textContent.trim()+' between '+bad.min+' and '+bad.max+'.';
+ return Boolean(bad);
+}
+function offer(){
+ if(guard('offer'))return;
+ const years=val('years'), stake=val('grant')/100*(1-val('dil')/100)*val('vest')/100;
+ const gap=[1,2,3,4].reduce((a,i)=>a+(val('alt')-val('cash'))*(1+val('rate')/100)**(years-i),val('other'));
+ const cost=val('cost'), exit=val('exit')*1e6;
+ const hurdle=g=>g<=0?0:stake>0?(g+cost)/stake:Infinity;
+ const grant=x=>Math.max(0,x*stake-cost), payout=grant(exit), edge=payout-gap;
+ const chance=gap<=0?'Startup cash alone matches or beats the alternative.':payout<gap?'Even a certain payout at this exit value would fall short.':
+ 'If your only other outcome is worthless startup stock, the selected exit needs a '+(gap/payout*100).toFixed(2)+'% chance for equal average dollars. The actual odds are unknown.';
+ const outcomes=[0,100e6,250e6,1e9,exit].filter((x,i,a)=>a.indexOf(x)===i).sort((a,b)=>a-b);
+ const max=Math.max(...outcomes.map(x=>Math.abs(grant(x)-gap)));
+ el('offerOut').innerHTML=big('Break-even common-equivalent exit',compact(hurdle(gap)), 'To finish $5M ahead, the hurdle is '+compact(hurdle(gap+5e6))+'.')+
+ '<div class="metrics">'+metric('Effective ownership',num(stake*100,5)+'%')+metric('Alternative pay advantage',usd(gap),tone(gap))+metric('Startup equity after strike',compact(payout))+metric('Net startup advantage',compact(edge),tone(edge))+'</div>'+
+ '<h3>Startup advantage in year '+years+'</h3>'+outcomes.map(x=>bar(x===0?'Worthless grant':compact(x)+' exit',grant(x)-gap,max,compact)).join('')+
+ '<p class="small">'+chance+'</p>';
+}
+function queue(){
+ if(guard('queue'))return;
+ const inflow=val('projects')*(1-val('filter')/100), capacity=val('slots'), n=val('duration');
+ let backlog=0, done=0, series=[];
+ for(let y=1;y<=n;y++){
+   const used=Math.min(backlog+inflow,capacity);
+   done+=used;
+   backlog=Math.max(0,backlog+inflow-used);
+   series.push([y,backlog]);
+ }
+ const clear=!backlog?'0 years':capacity?num(backlog/capacity,2)+' years':'No capacity';
+ el('queueOut').innerHTML=big('Time to clear the queue',clear,'Assumes new arrivals stop at the end of year '+n+' and capacity stays fixed.')+
+ '<div class="metrics">'+metric('Entering per year',num(inflow))+metric('Still waiting',num(backlog))+metric('Tests completed',num(done))+metric('Expected passes',num(done*val('pass')/100))+'</div>'+
+ '<h3>Projects still waiting each year</h3>'+series.filter(([i])=>i===1||i===n||i%Math.ceil(n/8)===0).map(([i,x])=>bar('Year '+i,x,backlog,num)).join('')+
+ '<p class="small">'+(inflow>capacity?'At this pace the queue grows by '+num(inflow-capacity)+' projects each year.':'Validation keeps pace with new arrivals.')+'</p>';
+}
+function stocks(){
+ if(guard('stocks'))return;
+ const m=val('multiple'), rows=data.stocks.map(s=>{
+   const p=+s.close_usd,e=+s.ttm_eps_usd,y=(Date.parse(data.end)-Date.parse(s.close_date))/86400000/365.25;
+   const need=p*(1+val('want')/100)**y/m, growth=100*((need/e)**(1/y)-1);
+   return {s,p,e,need,growth,ret:100*((1+val('growth')/100)*(m*e/p)**(1/y)-1)};
+ }).sort((a,b)=>a.growth-b.growth);
+ el('stocksOut').innerHTML='<div class="scroll"><table><thead><tr><th>Company</th><th>Price</th><th>EPS</th><th>Current P/E</th><th>2030 EPS needed</th><th>Growth needed</th><th>Price return / yr</th></tr></thead><tbody>'+
+ rows.map(({s,p,e,need,growth,ret})=>'<tr><td><a href="'+s.issuer_source+'">'+s.ticker+'</a> · '+s.company+'</td><td>'+usd(p,2)+'</td><td>'+usd(e,2)+'</td><td>'+(p/e).toFixed(1)+'×</td><td>'+usd(need,2)+'</td><td class="hot">'+pct(growth)+'</td><td class="'+tone(ret)+'">'+pct(ret)+'</td></tr>').join('')+
+ '</tbody></table></div>';
+}
+function role(){
+ const r=data.roles[el('role').selectedIndex];
+ const cash=r.listed_usd_low?usd(+r.listed_usd_low)+'–'+usd(+r.listed_usd_high):'Pay to verify';
+ const eq=r.listed_equity_pct_low?r.listed_equity_pct_low+'%–'+r.listed_equity_pct_high+'% listed':'Equity range to verify';
+ el('terms').innerHTML=r.location+' · '+r.work_pattern+'<br>'+cash+' · '+eq;
+ el('pitch').innerHTML='<h3>'+r.category+'</h3><p>'+r.pitch+'</p><p><strong>Investigate</strong> · '+r.verify+'</p><a href="'+r.role_source+'">Check original posting ↗</a>';
+}
+function stock(){
+ const s=data.stocks[el('stock').selectedIndex];
+ el('evidence').innerHTML='<p><strong>'+s.exposure+'</strong> · '+s.issuer_evidence+' '+s.why_it_could_win+'</p><p>Track '+s.monitor.toLowerCase()+'. '+s.failure_case+'</p><a href="'+s.issuer_source+'">Issuer report</a> · <a href="'+s.price_source+'">Price history</a> · <a href="'+s.eps_source+'">Financials</a>';
+}
+function reset(section,fields={}){
+ el(section).querySelectorAll('input').forEach(x=>x.value=fields[x.id]??x.defaultValue);
+ ({offer,queue,stocks})[section]();
+}
+for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
+ document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',String(b===x)));
+ document.querySelectorAll('main>section').forEach(x=>x.hidden=x.id!==b.dataset.panel);
+};
+for(const [id,fn] of Object.entries({offer,queue,stocks})){
+ el(id).querySelectorAll('input').forEach(x=>x.addEventListener('input',fn)); fn();
+}
+for(const r of data.roles)el('role').add(new Option(r.company+' · '+r.role));
+for(const s of data.stocks)el('stock').add(new Option(s.ticker+' · '+s.company));
+el('role').onchange=role;el('stock').onchange=stock;
+el('arden').onclick=()=>{reset('offer');el('role').selectedIndex=1;role()};
+el('bucket').onclick=()=>{reset('offer',{cash:110000,grant:0.75});el('role').selectedIndex=4;role()};
+el('public').onclick=()=>{reset('offer',{alt:170000,other:250000});el('role').selectedIndex=8;role()};
+el('resetOffer').onclick=()=>{reset('offer');el('role').selectedIndex=0;role()};
+el('baseQueue').onclick=()=>reset('queue');
+el('doubleQueue').onclick=()=>reset('queue',{slots:200});
+el('autoQueue').onclick=()=>reset('queue',{slots:500});
+el('resetStocks').onclick=()=>reset('stocks');
+role();stock();
+</script></body></html>

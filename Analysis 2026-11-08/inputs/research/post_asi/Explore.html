@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What happens after ASI? · Event Horizon Fund</title>
+<style>
+:root{--ink:#132f43;--a:#076958;--sub:#536777;--pale:#d7ebe3;--weak:#edf3f5;--line:#d7e1e5}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f5;color:var(--ink);font:16px/1.5 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102e40;color:white;border-bottom:5px solid #62ccab}
+.wrap,main{max-width:1100px;margin:auto;padding:30px clamp(16px,4vw,44px)}
+.top,nav,.row,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font-size:clamp(30px,4vw,47px);margin:20px 0 0;line-height:1.16;letter-spacing:-1px}
+h2{font-size:clamp(22px,3vw,28px);margin:0 0 6px;line-height:1.22;letter-spacing:-.4px}
+header p{color:#d4ecee;max-width:740px;margin:10px 0 20px}
+nav{justify-content:flex-start;gap:16px}
+a{color:var(--a);text-underline-offset:3px}
+nav a{color:white;font-size:14px}
+button{cursor:pointer;border-radius:6px;border:1px solid #8fc7b7;color:white;background:transparent;padding:7px 13px;font:inherit;font-size:14px}
+button:hover{background:#1f5160}
+.kicker{font-weight:700;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:var(--a);margin-bottom:9px}
+header .kicker{color:#95e3c8;margin:0}
+section{background:white;padding:clamp(15px,3vw,28px);margin:0 0 22px;border:1px solid var(--line);border-radius:12px;scroll-margin-top:12px}
+p{margin:5px 0 17px}
+.grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(15px,4vw,42px);align-items:center}
+label{display:block;font-size:15px;font-weight:600}
+label+label{margin-top:14px}
+input[type=range]{width:100%;accent-color:var(--a);height:21px;margin:5px 0 0;cursor:pointer}
+output{color:var(--a);font-weight:700}
+.results{padding:18px 20px;background:#f0f7f5;border-radius:7px}
+.stat{display:block;color:var(--a);font-size:32px;font-weight:700;line-height:1.22}
+.note,.caption,footer{color:var(--sub);font-size:14px}
+.note{margin:15px 0 0}
+.caption{margin-bottom:14px}
+.track{height:13px;border-radius:3px;background:#dae6e6;margin:4px 0 9px;overflow:hidden;display:flex}
+.fill{height:100%;background:var(--a)}
+.fill.baseline{background:#728b9a}
+.fill.rest{background:#d9923e}
+.line{font-size:14px}
+.resulttext{margin:9px 0 0;font-size:14px}
+#price .grid{grid-template-columns:1fr 1fr 1fr;align-items:end}
+#price label{margin:0}
+.scroller{overflow-x:auto;margin:15px 0;border-radius:5px}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}
+th,td{text-align:right;padding:9px 12px;border-bottom:1px solid #e0e7e9}
+th{background:#193f56;color:white}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0}
+td:first-child{background:white;font-weight:bold}
+td:last-child{background:#e2f3ec;color:#075c54;font-weight:700}
+tr:nth-child(even) td:not(:last-child){background:#f2f5f6}
+summary{cursor:pointer;color:var(--a);font-weight:600}
+details{font-size:14px}
+footer{padding:0 0 20px}
+@media(max-width:730px){.grid,#price .grid{grid-template-columns:1fr} .wrap,main{padding:18px 12px} .top{align-items:flex-start} .results{padding:14px} nav{gap:12px} body{font-size:15px}}
+@media print{.grid{grid-template-columns:1fr 1fr}section{break-inside:avoid}nav,button{display:none}body{print-color-adjust:exact}th,td{font-size:10px;padding:5px}}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap">
+<div class="top"><span class="kicker">Event Horizon Fund &nbsp; / &nbsp; 21 Dec 2026</span><button type="button" id="reset">Reset assumptions</button></div>
+<h1>What happens after ASI?</h1>
+<p>What changes if expert reasoning becomes cheap? Test four independent examples. The sliders illustrate assumptions about a world with superintelligence. No AECI score determines the results.</p>
+<nav><a href="#time">Delivery time</a><a href="#jobs">Work</a><a href="#fleet">Equipment</a><a href="#price">Share prices</a><a href="Post_ASI.pdf">Read the research ↗</a></nav>
+</div></header>
+<main>
+<noscript>Enable JavaScript for the sliders or read the research PDF above for the worked examples.</noscript>
+<section id="time">
+<div class="kicker">01 &nbsp; / &nbsp; From idea to delivery</div>
+<h2>How quickly could a discovery reach people?</h2>
+<p>Start with a 12-month project. Design comes first, then testing, construction and delivery.</p>
+<div class="grid"><div id="timeControls"></div><div class="results" aria-live="polite" id="timeResult"></div></div>
+<p class="note">The green portion is design. The gold portion includes all other steps. Each phase takes its original time divided by its speed gain. This example assumes no overlap or rework.</p>
+</section>
+<section id="jobs">
+<div class="kicker">02 &nbsp; / &nbsp; Work and demand</div>
+<h2>Would a more productive firm need more people?</h2>
+<p>Imagine 100 people handling 100 cases a week. Vary both the number of new cases and the output of each worker.</p>
+<div class="grid"><div id="jobsControls"></div><div class="results" aria-live="polite" id="jobsResult"></div></div>
+<p class="note">Staff time required equals 100 × demand growth factor ÷ productivity factor. These are full-time equivalents on one task. Hiring, hours, reassignment and wages are separate decisions.</p>
+</section>
+<section id="fleet">
+<div class="kicker">03 &nbsp; / &nbsp; Cost of inference</div>
+<h2>How much demand offsets cheaper computing?</h2>
+<p>Compare new equipment needed to run one kind of AI work at equal quality and utilization.</p>
+<div class="grid"><div id="fleetControls"></div><div class="results" aria-live="polite" id="fleetResult"></div></div>
+<p class="note">Fleet size equals accepted jobs divided by software efficiency and hardware throughput. Multiply by unit price to get replacement value. Annual purchases depend on retirements, training and capacity already in place.</p>
+</section>
+<section id="price">
+<div class="kicker">04 &nbsp; / &nbsp; Valuation sensitivity</div>
+<h2>How fast would earnings have to grow?</h2>
+<p>Start at the 18 December 2026 close and assume a sale on 31 December 2030. Change the desired annual price return, exit price-to-earnings ratio and tax rate used for comparison.</p>
+<div id="priceControls" class="grid"></div>
+<p class="note" id="priceResult" aria-live="polite"></p>
+<div class="scroller" tabindex="0" role="region" aria-label="Required annual earnings growth by company">
+<table><thead><tr><th>Company</th><th>Close</th><th>EPS</th><th>Proxy EPS</th><th>2030 EPS goal</th><th>Growth from EPS</th><th>From proxy</th></tr></thead><tbody id="rows"></tbody></table>
+</div>
+<details><summary>How to read the comparison</summary>
+<p>EPS is reported trailing diluted earnings per share. Proxy EPS uses trailing pretax earnings excluding unusual items, multiplied by one minus the selected tax rate and divided by diluted shares. The proxy uses a common convention that may fit some companies poorly.</p>
+<p>The goal equals closing price compounded at the selected rate over the holding period, divided by the exit multiple. Each growth column is the annual compound rate needed from that starting EPS to reach the goal. This ignores dividends, investor taxes, fees and future changes to the business. A low hurdle can reflect peak earnings.</p>
+</details>
+<p class="note">Illustrative scenarios only. Prices in USD. Company links open the source statements online. <a href="company_inputs.csv">Download the snapshot</a> · <a href="watchlist.csv">Review the evidence</a></p>
+</section>
+<footer>Works offline. Changes last until reset or reload. <a href="#top">Back to top</a></footer>
+</main>
+<script>
+"use strict";
+const snapshot={"companies": [{"ticker": "MSFT", "closing_price_usd": "452.15", "price_date": "2026-12-18", "ttm_period_ending": "2026-09", "trailing_diluted_eps": "19.15", "ebt_ex_unusual_usd_m": "170811", "diluted_shares_m": "7448", "pretax_income_usd_m": "177586", "price_history": "https://finance.yahoo.com/quote/MSFT/history/", "statement": "https://stockanalysis.com/stocks/msft/financials/income-statement/"}, {"ticker": "META", "closing_price_usd": "712.46", "price_date": "2026-12-18", "ttm_period_ending": "2026-09", "trailing_diluted_eps": "29.33", "ebt_ex_unusual_usd_m": "92843", "diluted_shares_m": "2567", "pretax_income_usd_m": "78863", "price_history": "https://finance.yahoo.com/quote/META/history/", "statement": "https://stockanalysis.com/stocks/meta/financials/income-statement/"}, {"ticker": "GOOGL", "closing_price_usd": "282.49", "price_date": "2026-12-18", "ttm_period_ending": "2026-09", "trailing_diluted_eps": "19.12", "ebt_ex_unusual_usd_m": "158528", "diluted_shares_m": "12301", "pretax_income_usd_m": "287637", "price_history": "https://finance.yahoo.com/quote/GOOGL/history/", "statement": "https://stockanalysis.com/stocks/googl/financials/income-statement/"}, {"ticker": "VRT", "closing_price_usd": "191.81", "price_date": "2026-12-18", "ttm_period_ending": "2026-09", "trailing_diluted_eps": "5.35", "ebt_ex_unusual_usd_m": "2713", "diluted_shares_m": "392", "pretax_income_usd_m": "2616", "price_history": "https://finance.yahoo.com/quote/VRT/history/", "statement": "https://stockanalysis.com/stocks/vrt/financials/income-statement/"}, {"ticker": "ROK", "closing_price_usd": "398.15", "price_date": "2026-12-18", "ttm_period_ending": "2026-09", "trailing_diluted_eps": "12.54", "ebt_ex_unusual_usd_m": "1599", "diluted_shares_m": "112", "pretax_income_usd_m": "1685", "price_history": "https://finance.yahoo.com/quote/ROK/history/", "statement": "https://stockanalysis.com/stocks/rok/financials/income-statement/"}, {"ticker": "ISRG", "closing_price_usd": "417.49", "price_date": "2026-12-18", "ttm_period_ending": "2026-09", "trailing_diluted_eps": "8.27", "ebt_ex_unusual_usd_m": "4006", "diluted_shares_m": "357", "pretax_income_usd_m": "3619", "price_history": "https://finance.yahoo.com/quote/ISRG/history/", "statement": "https://stockanalysis.com/stocks/isrg/financials/income-statement/"}, {"ticker": "TER", "closing_price_usd": "245.48", "price_date": "2026-12-18", "ttm_period_ending": "2026-09", "trailing_diluted_eps": "8.71", "ebt_ex_unusual_usd_m": "1610", "diluted_shares_m": "158", "pretax_income_usd_m": "1597", "price_history": "https://finance.yahoo.com/quote/TER/history/", "statement": "https://stockanalysis.com/stocks/ter/financials/income-statement/"}, {"ticker": "DHR", "closing_price_usd": "233.17", "price_date": "2026-12-18", "ttm_period_ending": "2026-09", "trailing_diluted_eps": "6.1", "ebt_ex_unusual_usd_m": "5398", "diluted_shares_m": "709", "pretax_income_usd_m": "4818", "price_history": "https://finance.yahoo.com/quote/DHR/history/", "statement": "https://stockanalysis.com/stocks/dhr/financials/income-statement/"}, {"ticker": "CRM", "closing_price_usd": "157.66", "price_date": "2026-12-18", "ttm_period_ending": "2026-10", "trailing_diluted_eps": "11.14", "ebt_ex_unusual_usd_m": "8685", "diluted_shares_m": "863", "pretax_income_usd_m": "12618", "price_history": "https://finance.yahoo.com/quote/CRM/history/", "statement": "https://stockanalysis.com/stocks/crm/financials/income-statement/"}, {"ticker": "NVDA", "closing_price_usd": "141.22", "price_date": "2026-12-18", "ttm_period_ending": "2026-10", "trailing_diluted_eps": "9.31", "ebt_ex_unusual_usd_m": "239859", "diluted_shares_m": "24323", "pretax_income_usd_m": "270825", "price_history": "https://finance.yahoo.com/quote/NVDA/history/", "statement": "https://stockanalysis.com/stocks/nvda/financials/income-statement/"}], "end": "2030-12-31", "rate": 0.12, "tax": 0.2};
+const el=id=>document.getElementById(id);
+const val=id=>Number(el(id).value);
+const fmt=(x,d=2)=>x.toFixed(d);
+const usd=x=>"$"+fmt(x);
+const controls=[
+["time","share","Share spent on design",0,100,5,20,"%"],
+["time","design","Design speed",1,100,1,10,"×"],
+["time","rest","Speed of remaining steps",1,10,.5,1,"×"],
+["jobs","demand","Cases per week",20,500,5,120,""],
+["jobs","output","Cases per person per week",1,10,.1,2,""],
+["fleet","usage","Completed jobs",1,40,.5,10,"×"],
+["fleet","soft","Software efficiency",1,16,.5,4,"×"],
+["fleet","hard","Hardware throughput per unit",1,6,.5,2,"×"],
+["fleet","unit","Unit price vs. starting price",25,150,5,80,"%"],
+["price","rate","Annual price return",0,30,1,Math.round(100*snapshot.rate),"%"],
+["price","pe","Exit P/E",8,50,1,25,"×"],
+["price","tax","Proxy tax rate",0,40,1,Math.round(100*snapshot.tax),"%"]
+];
+for (const [group,id,label,min,max,step,initial] of controls){
+ const container=document.createElement("div");
+ container.innerHTML='<label for="'+id+'"><span class="row"><span>'+label+'</span><output for="'+id+'" id="read'+id+'"></output></span><input type="range" id="'+id+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+initial+'"></label>';
+ el(group+"Controls").appendChild(container.firstChild);
+ el(id).addEventListener("input",render);
+}
+function bar(name,amount,limit,detail,style="",remainder=0){
+ const segments='<div class="fill '+style+'" style="width:'+100*amount/limit+'%"></div>'+
+ '<div class="fill rest" style="width:'+100*remainder/limit+'%"></div>';
+ return '<div class="line"><span>'+name+'</span><b>'+detail+'</b></div><div class="track" aria-hidden="true">'+segments+'</div>';
+}
+function heading(value,label){
+ return '<span class="stat">'+value+'</span><div class="caption">'+label+'</div>';
+}
+function render(){
+ for(const [,id,,,,,,suffix] of controls) {
+    const reading=el(id).value+suffix;
+    el("read"+id).value=reading;
+    el(id).setAttribute("aria-valuetext",reading);
+ }
+ const initial=12*val("share")/100, other=12-initial;
+ const design=initial/val("design"), rest=other/val("rest"), duration=design+rest;
+ el("timeResult").innerHTML=heading(fmt(duration)+" months","New project duration")+
+ bar("Original",initial,12,"12 months","",other)+bar("Faster process",design,12,fmt(duration)+" months","",rest)+
+ '<p class="resulttext">Saves '+fmt(12-duration)+' months. The remaining steps take '+fmt(rest)+' months.</p>';
+ const workers=val("demand")/val("output"), max=Math.max(100,workers);
+ el("jobsResult").innerHTML=heading(fmt(workers,1),"Full-time equivalents for this work")+
+ bar("Original",100,max,"100","baseline")+bar("New",workers,max,fmt(workers,1))+
+ '<p class="resulttext">At this productivity, '+Math.round(100*val("output"))+' cases per week would keep all 100 people fully occupied.</p>';
+ const capacity=val("soft")*val("hard"), price=val("unit")/100;
+ const units=val("usage")/capacity, value=units*price, limit=Math.max(1,units,value);
+ el("fleetResult").innerHTML=heading(fmt(value)+"×","Fleet replacement value vs. original")+
+ bar("Original",1,limit,"1.00×","baseline")+bar("New fleet size",units,limit,fmt(units)+"×")+
+ bar("Replacement value",value,limit,fmt(value)+"×")+
+ '<p class="resulttext">Matching the original value would take <b>'+fmt(capacity/price)+'×</b> as many completed jobs.</p>';
+ const rate=val("rate")/100, pe=val("pe"), tax=val("tax")/100;
+ el("priceResult").textContent="Required annual earnings growth at a "+pe+"× exit multiple. The reported EPS column uses actual tax results.";
+ el("rows").innerHTML=snapshot.companies.map(r=>{
+  const years=(Date.parse(snapshot.end)-Date.parse(r.price_date))/(86400000*365.25);
+  const close=+r.closing_price_usd, eps=+r.trailing_diluted_eps;
+  const proxy=r.ebt_ex_unusual_usd_m*(1-tax)/r.diluted_shares_m;
+  const goal=close*Math.pow(1+rate,years)/pe;
+  const growth=start=>fmt(100*(Math.pow(goal/start,1/years)-1),1)+"%";
+  return '<tr><td><a href="'+r.statement+'">'+r.ticker+'</a></td>'+
+   [usd(close),usd(eps),usd(proxy),usd(goal),growth(eps),growth(proxy)].map(x=>'<td>'+x+'</td>').join("")+'</tr>';
+ }).join("");
+}
+el("reset").addEventListener("click",()=>{
+ for(const [,id,,,,,initial] of controls) el(id).value=initial;
+ render();
+});
+render();
+</script>
+</body>
+</html>

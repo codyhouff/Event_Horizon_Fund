@@ -1,0 +1,11 @@
+ticker,closing_price_usd,price_date,ttm_period_ending,trailing_diluted_eps,ebt_ex_unusual_usd_m,diluted_shares_m,pretax_income_usd_m,price_history,statement
+MSFT,452.15,2026-12-18,2026-09,19.15,170811,7448,177586,https://finance.yahoo.com/quote/MSFT/history/,https://stockanalysis.com/stocks/msft/financials/income-statement/
+META,712.46,2026-12-18,2026-09,29.33,92843,2567,78863,https://finance.yahoo.com/quote/META/history/,https://stockanalysis.com/stocks/meta/financials/income-statement/
+GOOGL,282.49,2026-12-18,2026-09,19.12,158528,12301,287637,https://finance.yahoo.com/quote/GOOGL/history/,https://stockanalysis.com/stocks/googl/financials/income-statement/
+VRT,191.81,2026-12-18,2026-09,5.35,2713,392,2616,https://finance.yahoo.com/quote/VRT/history/,https://stockanalysis.com/stocks/vrt/financials/income-statement/
+ROK,398.15,2026-12-18,2026-09,12.54,1599,112,1685,https://finance.yahoo.com/quote/ROK/history/,https://stockanalysis.com/stocks/rok/financials/income-statement/
+ISRG,417.49,2026-12-18,2026-09,8.27,4006,357,3619,https://finance.yahoo.com/quote/ISRG/history/,https://stockanalysis.com/stocks/isrg/financials/income-statement/
+TER,245.48,2026-12-18,2026-09,8.71,1610,158,1597,https://finance.yahoo.com/quote/TER/history/,https://stockanalysis.com/stocks/ter/financials/income-statement/
+DHR,233.17,2026-12-18,2026-09,6.1,5398,709,4818,https://finance.yahoo.com/quote/DHR/history/,https://stockanalysis.com/stocks/dhr/financials/income-statement/
+CRM,157.66,2026-12-18,2026-10,11.14,8685,863,12618,https://finance.yahoo.com/quote/CRM/history/,https://stockanalysis.com/stocks/crm/financials/income-statement/
+NVDA,141.22,2026-12-18,2026-10,9.31,239859,24323,270825,https://finance.yahoo.com/quote/NVDA/history/,https://stockanalysis.com/stocks/nvda/financials/income-statement/
