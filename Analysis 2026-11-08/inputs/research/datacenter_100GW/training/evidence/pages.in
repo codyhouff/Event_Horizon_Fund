@@ -1,0 +1,55 @@
+<article id="runs" class="empirical">
+<header><span>01 / 11 &nbsp; · &nbsp; 21 Dec 2026</span>Event Horizon Fund &nbsp; / &nbsp; Training power</header>
+<h1>How big could one training run get?</h1>
+<p class="intro"><b>Two ways to project peak facility power give 4.35 GW and 15.93 GW by the end of 2030.</b> Both use Epoch AI’s model data. Neither determines how many watts a particular AECI score requires.</p>
+<div class="buttons screen"><a href="#by-score">Forecast dates</a> &nbsp; <a href="#calculator">Calculator</a> &nbsp; <a href="#lab-share">AI 2027</a> &nbsp; <a href="AECI_training.pdf">PDF</a> &nbsp; <a href="evidence/training_power.svg">Chart</a> &nbsp; <a href="evidence/quarterly.csv">Quarterly CSV</a> &nbsp; <a href="evidence/README.md">Methods</a></div>
+<div class="trend scroll">@RUNPLOT@</div>
+<p class="note">Each vertical step is 10×. Dark dots mark the highest recorded estimate in each publication year. Light dots mark the other runs. Both projections include facility overhead. The 100 GW line is a comparison for one job.</p>
+<h2>Year-end estimates for a large frontier run</h2>
+<div class="scroll"><table class="check"><thead><tr><th>Quarter</th><th>Power trend</th><th>Compute · 120d</th><th>90 days</th><th>180 days</th></tr></thead><tbody>@YEARLY@</tbody></table></div>
+<p class="note">The last two columns spread the same operations over different durations. The power trend already reflects how training time changed historically. These scenarios share data and have no probability weights.</p>
+<div class="callout"><b>External check.</b> <a href="@pow@">Epoch AI and EPRI</a> estimated 4–16 GW for the largest runs in 2030. That work uses related evidence. A single 100 GW facility load by end-2030 would require the 233 MW Astra estimate to grow <b>4.06× each year</b> over 4.33 years.</div>
+<footer>Data from <a href="@epoch@">Epoch AI’s frontier model file</a>, downloaded 21 December 2026. The <a href="@est@#estimating-power-draw">power field</a> estimates peak facility load using equipment counts, power ratings, server overhead and cooling. It is not a meter reading.</footer>
+</article>
+<article class="empirical" id="power-history">
+<header><span>02 / 11 &nbsp; · &nbsp; Historical fits</span>Event Horizon Fund &nbsp; / &nbsp; Training power</header>
+<h1>Why the two projections diverge</h1>
+<p class="intro">Of 38 frontier language models since 2020 without a listed base model, 32 have training operations, 17 have peak power and 14 have both plus duration. The three plots use those same 14 observations.</p>
+<div class="trend scroll">@SPLIT@</div>
+<p class="note">Logarithmic axes. Throughput divides training operations by elapsed seconds and peak facility watts. It captures utilization, hardware mix and estimation error. It differs from both chip efficiency and algorithmic progress.</p>
+<h2>How the training run changes</h2>
+<p><b>Power trend.</b> A log-linear fit to seven annual highs gives <b>2.05× a year</b>. The 14 complete cases provide a useful check. Operations grow 4.41× per year, duration grows 1.38× and throughput per peak watt grows 1.58×. Dividing the first factor by the other two gives 2.02× annual power growth.</p>
+<p><b>Compute projection.</b> Across all 32 estimates, operations grow <b>4.48× a year</b>. Hold future runs to 120 days and extend the 1.58× throughput trend. Power then grows 2.84× a year. Start with <a href="@gpt@">GPT-6 Astra</a> in September 2026 at 233 MW and 9.4 × 10<sup>26</sup> operations. Epoch’s notes assume 90 days and a lower bound of 100,000 chips. The 120-day projection scales the starting power by 90/120.</p>
+<h2>Would the trend have anticipated the next year’s high?</h2>
+<div class="scroll"><table class="check"><thead><tr><th>Year</th><th>Model held out</th><th>Prior trend</th><th>Epoch peak</th><th>Peak / trend</th></tr></thead><tbody>@HELD@</tbody></table></div>
+<p class="note">For each row, fit annual highs through the preceding year and evaluate at the held-out model’s publication date. The current dataset includes retrospective revisions. Only one eligible model has a power value in 2026.</p>
+<div class="callout"><b>Starting year matters.</b> Dropping 2020 raises the annual peak trend to 2.49× and its end-2030 value to about 14.5 GW. That shift alone nearly closes the gap between the two 2030 projections.</div>
+<footer><a href="evidence/sample.csv">Model records</a> · <a href="evidence/fits.csv">Growth estimates</a> · <a href="evidence/backtest.csv">Historical checks</a> · <a href="https://epoch.ai/trends">Epoch’s broader trends</a>. Model selection and missing hardware disclosures affect the fit.</footer>
+</article>
+<article id="by-score" class="empirical">
+<header><span>03 / 11 &nbsp; · &nbsp; Fund scenarios</span>Event Horizon Fund &nbsp; / &nbsp; AECI milestones</header>
+<h1>What could be running at each date?</h1>
+<p class="intro">At the Combined forecast’s 300 crossing in Q2 2028, the two estimates for one large run are <b>725 MW and 1.17 GW</b>. They describe power at that date. The score itself does not set either number.</p>
+<h2>Quarter and peak facility GW for one job</h2>
+<p>Read each pair as <b>power trend / compute projection</b>. The second assumes 120 days. Both include facility overhead. Each date is the first quarter at or above the milestone in the fund’s <a href="../../AECI_data_graph/AECI_2030.html">AECI chart</a>.</p>
+<div class="scroll"><table class="data empirical-dates"><thead><tr><th>AECI</th><th>Illustrative comparison</th><th>Combined</th><th>Moderate</th><th>Linear</th></tr></thead><tbody>@BYSCORE@</tbody></table></div>
+<p class="note">Two thresholds in the same quarter share the same power estimates. Orange marks scores above the paper’s 300 boundary. “Not by 2030” leaves power blank in the <a href="evidence/at_milestones.csv">download</a>. Workforce labels are illustrative.</p>
+<div class="callout"><b>Why the earlier figures differ.</b> The previous 383 MW and 1.49 GW figures on page 5 represent installed IT for an assumed budget starting at 3 × 10<sup>26</sup> operations. Multiplying by 1.15 for overhead gives about 441 MW and 1.71 GW of peak facility capacity. The new projections use equipment estimates and a different starting scale.</div>
+<footer>For the capability test see page 4. Pages 5–6 keep the original budget for comparison. The independent constant-rate tests remain on pages 10–11.</footer>
+</article>
+<article id="lab-share" class="empirical">
+<header><span>04 / 11 &nbsp; · &nbsp; Capability test</span>Event Horizon Fund &nbsp; / &nbsp; AI research</header>
+<h1>Would 100 GW deliver 300 AECI?</h1>
+<p class="intro"><b>There is no reliable conversion.</b> Of the six models in our <a href="evidence/paired_models.csv">matched sample</a> with AECI and training compute, only GPT-4 and GPT-6 Astra have power estimates too. The comparison below tests how far an older scaling relationship would have to stretch.</p>
+<h2>How much might better algorithms change the answer?</h2>
+<p><a href="https://epoch.ai/publications/algorithmic-progress-in-language-models">Epoch’s pretraining study</a> found roughly half as many operations were needed for the same performance every eight months, about <b>2.83× a year</b>. <a href="@ho@">Anson Ho’s broader judgment</a> is 10× a year, with an upper estimate of 50×. These measures differ. Software can raise quality at the same power, so we test it separately.</p>
+<div class="scroll"><table class="check"><thead><tr><th>Target</th><th>Combined</th><th>2.83×</th><th>10×</th><th>50×</th><th>100 GW IT · 10×</th></tr></thead><tbody>@SCORETEST@</tbody></table></div>
+<p class="note">Cells give hypothetical AECI scores. Start with GPT-6 Astra at 173.6 and add five points per natural log unit of effective compute. The first three tests use the projected operations on page 2. The fourth gives one job all 100 GW of IT for 120 days, equivalent to 115 GW peak facility power at 1.15 PUE.</p>
+<div class="callout"><b>The simple rule and the fund’s forecast disagree.</b> Even at 100 GW IT, this test gives about 231 in Q2 2028. That gap could mean a different relationship, faster research progress or a later crossing. It cannot establish a minimum power requirement.</div>
+<h2>Where AI 2027 puts the rest of the compute</h2>
+<p>The <a href="https://ai-2027.com/research/compute-forecast">AI 2027 compute scenario</a> imagines roughly 10 GW for the leading company and 60 GW worldwide by December 2027. In its Q4 racing case, experiments and synthetic data together take 57% of the leading company’s compute.</p>
+<div class="scroll"><table><thead><tr><th>Experiments</th><th>Synthetic data</th><th>Training</th><th>Research agents</th><th>External use</th><th>Monitoring</th></tr></thead><tbody><tr><td>35%</td><td>22%</td><td>20%</td><td>6%</td><td>13%</td><td>4%</td></tr></tbody></table></div>
+<p class="note">Shares are of compute usage. Of training, 95% is post-training. These are scenario choices, not measured power shares. The local tracker’s company and power scores are provisional.</p>
+<p><b>Implication for a 100 GW fleet.</b> At 1.15 PUE, the end-2030 projections translate to about 3.8 or 13.9 GW of installed IT for one run. Experiments, multiple training jobs and deployed AI workers could absorb the balance. That demand needs separate evidence.</p>
+<footer><a href="@paper@#page=17">Jones et al., pp. 16–17</a> discuss older public ECI slopes. Transferring them to AECI is speculative. <a href="evidence/score_tests.csv">Score tests</a> · <a href="https://epoch.ai/files/Scaling_for_Performance.pdf#page=12">Limits of efficiency measures</a> · <a href="evidence/README.md">AI 2027 notes</a></footer>
+</article>

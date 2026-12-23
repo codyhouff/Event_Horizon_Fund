@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="277" viewBox="0 0 900 277" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="growth_drivers-title"><title id="growth_drivers-title">Annual factors for the same 14 runs. Compute grew 4.41x, duration 1.38x and operations per peak watt-second 1.58x.</title><rect width="100%" height="100%" fill="white"/>
+<text x="154.00" y="23.00" font-size="16" fill="#12394c" font-weight="700" text-anchor="middle">Training operations</text>
+<text x="154.00" y="53.00" font-size="22" fill="#006e61" font-weight="700" text-anchor="middle">4.41× / yr</text>
+<line x1="65.00" x2="281.00" y1="227.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="58.00" y="232.00" font-size="14" fill="#476477" font-weight="400" text-anchor="end">1e22</text>
+<line x1="65.00" x2="281.00" y1="167.80" y2="167.80" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="58.00" y="172.80" font-size="14" fill="#476477" font-weight="400" text-anchor="end">1e24</text>
+<line x1="65.00" x2="281.00" y1="108.60" y2="108.60" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="58.00" y="113.60" font-size="14" fill="#476477" font-weight="400" text-anchor="end">1e26</text>
+<line x1="65.00" x2="65.00" y1="79.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="65.00" y="249.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">2020</text>
+<line x1="173.00" x2="173.00" y1="79.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="173.00" y="249.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">2023</text>
+<line x1="281.00" x2="281.00" y1="79.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="281.00" y="249.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">2026</text>
+<line x1="65.00" x2="252.20" y1="205.22" y2="105.97" stroke="#006e61" stroke-width="2.7" stroke-dasharray="none"/>
+<circle cx="67.66" cy="195.94" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="79.56" cy="182.69" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="82.80" cy="206.93" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="101.99" cy="199.92" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="128.91" cy="169.76" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="134.63" cy="173.72" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="146.17" cy="155.88" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="180.20" cy="128.66" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="197.46" cy="150.77" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="199.63" cy="147.64" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="206.44" cy="117.51" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="225.23" cy="130.64" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="229.07" cy="121.04" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="249.64" cy="92.50" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<text x="154.00" y="272.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">FLOP</text>
+<text x="454.00" y="23.00" font-size="16" fill="#12394c" font-weight="700" text-anchor="middle">Run duration</text>
+<text x="454.00" y="53.00" font-size="22" fill="#006e61" font-weight="700" text-anchor="middle">1.38× / yr</text>
+<line x1="365.00" x2="581.00" y1="227.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="358.00" y="232.00" font-size="14" fill="#476477" font-weight="400" text-anchor="end">10</text>
+<line x1="365.00" x2="581.00" y1="167.80" y2="167.80" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="358.00" y="172.80" font-size="14" fill="#476477" font-weight="400" text-anchor="end">40</text>
+<line x1="365.00" x2="581.00" y1="108.60" y2="108.60" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="358.00" y="113.60" font-size="14" fill="#476477" font-weight="400" text-anchor="end">160</text>
+<line x1="365.00" x2="365.00" y1="79.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="365.00" y="249.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">2020</text>
+<line x1="473.00" x2="473.00" y1="79.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="473.00" y="249.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">2023</text>
+<line x1="581.00" x2="581.00" y1="79.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="581.00" y="249.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">2026</text>
+<line x1="365.00" x2="552.20" y1="190.14" y2="118.55" stroke="#006e61" stroke-width="2.7" stroke-dasharray="none"/>
+<circle cx="367.66" cy="180.09" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="379.56" cy="210.26" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="382.80" cy="165.72" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="401.99" cy="184.58" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="428.91" cy="177.22" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="434.63" cy="169.62" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="446.17" cy="147.73" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="480.20" cy="130.86" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="497.46" cy="103.57" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="499.63" cy="160.01" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="506.44" cy="128.67" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="525.23" cy="132.39" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="529.07" cy="133.53" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="549.64" cy="133.17" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<text x="454.00" y="272.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">Days</text>
+<text x="754.00" y="23.00" font-size="16" fill="#12394c" font-weight="700" text-anchor="middle">Throughput per peak watt</text>
+<text x="754.00" y="53.00" font-size="22" fill="#006e61" font-weight="700" text-anchor="middle">1.58× / yr</text>
+<line x1="665.00" x2="881.00" y1="227.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="658.00" y="232.00" font-size="14" fill="#476477" font-weight="400" text-anchor="end">0.01</text>
+<line x1="665.00" x2="881.00" y1="153.00" y2="153.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="658.00" y="158.00" font-size="14" fill="#476477" font-weight="400" text-anchor="end">0.1</text>
+<line x1="665.00" x2="881.00" y1="79.00" y2="79.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="658.00" y="84.00" font-size="14" fill="#476477" font-weight="400" text-anchor="end">1</text>
+<line x1="665.00" x2="665.00" y1="79.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="665.00" y="249.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">2020</text>
+<line x1="773.00" x2="773.00" y1="79.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="773.00" y="249.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">2023</text>
+<line x1="881.00" x2="881.00" y1="79.00" y2="227.00" stroke="#d9e4e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="881.00" y="249.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">2026</text>
+<line x1="665.00" x2="852.20" y1="195.12" y2="118.76" stroke="#006e61" stroke-width="2.7" stroke-dasharray="none"/>
+<circle cx="667.66" cy="178.07" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="679.56" cy="176.49" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="682.80" cy="216.24" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="701.99" cy="184.38" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="728.91" cy="157.97" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="734.63" cy="174.45" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="746.17" cy="150.27" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="780.20" cy="145.00" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="797.46" cy="162.56" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="799.63" cy="151.16" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="806.44" cy="139.84" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="825.23" cy="121.36" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="829.07" cy="127.98" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<circle cx="849.64" cy="107.70" r="4.8" fill="#12394c" stroke="white" stroke-width="1.4"/>
+<text x="754.00" y="272.00" font-size="14" fill="#476477" font-weight="400" text-anchor="middle">TFLOP/s per peak site watt</text>
+</svg>

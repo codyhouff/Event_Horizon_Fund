@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 GW · Where to build</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#18394a;background:#f1f5f4;font:16px/1.48 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{color:white;background:#103348;border-bottom:4px solid #53c5a6}.wrap,main{max-width:1150px;margin:auto;padding:28px clamp(16px,4vw,36px)}
+.top,nav,.row,.barlabel{display:flex;align-items:center;flex-wrap:wrap;gap:8px 15px;justify-content:space-between}
+nav{margin-top:17px;justify-content:flex-start;font-size:14px}
+a{color:#00665c;text-underline-offset:3px}header a{color:#fff}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(32px,5vw,48px);line-height:1.14;margin-top:20px;letter-spacing:-1.4px}
+h2{font-size:clamp(22px,3.5vw,29px);line-height:1.16;letter-spacing:-.55px}h3{font-size:17px;margin-top:15px}
+header p{max-width:810px;color:#dbebed}
+button,select{border:1px solid #96b4b5;font:inherit;color:#16394f;background:white;border-radius:6px;font-size:14px;padding:7px 12px;cursor:pointer;max-width:100%}
+button{background:transparent;color:white}
+button:hover{background:#06685f}
+section{padding:clamp(16px,3vw,28px);background:white;border-radius:12px;margin-bottom:22px;border:1px solid #d7e3e3;scroll-margin-top:10px}
+.tag{color:#087463;letter-spacing:1.6px;font-weight:bold;text-transform:uppercase;font-size:12px;margin-bottom:9px}
+header .tag{color:#9bdec9;margin:0}
+.two{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.3fr);gap:clamp(20px,3vw,40px);margin-top:20px}
+.panel{border-radius:8px;padding:20px;background:#eff6f5;min-width:0;align-self:start}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:14px;border-bottom:1px solid #c6d9d6}
+small,footer,.note{font-size:14px;color:#4e6979}
+.metric{font-size:13px;font-weight:600;color:#486070}
+.metric b{display:block;color:#00685c;font-size:clamp(22px,3vw,30px);line-height:1.12;letter-spacing:-.7px;margin-top:4px}
+label{display:block;font-size:14.5px;font-weight:600}
+label+label{margin-top:12px}
+input[type=range]{cursor:pointer;accent-color:#007b68;width:100%;height:20px;margin:4px 0 0}
+select{display:block;width:100%;margin-top:6px}
+output{color:#006d62}
+.track{height:13px;background:#d7e6e4;border-radius:4px;overflow:hidden;margin:4px 0 8px}
+.band{height:100%;background:#0b806e}.barlabel{font-size:14px}
+.note{margin:12px 0 0}
+details{margin-top:16px;border-top:1px solid #dce6e6;padding-top:10px}
+summary{font-weight:600;color:#006858;cursor:pointer}
+details p{margin-top:9px;font-size:14px}
+.visual{overflow:auto;margin-top:18px}.visual svg{display:block;width:100%;height:auto;min-width:630px}
+.scroll{overflow:auto}.scroll table{white-space:nowrap;width:100%;font-size:14px;border-collapse:collapse}
+td,th{text-align:right;padding:9px 12px;border-bottom:1px solid #d9e3e6}th{color:white;background:#163b53}td:first-child,th:first-child{text-align:left}
+td:last-child{color:#8f3c22}tr:nth-child(even){background:#eff6f5}
+.alert{border-left:3px solid #b65932;padding:8px 12px;background:#fff6ed;color:#76331d}
+@media(max-width:720px){.two{grid-template-columns:minmax(0,1fr)}.wrap,main{padding:18px 12px}.panel{padding:14px}section{margin-bottom:14px}.stats{gap:14px}.metric b{font-size:22px}.barlabel{gap:5px}nav{gap:8px 14px}}
+</style></head><body>
+<header id="top"><div class="wrap">
+<div class="top"><div class="tag">Event Horizon Fund &nbsp; / &nbsp; 21 Dec 2026</div><button id="reset">Reset assumptions</button></div>
+<h1>Where to build 100 GW</h1>
+<p>Start with a fleet of land-based campuses. Test the power bill, the cost of faster equipment replacement, and the price at which moving equipment offshore or into orbit could pay.</p>
+<nav><a href="#scale">Campus costs</a><a href="#power">Power mix</a><a href="#ocean">Ocean and orbit</a><a href="100GW_study.pdf">Study PDF ↗</a><a href="model/README.md">Methods</a></nav>
+</div></header>
+<main>
+<noscript>Enable JavaScript for scenarios, or read the study PDF for the default results.</noscript>
+<section id="scale">
+<div class="tag">01 &nbsp; / &nbsp; Size and cost</div>
+<h2>How much infrastructure would it take?</h2>
+<p>Here the power rating can describe either the computer equipment or the utility connection. Costs scale in proportion to IT size. Change the delivered price to test a power bid.</p>
+<div class="two"><div id="first">
+<label>Definition of capacity<select id="basis"><option value="it">Rated computing equipment (IT)</option><option value="meter">Total facility at the selected PUE</option></select></label>
+</div><div class="panel" id="site" aria-live="polite"></div></div>
+<details><summary>See the 100 GW reference layout and cost boundary</summary>
+<div class="visual" tabindex="0"><svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" font-family="Segoe UI, Arial, sans-serif">
+<rect width="960" height="290" rx="12" fill="#edf4f4"/>
+<text x="24" y="30" fill="#13334b" font-weight="700" text-anchor="start" font-size="22">One 1 GW campus</text>
+<text x="935" y="29" fill="#13334b" font-weight="500" text-anchor="end" font-size="16">Concept only   /   10 separately isolatable 100 MW halls</text>
+<rect x="20" y="48" width="175" height="126" rx="4" fill="#163b52"/>
+<text x="107" y="78" fill="#fff" font-weight="700" text-anchor="middle" font-size="19">Electricity</text>
+<text x="107" y="106" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">1.20 GW peak</text>
+<text x="107" y="130" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Dual feeds</text>
+<text x="107" y="154" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Local ride-through</text>
+<rect x="764" y="48" width="175" height="126" rx="4" fill="#163b52"/>
+<text x="851" y="78" fill="#fff" font-weight="700" text-anchor="middle" font-size="19">Cooling</text>
+<text x="851" y="106" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Dry coolers</text>
+<text x="851" y="130" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Trim chillers</text>
+<text x="851" y="154" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Closed loops</text>
+<rect x="195" y="79" width="39" height="5" rx="4" fill="#7096a0"/>
+<rect x="195" y="137" width="39" height="5" rx="4" fill="#7096a0"/>
+<rect x="725" y="79" width="39" height="5" rx="4" fill="#7096a0"/>
+<rect x="725" y="137" width="39" height="5" rx="4" fill="#7096a0"/>
+<rect x="234" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="279" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 01</text>
+<text x="279" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="334" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="379" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 02</text>
+<text x="379" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="434" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="479" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 03</text>
+<text x="479" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="534" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="579" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 04</text>
+<text x="579" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="634" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="679" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 05</text>
+<text x="679" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="234" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="279" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 06</text>
+<text x="279" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="334" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="379" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 07</text>
+<text x="379" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="434" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="479" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 08</text>
+<text x="479" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="534" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="579" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 09</text>
+<text x="579" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="634" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="679" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 10</text>
+<text x="679" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="24" y="190" width="912" height="2" rx="4" fill="#bcced2"/>
+<text x="24" y="223" fill="#13334b" font-weight="700" text-anchor="start" font-size="20">100 GW across 20 groups</text>
+<text x="24" y="251" fill="#13334b" font-weight="500" text-anchor="start" font-size="15">Each square represents 5 × 1 GW campuses.</text>
+<text x="371" y="219" fill="#13334b" font-weight="700" text-anchor="start" font-size="16">ERCOT   30 GW</text>
+<rect x="371" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="392" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="413" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="434" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="455" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="476" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<text x="517" y="219" fill="#13334b" font-weight="700" text-anchor="start" font-size="16">SPP   20 GW</text>
+<rect x="517" y="231" width="17" height="23" rx="2" fill="#357b9c"/>
+<rect x="538" y="231" width="17" height="23" rx="2" fill="#357b9c"/>
+<rect x="559" y="231" width="17" height="23" rx="2" fill="#357b9c"/>
+<rect x="580" y="231" width="17" height="23" rx="2" fill="#357b9c"/>
+<text x="663" y="219" fill="#13334b" font-weight="700" text-anchor="start" font-size="16">MISO   25 GW</text>
+<rect x="663" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<rect x="684" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<rect x="705" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<rect x="726" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<rect x="747" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<text x="809" y="219" fill="#13334b" font-weight="700" text-anchor="start" font-size="16">PJM   25 GW</text>
+<rect x="809" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<rect x="830" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<rect x="851" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<rect x="872" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<rect x="893" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<text x="24" y="278" fill="#476274" font-weight="500" text-anchor="start" font-size="14">Illustrative regional mix. Sites must secure their own generation, fiber, grid access and approvals.</text>
+</svg></div>
+<p>The site owner buys power at the selected delivered price. The separate first installation estimate adds the study’s $543.6B generating portfolio at 100 GW IT, scaled in proportion to IT capacity only. It is a fixed reference for the initial investment. The annual cost includes delivered power once, 2% campus operating costs, IT hardware and 20-year facility capital recovery at 8%. No land, unusual connections, financing during construction or software expenses. Changing the electricity price here does not alter the dispatch study below.</p></details>
+</section>
+<section id="power">
+<div class="tag">02 &nbsp; / &nbsp; 676 generation portfolios</div>
+<h2>What is the lowest-cost power mix for your goals?</h2>
+<p>Fixed 100 GW of IT, 90% load and 1.15 PUE. Each design has 150 GW of gas capacity and no bulk battery. Wind and solar range from 0 to 250 GW each. Slide the emissions targets to see the cheapest passing design.</p>
+<div class="two"><div id="second"></div><div id="mix" class="panel" aria-live="polite"></div></div>
+<p class="note">Both emissions tests compare with all gas. The weak-wind test cuts each hour’s wind output by 20%. Prices include $12/MWh for delivery. Gas and carbon inputs apply only to this search. Results use four regional profiles and a single historical year.</p>
+<details><summary>Compare all nine reference cases and the worst week in the Texas simulation</summary>
+<p>Fixed comparison at $4 per million Btu and zero carbon price. A price per MWh served does not cover the cost of outages. All rows below are independent of the sliders.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Power design</th><th>Capital</th><th>$/MWh served</th><th>CO₂ per year</th><th>Unserved</th></tr></thead><tbody id="paths"></tbody></table></div>
+<div class="visual" tabindex="0"><svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" font-family="Segoe UI, Arial, sans-serif">
+<rect width="960" height="308" rx="12" fill="#edf4f4"/>
+<text x="21" y="29" fill="#13334b" font-weight="700" text-anchor="start" font-size="22">A difficult week for wind, solar and four hours of storage</text>
+<text x="21" y="53" fill="#13334b" font-weight="500" text-anchor="start" font-size="15">ERCOT shape at 100 GW IT scale    /    25 January, 15:00 to 1 February, 14:00 UTC    /    2025 hourly pattern</text>
+<rect x="66" y="240.0" width="864" height="1" rx="4" fill="#bfced1"/>
+<text x="56" y="245.0" fill="#13334b" font-weight="500" text-anchor="end" font-size="15">0</text>
+<rect x="66" y="166.0" width="864" height="1" rx="4" fill="#bfced1"/>
+<text x="56" y="171.0" fill="#13334b" font-weight="500" text-anchor="end" font-size="15">50</text>
+<rect x="66" y="92.0" width="864" height="1" rx="4" fill="#bfced1"/>
+<text x="56" y="97.0" fill="#13334b" font-weight="500" text-anchor="end" font-size="15">100</text>
+<text x="56" y="83" fill="#13334b" font-weight="500" text-anchor="end" font-size="14">GW</text>
+<rect x="66.0" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="71.14285714285714" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="76.28571428571429" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="81.42857142857143" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="86.57142857142857" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="91.71428571428572" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="96.85714285714286" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="102.0" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="107.14285714285714" y="86.90741028" width="5.23" height="153.09258972" rx="0" fill="#137b70"/>
+<rect x="107.14285714285714" y="86.82" width="5.23" height="0.08741028" rx="0" fill="#4d6dba"/>
+<rect x="112.28571428571428" y="111.69482768" width="5.23" height="128.30517232" rx="0" fill="#137b70"/>
+<rect x="112.28571428571428" y="86.82000000000001" width="5.23" height="24.87482768" rx="0" fill="#4d6dba"/>
+<rect x="117.42857142857143" y="111.05588208" width="5.23" height="128.94411792" rx="0" fill="#137b70"/>
+<rect x="117.42857142857143" y="86.82" width="5.23" height="24.235882080000003" rx="0" fill="#4d6dba"/>
+<rect x="122.57142857142857" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="127.71428571428572" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="132.85714285714286" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="138.0" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="143.14285714285714" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="148.28571428571428" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="153.42857142857144" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="158.57142857142856" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="163.71428571428572" y="97.78179612000002" width="5.23" height="142.21820387999998" rx="0" fill="#137b70"/>
+<rect x="163.71428571428572" y="86.82000000000002" width="5.23" height="10.96179612" rx="0" fill="#4d6dba"/>
+<rect x="168.85714285714286" y="115.02500972" width="5.23" height="124.97499028" rx="0" fill="#137b70"/>
+<rect x="168.85714285714286" y="86.82000000000001" width="5.23" height="28.205009719999996" rx="0" fill="#4d6dba"/>
+<rect x="174.0" y="126.88704248" width="5.23" height="113.11295752" rx="0" fill="#137b70"/>
+<rect x="174.0" y="86.82000000000001" width="5.23" height="40.06704248" rx="0" fill="#4d6dba"/>
+<rect x="179.14285714285714" y="134.60277236000002" width="5.23" height="105.39722764" rx="0" fill="#137b70"/>
+<rect x="179.14285714285714" y="86.82000000000002" width="5.23" height="47.78277236" rx="0" fill="#4d6dba"/>
+<rect x="184.28571428571428" y="147.91292592000002" width="5.23" height="92.08707408" rx="0" fill="#137b70"/>
+<rect x="184.28571428571428" y="86.82000000000002" width="5.23" height="61.09292592" rx="0" fill="#4d6dba"/>
+<rect x="189.42857142857144" y="149.70613684" width="5.23" height="90.29386316" rx="0" fill="#137b70"/>
+<rect x="189.42857142857144" y="86.82" width="5.23" height="62.886136840000006" rx="0" fill="#4d6dba"/>
+<rect x="194.57142857142858" y="122.58422516000002" width="5.23" height="117.41577483999998" rx="0" fill="#137b70"/>
+<rect x="194.57142857142858" y="86.82000000000002" width="5.23" height="35.764225159999995" rx="0" fill="#4d6dba"/>
+<rect x="199.71428571428572" y="99.40573351999998" width="5.23" height="140.59426648000002" rx="0" fill="#137b70"/>
+<rect x="199.71428571428572" y="86.81999999999998" width="5.23" height="12.58573352" rx="0" fill="#4d6dba"/>
+<rect x="204.85714285714286" y="88.89670491999999" width="5.23" height="151.10329508" rx="0" fill="#137b70"/>
+<rect x="204.85714285714286" y="86.82" width="5.23" height="2.07670492" rx="0" fill="#4d6dba"/>
+<rect x="210.0" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="215.14285714285714" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="220.28571428571428" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="225.42857142857142" y="87.69077872" width="5.23" height="152.30922128" rx="0" fill="#137b70"/>
+<rect x="225.42857142857142" y="86.82" width="5.23" height="0.87077872" rx="0" fill="#4d6dba"/>
+<rect x="230.57142857142858" y="104.5064662" width="5.23" height="135.4935338" rx="0" fill="#137b70"/>
+<rect x="230.57142857142858" y="86.82000000000001" width="5.23" height="17.686466199999998" rx="0" fill="#4d6dba"/>
+<rect x="235.71428571428572" y="160.96358812" width="5.23" height="79.03641187999999" rx="0" fill="#137b70"/>
+<rect x="235.71428571428572" y="86.82" width="5.23" height="74.14358812" rx="0" fill="#4d6dba"/>
+<rect x="240.85714285714286" y="170.32502028" width="5.23" height="69.67497972" rx="0" fill="#137b70"/>
+<rect x="240.85714285714286" y="86.82" width="5.23" height="83.50502028" rx="0" fill="#4d6dba"/>
+<rect x="246.0" y="164.07758064" width="5.23" height="75.92241936" rx="0" fill="#137b70"/>
+<rect x="246.0" y="86.82000000000001" width="5.23" height="77.25758064" rx="0" fill="#4d6dba"/>
+<rect x="251.14285714285714" y="159.05694852" width="5.23" height="80.94305148" rx="0" fill="#137b70"/>
+<rect x="251.14285714285714" y="86.82" width="5.23" height="72.23694852" rx="0" fill="#4d6dba"/>
+<rect x="256.2857142857143" y="147.51039404" width="5.23" height="92.48960596" rx="0" fill="#137b70"/>
+<rect x="256.2857142857143" y="86.82" width="5.23" height="60.690394039999994" rx="0" fill="#4d6dba"/>
+<rect x="261.42857142857144" y="139.00145964" width="5.23" height="100.99854035999999" rx="0" fill="#137b70"/>
+<rect x="261.42857142857144" y="135.49289024" width="5.23" height="3.5085694000000003" rx="0" fill="#4d6dba"/>
+<rect x="261.42857142857144" y="86.82000000000002" width="5.23" height="48.672890239999994" rx="0" fill="#ce633b"/>
+<rect x="266.57142857142856" y="135.85567672000002" width="5.23" height="104.14432328" rx="0" fill="#137b70"/>
+<rect x="266.57142857142856" y="86.82000000000002" width="5.23" height="49.03567672" rx="0" fill="#ce633b"/>
+<rect x="271.7142857142857" y="133.27775796" width="5.23" height="106.72224204" rx="0" fill="#137b70"/>
+<rect x="271.7142857142857" y="86.82" width="5.23" height="46.45775796" rx="0" fill="#ce633b"/>
+<rect x="276.8571428571429" y="138.03699248" width="5.23" height="101.96300751999999" rx="0" fill="#137b70"/>
+<rect x="276.8571428571429" y="86.82000000000001" width="5.23" height="51.21699248" rx="0" fill="#ce633b"/>
+<rect x="282.0" y="144.00406388" width="5.23" height="95.99593612000001" rx="0" fill="#137b70"/>
+<rect x="282.0" y="86.82" width="5.23" height="57.18406388" rx="0" fill="#ce633b"/>
+<rect x="287.1428571428571" y="146.69014696" width="5.23" height="93.30985304000001" rx="0" fill="#137b70"/>
+<rect x="287.1428571428571" y="86.82" width="5.23" height="59.87014696" rx="0" fill="#ce633b"/>
+<rect x="292.2857142857143" y="149.44834007999998" width="5.23" height="90.55165992" rx="0" fill="#137b70"/>
+<rect x="292.2857142857143" y="86.81999999999998" width="5.23" height="62.62834008" rx="0" fill="#ce633b"/>
+<rect x="297.42857142857144" y="157.78601628" width="5.23" height="82.21398371999999" rx="0" fill="#137b70"/>
+<rect x="297.42857142857144" y="86.82000000000001" width="5.23" height="70.96601628" rx="0" fill="#ce633b"/>
+<rect x="302.57142857142856" y="163.97842952" width="5.23" height="76.02157048000001" rx="0" fill="#137b70"/>
+<rect x="302.57142857142856" y="86.82" width="5.23" height="77.15842952" rx="0" fill="#ce633b"/>
+<rect x="307.7142857142857" y="167.78565552" width="5.23" height="72.21434448" rx="0" fill="#137b70"/>
+<rect x="307.7142857142857" y="86.82000000000001" width="5.23" height="80.96565552" rx="0" fill="#ce633b"/>
+<rect x="312.8571428571429" y="157.44090247999998" width="5.23" height="82.55909752000001" rx="0" fill="#137b70"/>
+<rect x="312.8571428571429" y="86.81999999999998" width="5.23" height="70.62090248" rx="0" fill="#ce633b"/>
+<rect x="318.0" y="132.68192032000002" width="5.23" height="107.31807968" rx="0" fill="#137b70"/>
+<rect x="318.0" y="86.82000000000002" width="5.23" height="45.86192032" rx="0" fill="#ce633b"/>
+<rect x="323.14285714285717" y="116.8598338" width="5.23" height="123.1401662" rx="0" fill="#137b70"/>
+<rect x="323.14285714285717" y="86.82000000000001" width="5.23" height="30.039833799999997" rx="0" fill="#ce633b"/>
+<rect x="328.2857142857143" y="100.6506148" width="5.23" height="139.3493852" rx="0" fill="#137b70"/>
+<rect x="328.2857142857143" y="86.82" width="5.23" height="13.830614800000001" rx="0" fill="#ce633b"/>
+<rect x="333.42857142857144" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="338.57142857142856" y="87.23550259999999" width="5.23" height="152.7644974" rx="0" fill="#137b70"/>
+<rect x="338.57142857142856" y="86.82" width="5.23" height="0.41550260000000006" rx="0" fill="#4d6dba"/>
+<rect x="343.7142857142857" y="92.04948084" width="5.23" height="147.95051916" rx="0" fill="#137b70"/>
+<rect x="343.7142857142857" y="91.15158556" width="5.23" height="0.89789528" rx="0" fill="#4d6dba"/>
+<rect x="343.7142857142857" y="86.82" width="5.23" height="4.331585560000001" rx="0" fill="#ce633b"/>
+<rect x="348.85714285714283" y="109.49432963999999" width="5.23" height="130.50567036" rx="0" fill="#137b70"/>
+<rect x="348.85714285714283" y="86.82" width="5.23" height="22.67432964" rx="0" fill="#ce633b"/>
+<rect x="354.0" y="145.22586012" width="5.23" height="94.77413987999999" rx="0" fill="#137b70"/>
+<rect x="354.0" y="86.82" width="5.23" height="58.40586012" rx="0" fill="#ce633b"/>
+<rect x="359.14285714285717" y="197.92330252" width="5.23" height="42.07669748" rx="0" fill="#137b70"/>
+<rect x="359.14285714285717" y="86.82" width="5.23" height="111.10330252" rx="0" fill="#ce633b"/>
+<rect x="364.2857142857143" y="215.9750786" width="5.23" height="24.0249214" rx="0" fill="#137b70"/>
+<rect x="364.2857142857143" y="86.82" width="5.23" height="129.1550786" rx="0" fill="#ce633b"/>
+<rect x="369.42857142857144" y="211.03897224" width="5.23" height="28.96102776" rx="0" fill="#137b70"/>
+<rect x="369.42857142857144" y="86.82000000000001" width="5.23" height="124.21897223999999" rx="0" fill="#ce633b"/>
+<rect x="374.57142857142856" y="203.7919554" width="5.23" height="36.208044599999994" rx="0" fill="#137b70"/>
+<rect x="374.57142857142856" y="86.82000000000001" width="5.23" height="116.9719554" rx="0" fill="#ce633b"/>
+<rect x="379.7142857142857" y="202.61768788" width="5.23" height="37.38231212" rx="0" fill="#137b70"/>
+<rect x="379.7142857142857" y="86.82000000000001" width="5.23" height="115.79768788" rx="0" fill="#ce633b"/>
+<rect x="384.85714285714283" y="205.14152448" width="5.23" height="34.85847552" rx="0" fill="#137b70"/>
+<rect x="384.85714285714283" y="86.81999999999998" width="5.23" height="118.32152448000001" rx="0" fill="#ce633b"/>
+<rect x="390.0" y="205.34883992" width="5.23" height="34.651160080000004" rx="0" fill="#137b70"/>
+<rect x="390.0" y="86.82" width="5.23" height="118.52883992" rx="0" fill="#ce633b"/>
+<rect x="395.14285714285717" y="210.33341776" width="5.23" height="29.66658224" rx="0" fill="#137b70"/>
+<rect x="395.14285714285717" y="86.82000000000001" width="5.23" height="123.51341776" rx="0" fill="#ce633b"/>
+<rect x="400.2857142857143" y="214.7952004" width="5.23" height="25.2047996" rx="0" fill="#137b70"/>
+<rect x="400.2857142857143" y="86.82000000000001" width="5.23" height="127.97520039999999" rx="0" fill="#ce633b"/>
+<rect x="405.42857142857144" y="219.0316412" width="5.23" height="20.968358799999997" rx="0" fill="#137b70"/>
+<rect x="405.42857142857144" y="86.82" width="5.23" height="132.2116412" rx="0" fill="#ce633b"/>
+<rect x="410.57142857142856" y="226.35076808" width="5.23" height="13.649231920000002" rx="0" fill="#137b70"/>
+<rect x="410.57142857142856" y="86.82" width="5.23" height="139.53076808" rx="0" fill="#ce633b"/>
+<rect x="415.7142857142857" y="230.52411204" width="5.23" height="9.47588796" rx="0" fill="#137b70"/>
+<rect x="415.7142857142857" y="86.82" width="5.23" height="143.70411204" rx="0" fill="#ce633b"/>
+<rect x="420.85714285714283" y="231.94827756" width="5.23" height="8.05172244" rx="0" fill="#137b70"/>
+<rect x="420.85714285714283" y="86.82000000000002" width="5.23" height="145.12827756" rx="0" fill="#ce633b"/>
+<rect x="426.0" y="230.25370124" width="5.23" height="9.74629876" rx="0" fill="#137b70"/>
+<rect x="426.0" y="86.82" width="5.23" height="143.43370124" rx="0" fill="#ce633b"/>
+<rect x="431.14285714285717" y="227.01966888" width="5.23" height="12.980331119999999" rx="0" fill="#137b70"/>
+<rect x="431.14285714285717" y="86.82000000000002" width="5.23" height="140.19966888" rx="0" fill="#ce633b"/>
+<rect x="436.2857142857143" y="213.77561212" width="5.23" height="26.22438788" rx="0" fill="#137b70"/>
+<rect x="436.2857142857143" y="86.82000000000002" width="5.23" height="126.95561211999998" rx="0" fill="#ce633b"/>
+<rect x="441.42857142857144" y="191.2075524" width="5.23" height="48.792447599999996" rx="0" fill="#137b70"/>
+<rect x="441.42857142857144" y="86.82000000000001" width="5.23" height="104.38755239999999" rx="0" fill="#ce633b"/>
+<rect x="446.57142857142856" y="170.30697759999998" width="5.23" height="69.6930224" rx="0" fill="#137b70"/>
+<rect x="446.57142857142856" y="86.81999999999998" width="5.23" height="83.4869776" rx="0" fill="#ce633b"/>
+<rect x="451.7142857142857" y="159.4307314" width="5.23" height="80.5692686" rx="0" fill="#137b70"/>
+<rect x="451.7142857142857" y="86.82000000000002" width="5.23" height="72.61073139999999" rx="0" fill="#ce633b"/>
+<rect x="456.85714285714283" y="150.08580716" width="5.23" height="89.91419284" rx="0" fill="#137b70"/>
+<rect x="456.85714285714283" y="86.82000000000001" width="5.23" height="63.265807159999994" rx="0" fill="#ce633b"/>
+<rect x="462.0" y="154.9853072" width="5.23" height="85.0146928" rx="0" fill="#137b70"/>
+<rect x="462.0" y="86.82" width="5.23" height="68.1653072" rx="0" fill="#ce633b"/>
+<rect x="467.14285714285717" y="169.69506568" width="5.23" height="70.30493432" rx="0" fill="#137b70"/>
+<rect x="467.14285714285717" y="86.82000000000001" width="5.23" height="82.87506567999999" rx="0" fill="#ce633b"/>
+<rect x="472.2857142857143" y="193.30225116" width="5.23" height="46.69774884" rx="0" fill="#137b70"/>
+<rect x="472.2857142857143" y="86.82" width="5.23" height="106.48225116" rx="0" fill="#ce633b"/>
+<rect x="477.42857142857144" y="210.85986708000001" width="5.23" height="29.14013292" rx="0" fill="#137b70"/>
+<rect x="477.42857142857144" y="86.82000000000002" width="5.23" height="124.03986708" rx="0" fill="#ce633b"/>
+<rect x="482.57142857142856" y="221.88142708" width="5.23" height="18.11857292" rx="0" fill="#137b70"/>
+<rect x="482.57142857142856" y="86.82" width="5.23" height="135.06142708000002" rx="0" fill="#ce633b"/>
+<rect x="487.7142857142857" y="220.05174452" width="5.23" height="19.94825548" rx="0" fill="#137b70"/>
+<rect x="487.7142857142857" y="86.82" width="5.23" height="133.23174452" rx="0" fill="#ce633b"/>
+<rect x="492.85714285714283" y="211.32741092" width="5.23" height="28.672589079999998" rx="0" fill="#137b70"/>
+<rect x="492.85714285714283" y="86.82000000000002" width="5.23" height="124.50741091999998" rx="0" fill="#ce633b"/>
+<rect x="498.0" y="204.41390024" width="5.23" height="35.586099759999996" rx="0" fill="#137b70"/>
+<rect x="498.0" y="86.82000000000001" width="5.23" height="117.59390024" rx="0" fill="#ce633b"/>
+<rect x="503.14285714285717" y="199.6792204" width="5.23" height="40.3207796" rx="0" fill="#137b70"/>
+<rect x="503.14285714285717" y="86.82" width="5.23" height="112.8592204" rx="0" fill="#ce633b"/>
+<rect x="508.2857142857143" y="200.76086508" width="5.23" height="39.23913492" rx="0" fill="#137b70"/>
+<rect x="508.2857142857143" y="86.82000000000001" width="5.23" height="113.94086508" rx="0" fill="#ce633b"/>
+<rect x="513.4285714285714" y="199.46289176" width="5.23" height="40.53710824" rx="0" fill="#137b70"/>
+<rect x="513.4285714285714" y="86.82" width="5.23" height="112.64289176" rx="0" fill="#ce633b"/>
+<rect x="518.5714285714286" y="204.62774396" width="5.23" height="35.372256039999996" rx="0" fill="#137b70"/>
+<rect x="518.5714285714286" y="86.82" width="5.23" height="117.80774396000001" rx="0" fill="#ce633b"/>
+<rect x="523.7142857142858" y="210.99141836" width="5.23" height="29.00858164" rx="0" fill="#137b70"/>
+<rect x="523.7142857142858" y="86.82000000000001" width="5.23" height="124.17141836" rx="0" fill="#ce633b"/>
+<rect x="528.8571428571429" y="212.77613112" width="5.23" height="27.223868879999998" rx="0" fill="#137b70"/>
+<rect x="528.8571428571429" y="86.82000000000001" width="5.23" height="125.95613112" rx="0" fill="#ce633b"/>
+<rect x="534.0" y="208.65686932" width="5.23" height="31.343130679999998" rx="0" fill="#137b70"/>
+<rect x="534.0" y="86.82" width="5.23" height="121.83686932" rx="0" fill="#ce633b"/>
+<rect x="539.1428571428571" y="204.88914155999998" width="5.23" height="35.11085844" rx="0" fill="#137b70"/>
+<rect x="539.1428571428571" y="86.81999999999998" width="5.23" height="118.06914156" rx="0" fill="#ce633b"/>
+<rect x="544.2857142857142" y="199.68823508" width="5.23" height="40.31176492" rx="0" fill="#137b70"/>
+<rect x="544.2857142857142" y="86.82" width="5.23" height="112.86823508" rx="0" fill="#ce633b"/>
+<rect x="549.4285714285714" y="198.55250824" width="5.23" height="41.44749176" rx="0" fill="#137b70"/>
+<rect x="549.4285714285714" y="86.82000000000001" width="5.23" height="111.73250824" rx="0" fill="#ce633b"/>
+<rect x="554.5714285714286" y="193.79981384" width="5.23" height="46.20018616" rx="0" fill="#137b70"/>
+<rect x="554.5714285714286" y="86.82000000000001" width="5.23" height="106.97981384" rx="0" fill="#ce633b"/>
+<rect x="559.7142857142858" y="185.39557612" width="5.23" height="54.60442388" rx="0" fill="#137b70"/>
+<rect x="559.7142857142858" y="86.81999999999998" width="5.23" height="98.57557612000001" rx="0" fill="#ce633b"/>
+<rect x="564.8571428571429" y="168.3496628" width="5.23" height="71.6503372" rx="0" fill="#137b70"/>
+<rect x="564.8571428571429" y="86.82000000000001" width="5.23" height="81.5296628" rx="0" fill="#ce633b"/>
+<rect x="570.0" y="150.3837134" width="5.23" height="89.6162866" rx="0" fill="#137b70"/>
+<rect x="570.0" y="86.82" width="5.23" height="63.563713400000005" rx="0" fill="#ce633b"/>
+<rect x="575.1428571428571" y="135.8547754" width="5.23" height="104.1452246" rx="0" fill="#137b70"/>
+<rect x="575.1428571428571" y="86.82" width="5.23" height="49.0347754" rx="0" fill="#ce633b"/>
+<rect x="580.2857142857143" y="127.91870460000001" width="5.23" height="112.08129539999999" rx="0" fill="#137b70"/>
+<rect x="580.2857142857143" y="86.82000000000002" width="5.23" height="41.0987046" rx="0" fill="#ce633b"/>
+<rect x="585.4285714285714" y="126.40295076000001" width="5.23" height="113.59704923999999" rx="0" fill="#137b70"/>
+<rect x="585.4285714285714" y="86.82000000000002" width="5.23" height="39.582950759999996" rx="0" fill="#ce633b"/>
+<rect x="590.5714285714286" y="121.40510176000001" width="5.23" height="118.59489823999999" rx="0" fill="#137b70"/>
+<rect x="590.5714285714286" y="86.82000000000001" width="5.23" height="34.58510176" rx="0" fill="#ce633b"/>
+<rect x="595.7142857142857" y="122.75160872000001" width="5.23" height="117.24839127999999" rx="0" fill="#137b70"/>
+<rect x="595.7142857142857" y="86.82000000000001" width="5.23" height="35.93160872" rx="0" fill="#ce633b"/>
+<rect x="600.8571428571429" y="128.14613472" width="5.23" height="111.85386528000001" rx="0" fill="#137b70"/>
+<rect x="600.8571428571429" y="86.82" width="5.23" height="41.32613472" rx="0" fill="#ce633b"/>
+<rect x="606.0" y="156.31105272000002" width="5.23" height="83.68894728" rx="0" fill="#137b70"/>
+<rect x="606.0" y="86.82000000000002" width="5.23" height="69.49105272" rx="0" fill="#ce633b"/>
+<rect x="611.1428571428571" y="180.96399436000002" width="5.23" height="59.03600564" rx="0" fill="#137b70"/>
+<rect x="611.1428571428571" y="86.82000000000001" width="5.23" height="94.14399436000001" rx="0" fill="#ce633b"/>
+<rect x="616.2857142857143" y="182.79002724" width="5.23" height="57.20997275999999" rx="0" fill="#137b70"/>
+<rect x="616.2857142857143" y="86.82000000000001" width="5.23" height="95.97002724" rx="0" fill="#ce633b"/>
+<rect x="621.4285714285714" y="179.10342272" width="5.23" height="60.896577279999995" rx="0" fill="#137b70"/>
+<rect x="621.4285714285714" y="86.82" width="5.23" height="92.28342272" rx="0" fill="#ce633b"/>
+<rect x="626.5714285714286" y="174.19095492000002" width="5.23" height="65.80904507999999" rx="0" fill="#137b70"/>
+<rect x="626.5714285714286" y="86.82000000000002" width="5.23" height="87.37095492" rx="0" fill="#ce633b"/>
+<rect x="631.7142857142857" y="167.80023943999998" width="5.23" height="72.19976056" rx="0" fill="#137b70"/>
+<rect x="631.7142857142857" y="86.82" width="5.23" height="80.98023943999999" rx="0" fill="#ce633b"/>
+<rect x="636.8571428571429" y="154.31574039999998" width="5.23" height="85.6842596" rx="0" fill="#137b70"/>
+<rect x="636.8571428571429" y="86.81999999999998" width="5.23" height="67.4957404" rx="0" fill="#ce633b"/>
+<rect x="642.0" y="133.52765596" width="5.23" height="106.47234403999998" rx="0" fill="#137b70"/>
+<rect x="642.0" y="86.82000000000001" width="5.23" height="46.70765596" rx="0" fill="#ce633b"/>
+<rect x="647.1428571428571" y="120.67411496000001" width="5.23" height="119.32588503999999" rx="0" fill="#137b70"/>
+<rect x="647.1428571428571" y="86.82000000000002" width="5.23" height="33.85411496" rx="0" fill="#ce633b"/>
+<rect x="652.2857142857143" y="126.49696628000001" width="5.23" height="113.50303371999999" rx="0" fill="#137b70"/>
+<rect x="652.2857142857143" y="86.82000000000001" width="5.23" height="39.67696628" rx="0" fill="#ce633b"/>
+<rect x="657.4285714285714" y="129.56162596" width="5.23" height="110.43837404000001" rx="0" fill="#137b70"/>
+<rect x="657.4285714285714" y="86.82" width="5.23" height="42.74162596" rx="0" fill="#ce633b"/>
+<rect x="662.5714285714286" y="132.86965536" width="5.23" height="107.13034464" rx="0" fill="#137b70"/>
+<rect x="662.5714285714286" y="86.82" width="5.23" height="46.04965536" rx="0" fill="#ce633b"/>
+<rect x="667.7142857142857" y="131.8871618" width="5.23" height="108.1128382" rx="0" fill="#137b70"/>
+<rect x="667.7142857142857" y="86.82" width="5.23" height="45.0671618" rx="0" fill="#ce633b"/>
+<rect x="672.8571428571429" y="129.32726944" width="5.23" height="110.67273056" rx="0" fill="#137b70"/>
+<rect x="672.8571428571429" y="86.82000000000001" width="5.23" height="42.50726944" rx="0" fill="#ce633b"/>
+<rect x="678.0" y="124.06111272" width="5.23" height="115.93888728" rx="0" fill="#137b70"/>
+<rect x="678.0" y="86.82" width="5.23" height="37.241112720000004" rx="0" fill="#ce633b"/>
+<rect x="683.1428571428571" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="688.2857142857143" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="693.4285714285714" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="698.5714285714286" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="703.7142857142857" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="708.8571428571429" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="714.0" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="719.1428571428571" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="724.2857142857143" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="729.4285714285714" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="734.5714285714286" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="739.7142857142857" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="744.8571428571429" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="750.0" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="755.1428571428571" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="760.2857142857143" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="765.4285714285714" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="770.5714285714286" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="775.7142857142857" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="780.8571428571429" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="786.0" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="791.1428571428571" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="796.2857142857143" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="801.4285714285714" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="806.5714285714286" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="811.7142857142857" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="816.8571428571429" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="822.0" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="827.1428571428571" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="832.2857142857143" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="837.4285714285714" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="842.5714285714286" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="847.7142857142857" y="86.82" width="5.23" height="153.18" rx="0" fill="#137b70"/>
+<rect x="852.8571428571429" y="135.2141204" width="5.23" height="104.7858796" rx="0" fill="#137b70"/>
+<rect x="852.8571428571429" y="86.82000000000002" width="5.23" height="48.3941204" rx="0" fill="#4d6dba"/>
+<rect x="858.0" y="220.45366516" width="5.23" height="19.54633484" rx="0" fill="#137b70"/>
+<rect x="858.0" y="86.82" width="5.23" height="133.63366516000002" rx="0" fill="#4d6dba"/>
+<rect x="863.1428571428571" y="226.98421252" width="5.23" height="13.01578748" rx="0" fill="#137b70"/>
+<rect x="863.1428571428571" y="86.82" width="5.23" height="140.16421252" rx="0" fill="#4d6dba"/>
+<rect x="868.2857142857143" y="226.42536304" width="5.23" height="13.574636960000001" rx="0" fill="#137b70"/>
+<rect x="868.2857142857143" y="86.82" width="5.23" height="139.60536304000001" rx="0" fill="#4d6dba"/>
+<rect x="873.4285714285714" y="225.08232224" width="5.23" height="14.917677759999998" rx="0" fill="#137b70"/>
+<rect x="873.4285714285714" y="86.82" width="5.23" height="138.26232224" rx="0" fill="#4d6dba"/>
+<rect x="878.5714285714286" y="220.241963" width="5.23" height="19.758037" rx="0" fill="#137b70"/>
+<rect x="878.5714285714286" y="139.50164488000001" width="5.23" height="80.74031812" rx="0" fill="#4d6dba"/>
+<rect x="878.5714285714286" y="86.81999852000001" width="5.23" height="52.681646359999995" rx="0" fill="#ce633b"/>
+<rect x="883.7142857142857" y="208.80357432" width="5.23" height="31.196425679999997" rx="0" fill="#137b70"/>
+<rect x="883.7142857142857" y="86.82" width="5.23" height="121.98357432" rx="0" fill="#ce633b"/>
+<rect x="888.8571428571429" y="197.57250108" width="5.23" height="42.42749892" rx="0" fill="#137b70"/>
+<rect x="888.8571428571429" y="86.82000000000001" width="5.23" height="110.75250107999999" rx="0" fill="#ce633b"/>
+<rect x="894.0" y="186.08002876" width="5.23" height="53.919971239999995" rx="0" fill="#137b70"/>
+<rect x="894.0" y="86.82000000000001" width="5.23" height="99.26002876" rx="0" fill="#ce633b"/>
+<rect x="899.1428571428571" y="172.7552898" width="5.23" height="67.2447102" rx="0" fill="#137b70"/>
+<rect x="899.1428571428571" y="86.82000000000001" width="5.23" height="85.9352898" rx="0" fill="#ce633b"/>
+<rect x="904.2857142857143" y="155.65629628" width="5.23" height="84.34370372" rx="0" fill="#137b70"/>
+<rect x="904.2857142857143" y="86.82" width="5.23" height="68.83629628" rx="0" fill="#ce633b"/>
+<rect x="909.4285714285714" y="145.07420896" width="5.23" height="94.92579104000001" rx="0" fill="#137b70"/>
+<rect x="909.4285714285714" y="86.82" width="5.23" height="58.25420895999999" rx="0" fill="#ce633b"/>
+<rect x="914.5714285714286" y="139.90935676" width="5.23" height="100.09064323999999" rx="0" fill="#137b70"/>
+<rect x="914.5714285714286" y="86.82000000000001" width="5.23" height="53.08935676" rx="0" fill="#ce633b"/>
+<rect x="919.7142857142857" y="136.96187608" width="5.23" height="103.03812392" rx="0" fill="#137b70"/>
+<rect x="919.7142857142857" y="86.82" width="5.23" height="50.14187608" rx="0" fill="#ce633b"/>
+<rect x="924.8571428571429" y="117.06625383999999" width="5.23" height="122.93374616000001" rx="0" fill="#137b70"/>
+<rect x="924.8571428571429" y="86.82" width="5.23" height="30.24625384" rx="0" fill="#ce633b"/>
+<text x="930" y="79" fill="#13334b" font-weight="700" text-anchor="end" font-size="14">103.5 GW load</text>
+<rect x="66" y="86" width="864" height="1.3" rx="0" fill="#132f43"/>
+<text x="127.71428571428572" y="260" fill="#13334b" font-weight="500" text-anchor="middle" font-size="14">Day 1</text>
+<text x="251.14285714285714" y="260" fill="#13334b" font-weight="500" text-anchor="middle" font-size="14">Day 2</text>
+<text x="374.57142857142856" y="260" fill="#13334b" font-weight="500" text-anchor="middle" font-size="14">Day 3</text>
+<text x="498.0" y="260" fill="#13334b" font-weight="500" text-anchor="middle" font-size="14">Day 4</text>
+<text x="621.4285714285714" y="260" fill="#13334b" font-weight="500" text-anchor="middle" font-size="14">Day 5</text>
+<text x="744.8571428571429" y="260" fill="#13334b" font-weight="500" text-anchor="middle" font-size="14">Day 6</text>
+<text x="868.2857142857143" y="260" fill="#13334b" font-weight="500" text-anchor="middle" font-size="14">Day 7</text>
+<rect x="66" y="277" width="17" height="15" rx="4" fill="#137b70"/>
+<text x="89" y="291" fill="#13334b" font-weight="500" text-anchor="start" font-size="16">Wind and solar serving load</text>
+<rect x="370" y="277" width="17" height="15" rx="4" fill="#4d6dba"/>
+<text x="393" y="291" fill="#13334b" font-weight="500" text-anchor="start" font-size="16">Battery discharge</text>
+<rect x="605" y="277" width="17" height="15" rx="4" fill="#ce633b"/>
+<text x="628" y="291" fill="#13334b" font-weight="500" text-anchor="start" font-size="16">Unserved   ·   5.09 TWh in 7 days</text>
+</svg></div><p><a href="model/stress_week.csv">Hourly stress test</a> · <a href="model/power_cases.csv">Sensitivity cases</a> · <a href="model/sweep.csv">Full search</a></p>
+</details></section>
+<section id="ocean">
+<div class="tag">03 &nbsp; / &nbsp; Alternative locations</div><h2>What could we afford to pay for seawater or orbit?</h2>
+<p>These estimates use the site size, PUE and power price selected in section 01. The marine case holds computing output fixed. The orbital budget assumes identical IT economics and output.</p>
+<div class="two"><div id="third"></div><div id="compare" class="panel" aria-live="polite"></div></div>
+<p class="note">Marine savings assume 20 years at 8%. Subtract additional operating costs and downtime. The orbital ceiling uses the selected service life at 8% and all avoided non-IT site costs. It must cover launch, space platforms, communications and other incremental expenses. Radiator and solar areas scale linearly from the 1 MW spacecraft example in the report.</p></section>
+<footer>All calculations work offline. Changes reset on reload. Scroll wide diagrams on small screens. <a href="#top">Back to top</a></footer></main>
+<script>
+"use strict";
+const cases=[{"test": "base", "case": "Gas", "load_gw": "103.5", "gas_gw": "150.0", "nuclear_gw": "0.0", "wind_gw": "0.0", "solar_gw": "0.0", "battery_gw": "0.0", "duration_h": "0.0", "firm_available_gw": "135.0", "generation_capex_bn": "240.0", "raw_vre_twh": "0.0", "nuclear_twh": "0.0", "gas_twh": "906.66", "gas_bcf_day": "16.767599", "direct_co2_mt": "335.799664", "charge_twh": "0.0", "discharge_twh": "0.0", "end_battery_gwh": "0.0", "spill_twh": "0.0", "missing_twh": "0.0", "power_cost_bn": "63.183727", "usd_mwh_served": "69.688447", "usd_mwh_100carb": "106.725447", "min_hours_short": "0", "max_hours_short": "0"}, {"test": "base", "case": "Proposed", "load_gw": "103.5", "gas_gw": "150.0", "nuclear_gw": "0.0", "wind_gw": "160.0", "solar_gw": "20.0", "battery_gw": "0.0", "duration_h": "0.0", "firm_available_gw": "135.0", "generation_capex_bn": "543.6", "raw_vre_twh": "559.4136", "nuclear_twh": "0.0", "gas_twh": "360.680987", "gas_bcf_day": "6.670366", "direct_co2_mt": "133.585417", "charge_twh": "0.0", "discharge_twh": "0.0", "end_battery_gwh": "0.0", "spill_twh": "13.434587", "missing_twh": "0.0", "power_cost_bn": "80.434926", "usd_mwh_served": "88.715644", "usd_mwh_100carb": "103.449438", "min_hours_short": "0", "max_hours_short": "0"}, {"test": "base", "case": "Proposed plus battery", "load_gw": "103.5", "gas_gw": "150.0", "nuclear_gw": "0.0", "wind_gw": "160.0", "solar_gw": "20.0", "battery_gw": "25.0", "duration_h": "4.0", "firm_available_gw": "135.0", "generation_capex_bn": "581.625", "raw_vre_twh": "559.4136", "nuclear_twh": "0.0", "gas_twh": "355.441348", "gas_bcf_day": "6.573465", "direct_co2_mt": "131.644812", "charge_twh": "6.191813", "discharge_twh": "5.239639", "end_battery_gwh": "23.401742", "spill_twh": "7.242774", "missing_twh": "0.0", "power_cost_bn": "85.758373", "usd_mwh_served": "94.587136", "usd_mwh_100carb": "109.106891", "min_hours_short": "0", "max_hours_short": "0"}, {"test": "base", "case": "Hybrid", "load_gw": "103.5", "gas_gw": "150.0", "nuclear_gw": "0.0", "wind_gw": "90.0", "solar_gw": "100.0", "battery_gw": "25.0", "duration_h": "4.0", "firm_available_gw": "135.0", "generation_capex_bn": "580.505", "raw_vre_twh": "486.4866", "nuclear_twh": "0.0", "gas_twh": "422.146128", "gas_bcf_day": "7.807091", "direct_co2_mt": "156.350262", "charge_twh": "4.878752", "discharge_twh": "4.146939", "end_battery_gwh": "0.0", "spill_twh": "1.240916", "missing_twh": "0.0", "power_cost_bn": "87.222086", "usd_mwh_served": "96.201538", "usd_mwh_100carb": "113.446179", "min_hours_short": "0", "max_hours_short": "0"}, {"test": "base", "case": "No storage", "load_gw": "103.5", "gas_gw": "150.0", "nuclear_gw": "0.0", "wind_gw": "90.0", "solar_gw": "100.0", "battery_gw": "0.0", "duration_h": "0.0", "firm_available_gw": "135.0", "generation_capex_bn": "542.48", "raw_vre_twh": "486.4866", "nuclear_twh": "0.0", "gas_twh": "426.293068", "gas_bcf_day": "7.883783", "direct_co2_mt": "157.886163", "charge_twh": "0.0", "discharge_twh": "0.0", "end_battery_gwh": "0.0", "spill_twh": "6.119668", "missing_twh": "0.0", "power_cost_bn": "81.86423", "usd_mwh_served": "90.292094", "usd_mwh_100carb": "107.706137", "min_hours_short": "0", "max_hours_short": "0"}, {"test": "base", "case": "Firm clean mix", "load_gw": "103.5", "gas_gw": "110.0", "nuclear_gw": "40.0", "wind_gw": "70.0", "solar_gw": "80.0", "battery_gw": "20.0", "duration_h": "4.0", "firm_available_gw": "135.0", "generation_capex_bn": "775.18", "raw_vre_twh": "382.6806", "nuclear_twh": "315.36", "gas_twh": "218.090828", "gas_bcf_day": "4.033331", "direct_co2_mt": "80.7743", "charge_twh": "12.211672", "discharge_twh": "10.379921", "end_battery_gwh": "0.0", "spill_twh": "7.639677", "missing_twh": "0.0", "power_cost_bn": "103.788941", "usd_mwh_served": "114.473939", "usd_mwh_100carb": "123.382934", "min_hours_short": "0", "max_hours_short": "0"}, {"test": "base", "case": "Nuclear", "load_gw": "103.5", "gas_gw": "0.0", "nuclear_gw": "150.0", "wind_gw": "0.0", "solar_gw": "0.0", "battery_gw": "0.0", "duration_h": "0.0", "firm_available_gw": "135.0", "generation_capex_bn": "1238.25", "raw_vre_twh": "0.0", "nuclear_twh": "906.66", "gas_twh": "0.0", "gas_bcf_day": "0.0", "direct_co2_mt": "0.0", "charge_twh": "0.0", "discharge_twh": "0.0", "end_battery_gwh": "0.0", "spill_twh": "0.0", "missing_twh": "0.0", "power_cost_bn": "148.858494", "usd_mwh_served": "164.18337", "usd_mwh_100carb": "164.18337", "min_hours_short": "0", "max_hours_short": "0"}, {"test": "base", "case": "Wind and solar 4h", "load_gw": "103.5", "gas_gw": "0.0", "nuclear_gw": "0.0", "wind_gw": "200.0", "solar_gw": "240.0", "battery_gw": "115.0", "duration_h": "4.0", "firm_available_gw": "0.0", "generation_capex_bn": "873.475", "raw_vre_twh": "1115.4984", "nuclear_twh": "0.0", "gas_twh": "0.0", "gas_bcf_day": "0.0", "direct_co2_mt": "0.0", "charge_twh": "95.514121", "discharge_twh": "80.791111", "end_battery_gwh": "395.891922", "spill_twh": "263.545668", "missing_twh": "69.430278", "power_cost_bn": "113.311844", "usd_mwh_served": "135.341402", "usd_mwh_100carb": "135.341402", "min_hours_short": "819", "max_hours_short": "2066"}, {"test": "base", "case": "Wind and solar 24h", "load_gw": "103.5", "gas_gw": "0.0", "nuclear_gw": "0.0", "wind_gw": "200.0", "solar_gw": "240.0", "battery_gw": "115.0", "duration_h": "24.0", "firm_available_gw": "0.0", "generation_capex_bn": "1748.05", "raw_vre_twh": "1115.4984", "nuclear_twh": "0.0", "gas_twh": "0.0", "gas_bcf_day": "0.0", "direct_co2_mt": "0.0", "charge_twh": "150.215352", "discharge_twh": "125.069823", "end_battery_gwh": "2613.225704", "spill_twh": "208.844438", "missing_twh": "25.151566", "power_cost_bn": "216.019388", "usd_mwh_served": "245.056519", "usd_mwh_100carb": "245.056519", "min_hours_short": "73", "max_hours_short": "1094"}];
+const search=[[0.0,0.0,906.66,0.0,0.0,69.688447],[0.0,10.0,887.3004,2.135266,2.135266,70.80966],[0.0,20.0,867.9408,4.270531,4.270531,71.930874],[0.0,30.0,848.5812,6.405797,6.405797,73.052087],[0.0,40.0,829.2216,8.541063,8.541063,74.1733],[0.0,50.0,809.862,10.676329,10.676329,75.294514],[0.0,60.0,790.5024,12.811594,12.811594,76.415727],[0.0,70.0,771.1428,14.94686,14.94686,77.53694],[0.0,80.0,751.7832,17.082126,17.082126,78.658154],[0.0,90.0,732.4236,19.217391,19.217391,79.779367],[0.0,100.0,713.064,21.352657,21.352657,80.90058],[0.0,110.0,693.70637,23.487705,23.487705,82.021862],[0.0,120.0,674.505968,25.605412,25.605412,83.148605],[0.0,130.0,656.094964,27.636053,27.636053,84.302765],[0.0,140.0,639.217493,29.497552,29.497552,85.510187],[0.0,150.0,624.379483,31.134109,31.134109,86.788443],[0.0,160.0,611.4884,32.555931,32.555931,88.134321],[0.0,170.0,600.228412,33.79785,33.79785,89.536849],[0.0,180.0,590.314688,34.891284,34.891284,90.986135],[0.0,190.0,581.704152,35.840982,35.840982,92.480683],[0.0,200.0,574.348679,36.652253,36.652253,94.018822],[0.0,210.0,567.868194,37.367018,37.367018,95.587352],[0.0,220.0,562.054327,38.008258,38.008258,97.179034],[0.0,230.0,556.789857,38.588902,38.588902,98.789797],[0.0,240.0,551.996373,39.117599,39.117599,100.416919],[0.0,250.0,547.644237,39.597618,39.597618,102.05937],[10.0,0.0,874.1166,3.589372,2.871498,70.708332],[10.0,10.0,854.757,5.724638,5.006763,71.829545],[10.0,20.0,835.3974,7.859903,7.142029,72.950759],[10.0,30.0,816.0378,9.995169,9.277295,74.071972],[10.0,40.0,796.6782,12.130435,11.41256,75.193185],[10.0,50.0,777.3186,14.2657,13.547826,76.314399],[10.0,60.0,757.959,16.400966,15.683092,77.435612],[10.0,70.0,738.5994,18.536232,17.818357,78.556825],[10.0,80.0,719.2398,20.671498,19.953623,79.678039],[10.0,90.0,699.8802,22.806763,22.088889,80.799252],[10.0,100.0,680.5206,24.942029,24.224155,81.920465],[10.0,110.0,661.169028,27.076409,26.358721,83.041958],[10.0,120.0,642.105092,29.179065,28.465301,84.17344],[10.0,130.0,624.087018,31.166367,30.462424,85.341247],[10.0,140.0,607.903882,32.951285,32.264534,86.572785],[10.0,150.0,593.894419,34.496457,33.828787,87.879818],[10.0,160.0,581.752659,35.835632,35.183416,89.251721],[10.0,170.0,571.17716,37.002056,36.36631,90.678022],[10.0,180.0,562.029007,38.011051,37.394675,92.153898],[10.0,190.0,554.279309,38.865803,38.266901,93.678345],[10.0,200.0,547.530531,39.610159,39.022408,95.237556],[10.0,210.0,541.484211,40.277038,39.698136,96.821165],[10.0,220.0,536.058915,40.87542,40.305144,98.426343],[10.0,230.0,531.151009,41.416737,40.854479,100.04949],[10.0,240.0,526.706972,41.906892,41.352357,101.688749],[10.0,250.0,522.673142,42.351803,41.803746,103.342255],[20.0,0.0,841.5732,7.178744,5.742995,71.728217],[20.0,10.0,822.2136,9.31401,7.878261,72.849431],[20.0,20.0,802.854,11.449275,10.013527,73.970644],[20.0,30.0,783.4944,13.584541,12.148792,75.091857],[20.0,40.0,764.1348,15.719807,14.284058,76.213071],[20.0,50.0,744.7752,17.855072,16.419324,77.334284],[20.0,60.0,725.4156,19.990338,18.554589,78.455497],[20.0,70.0,706.056,22.125604,20.689855,79.576711],[20.0,80.0,686.6964,24.26087,22.825121,80.697924],[20.0,90.0,667.3368,26.396135,24.960386,81.819137],[20.0,100.0,647.9772,28.531401,27.095652,82.940351],[20.0,110.0,628.659448,30.662051,29.228489,84.063017],[20.0,120.0,609.841269,32.737601,31.316544,85.203035],[20.0,130.0,592.411038,34.660067,33.268114,86.391259],[20.0,140.0,577.074641,36.351594,34.998313,87.652206],[20.0,150.0,563.890695,37.805716,36.48814,88.987911],[20.0,160.0,552.488376,39.063334,37.779953,90.385496],[20.0,170.0,542.761645,40.136143,38.892732,91.841277],[20.0,180.0,534.488492,41.04863,39.844663,93.347543],[20.0,190.0,527.411112,41.829229,40.649582,94.895341],[20.0,200.0,521.108292,42.524398,41.363772,96.470041],[20.0,210.0,515.473859,43.145848,42.003036,98.067955],[20.0,220.0,510.438828,43.701186,42.576354,99.686687],[20.0,230.0,505.889418,44.202963,43.093149,101.322286],[20.0,240.0,501.771835,44.657111,43.561797,102.972883],[20.0,250.0,498.019894,45.070931,43.987453,104.63618],[30.0,0.0,809.0298,10.768116,8.614493,72.748102],[30.0,10.0,789.6702,12.903382,10.749758,73.869316],[30.0,20.0,770.3106,15.038647,12.885024,74.990529],[30.0,30.0,750.951,17.173913,15.02029,76.111742],[30.0,40.0,731.5914,19.309179,17.155556,77.232956],[30.0,50.0,712.2318,21.444444,19.290821,78.354169],[30.0,60.0,692.8722,23.57971,21.426087,79.475382],[30.0,70.0,673.5126,25.714976,23.561353,80.596596],[30.0,80.0,654.153,27.850242,25.696618,81.717809],[30.0,90.0,634.7934,29.985507,27.831884,82.839022],[30.0,100.0,615.434102,32.12074,29.96715,83.960246],[30.0,110.0,596.240532,34.237693,32.094169,85.087226],[30.0,120.0,577.859715,36.265004,34.153531,86.242434],[30.0,130.0,561.209958,38.101388,36.043064,87.457766],[30.0,140.0,546.768931,39.69416,37.695263,88.74981],[30.0,150.0,534.394226,41.059027,39.115117,90.113622],[30.0,160.0,523.912199,42.215141,40.334757,91.54317],[30.0,170.0,515.112592,43.185693,41.366789,93.031152],[30.0,180.0,507.559844,44.018723,42.242891,94.562439],[30.0,190.0,500.952953,44.74743,43.001685,96.126578],[30.0,200.0,495.083733,45.394775,43.677868,97.716337],[30.0,210.0,489.8698,45.969845,44.281387,99.328856],[30.0,220.0,485.210082,46.483789,44.819242,100.960624],[30.0,230.0,480.99492,46.9487,45.306259,102.607832],[30.0,240.0,477.179146,47.36956,45.746619,104.268912],[30.0,250.0,473.694526,47.753896,46.148345,105.941493],[40.0,0.0,776.4864,14.357488,11.48599,73.767987],[40.0,10.0,757.1268,16.492754,13.621256,74.889201],[40.0,20.0,737.7672,18.628019,15.756522,76.010414],[40.0,30.0,718.4076,20.763285,17.891787,77.131627],[40.0,40.0,699.048,22.898551,20.027053,78.252841],[40.0,50.0,679.6884,25.033816,22.162319,79.374054],[40.0,60.0,660.3288,27.169082,24.297585,80.495267],[40.0,70.0,640.9692,29.304348,26.43285,81.616481],[40.0,80.0,621.6096,31.439614,28.568116,82.737694],[40.0,90.0,602.25,33.574879,30.703382,83.858907],[40.0,100.0,582.924059,35.706433,32.838503,84.98129],[40.0,110.0,564.010267,37.792528,34.950948,86.117987],[40.0,120.0,546.315235,39.7442,36.964955,87.297014],[40.0,130.0,530.551299,41.482882,38.782822,88.543111],[40.0,140.0,517.014455,42.975928,40.355973,89.86656],[40.0,150.0,505.631185,44.231445,41.700726,91.264806],[40.0,160.0,496.140859,45.278179,42.834517,92.728798],[40.0,170.0,488.073813,46.167934,43.786279,94.242223],[40.0,180.0,481.054978,46.942075,44.606985,95.792054],[40.0,190.0,474.915088,47.619274,45.325867,97.372412],[40.0,200.0,469.488793,48.217767,45.963181,98.977556],[40.0,210.0,464.677795,48.748396,46.529281,100.604069],[40.0,220.0,460.358055,49.224841,47.035466,102.247645],[40.0,230.0,456.456032,49.655215,47.49322,103.905729],[40.0,240.0,452.923537,50.044831,47.907527,105.576647],[40.0,250.0,449.686139,50.401899,48.286279,107.257815],[50.0,0.0,743.943,17.94686,14.357488,74.787873],[50.0,10.0,724.5834,20.082126,16.492754,75.909086],[50.0,20.0,705.2238,22.217391,18.628019,77.030299],[50.0,30.0,685.8642,24.352657,20.763285,78.151513],[50.0,40.0,666.5046,26.487923,22.898551,79.272726],[50.0,50.0,647.145,28.623188,25.033816,80.393939],[50.0,60.0,627.7854,30.758454,27.169082,81.515153],[50.0,70.0,608.4258,32.89372,29.304348,82.636366],[50.0,80.0,589.0662,35.028986,31.439614,83.757579],[50.0,90.0,569.718859,37.162899,33.574879,84.879218],[50.0,100.0,550.561933,39.275811,35.706433,86.007471],[50.0,110.0,532.193948,41.301707,37.792528,87.163125],[50.0,120.0,515.305595,43.164406,39.7442,88.370169],[50.0,130.0,500.501598,44.797212,41.482882,89.649607],[50.0,140.0,488.035608,46.172147,42.975928,91.010249],[50.0,150.0,477.709413,47.311074,44.231445,92.445209],[50.0,160.0,469.005491,48.271073,45.278179,93.936514],[50.0,170.0,461.493275,49.099632,46.167934,95.469209],[50.0,180.0,455.011987,49.814485,46.942075,97.03771],[50.0,190.0,449.340954,50.439971,47.619274,98.634353],[50.0,200.0,444.326987,50.992987,48.217767,100.253817],[50.0,210.0,439.88576,51.482832,48.748396,101.893174],[50.0,220.0,435.878951,51.924762,49.224841,103.547618],[50.0,230.0,432.277005,52.322039,49.655215,105.216124],[50.0,240.0,429.001266,52.683336,50.044831,106.89596],[50.0,250.0,425.995253,53.014884,50.401899,108.585164],[60.0,0.0,711.3996,21.536232,17.228986,75.807758],[60.0,10.0,692.04,23.671498,19.364251,76.928971],[60.0,20.0,672.6804,25.806763,21.499517,78.050184],[60.0,30.0,653.3208,27.942029,23.634783,79.171398],[60.0,40.0,633.9612,30.077295,25.770048,80.292611],[60.0,50.0,614.6016,32.21256,27.905314,81.413824],[60.0,60.0,595.242,34.347826,30.04058,82.535038],[60.0,70.0,575.8824,36.483092,32.175845,83.656251],[60.0,80.0,556.532271,38.617313,34.311111,84.777793],[60.0,90.0,537.281495,40.740576,36.445629,85.902786],[60.0,100.0,518.542787,42.80736,38.564313,87.045564],[60.0,110.0,500.88289,44.755157,40.60376,88.225812],[60.0,120.0,484.939344,46.51365,42.485309,89.465671],[60.0,130.0,471.283647,48.019804,44.140612,90.784991],[60.0,140.0,459.940074,49.270942,45.541942,92.184616],[60.0,150.0,450.458549,50.316706,46.702683,93.648914],[60.0,160.0,442.370134,51.208818,47.676682,95.161596],[60.0,170.0,435.411304,51.976341,48.517626,96.713512],[60.0,180.0,429.455682,52.633216,49.244318,98.30027],[60.0,190.0,424.216467,53.211075,49.879809,99.911911],[60.0,200.0,419.590311,53.721317,50.441836,101.544844],[60.0,210.0,415.467546,54.176037,50.939342,103.195262],[60.0,220.0,411.777908,54.582985,51.3879,104.860722],[60.0,230.0,408.470209,54.947807,51.791873,106.539448],[60.0,240.0,405.451189,55.28079,52.158413,108.2282],[60.0,250.0,402.665646,55.588021,52.495962,109.925062],[70.0,0.0,678.8562,25.125604,20.100483,76.827643],[70.0,10.0,659.4966,27.26087,22.235749,77.948856],[70.0,20.0,640.137,29.396135,24.371014,79.070069],[70.0,30.0,620.7774,31.531401,26.50628,80.191283],[70.0,40.0,601.4178,33.666667,28.641546,81.312496],[70.0,50.0,582.0582,35.801932,30.776812,82.433709],[70.0,60.0,562.6986,37.937198,32.912077,83.554923],[70.0,70.0,543.347974,40.071474,35.047343,84.676448],[70.0,80.0,524.067737,42.197986,37.18235,85.800418],[70.0,90.0,505.129113,44.286821,39.312071,86.936252],[70.0,100.0,487.012243,46.285019,41.400284,88.100628],[70.0,110.0,470.25607,48.13314,43.382037,89.312263],[70.0,120.0,455.454718,49.765654,45.183998,90.591793],[70.0,130.0,442.984083,51.141102,46.745917,91.952273],[70.0,140.0,432.553457,52.291547,48.043976,93.383606],[70.0,150.0,423.755749,53.26189,49.121655,94.871654],[70.0,160.0,416.275417,54.086933,50.040628,96.405456],[70.0,170.0,409.873693,54.79301,50.832692,97.976721],[70.0,180.0,404.372298,55.399786,51.51188,99.579256],[70.0,190.0,399.526728,55.934228,52.108896,101.204569],[70.0,200.0,395.253716,56.40552,52.635177,102.849767],[70.0,210.0,391.485962,56.821084,53.103709,104.512515],[70.0,220.0,388.106921,57.193775,53.525216,106.188763],[70.0,230.0,385.047603,57.531202,53.903283,107.876115],[70.0,240.0,382.240485,57.840813,54.246485,109.572227],[70.0,250.0,379.653838,58.126107,54.563066,111.275997],[80.0,0.0,646.3128,28.714976,22.971981,77.847528],[80.0,10.0,626.9532,30.850242,25.107246,78.968741],[80.0,20.0,607.5936,32.985507,27.242512,80.089955],[80.0,30.0,588.234,35.120773,29.377778,81.211168],[80.0,40.0,568.8744,37.256039,31.513043,82.332381],[80.0,50.0,549.5148,39.391304,33.648309,83.453595],[80.0,60.0,530.163692,41.525633,35.783575,84.575103],[80.0,70.0,510.875527,43.65302,37.918793,85.698797],[80.0,80.0,491.845883,45.751893,40.05158,86.831471],[80.0,90.0,473.434354,47.782592,42.163863,87.985612],[80.0,100.0,456.184645,49.685147,44.205658,89.180106],[80.0,110.0,440.530415,51.411729,46.116314,90.430014],[80.0,120.0,426.9376,52.910948,47.829437,91.751518],[80.0,130.0,415.45632,54.177275,49.280256,93.14636],[80.0,140.0,405.786086,55.243853,50.487911,94.604104],[80.0,150.0,397.630263,56.143399,51.501747,96.114445],[80.0,160.0,390.712457,56.906397,52.367452,97.667785],[80.0,170.0,384.834001,57.554761,53.109769,99.257224],[80.0,180.0,379.757251,58.114701,53.745844,100.874507],[80.0,190.0,375.310935,58.605107,54.305773,102.513687],[80.0,200.0,371.41338,59.034988,54.800891,104.171926],[80.0,210.0,367.930355,59.419148,55.240633,105.844563],[80.0,220.0,364.808938,59.763424,55.632477,107.529758],[80.0,230.0,361.976516,60.075826,55.986081,109.224992],[80.0,240.0,359.36954,60.363362,56.30909,110.928055],[80.0,250.0,356.998671,60.624857,56.607661,112.639319],[90.0,0.0,613.7694,32.304348,25.843478,78.867413],[90.0,10.0,594.4098,34.439614,27.978744,79.988626],[90.0,20.0,575.0502,36.574879,30.11401,81.10984],[90.0,30.0,555.6906,38.710145,32.249275,82.231053],[90.0,40.0,536.331,40.845411,34.384541,83.352266],[90.0,50.0,516.979649,42.979766,36.519807,84.473766],[90.0,60.0,497.694107,45.106864,38.655072,85.597552],[90.0,70.0,478.623809,47.210221,40.788783,86.728813],[90.0,80.0,460.046298,49.259226,42.91166,87.87719],[90.0,90.0,442.487811,51.195839,44.990437,89.060959],[90.0,100.0,426.293068,52.982037,46.971788,90.292094],[90.0,110.0,411.811258,54.579307,48.798307,91.582722],[90.0,120.0,399.255856,55.964104,50.402717,92.940258],[90.0,130.0,388.594185,57.140032,51.754193,94.363567],[90.0,140.0,379.612355,58.130682,52.887496,95.845219],[90.0,150.0,372.065342,58.96308,53.843613,97.376706],[90.0,160.0,365.697885,59.665378,54.654982,98.949161],[90.0,170.0,360.349125,60.255319,55.350048,100.556997],[90.0,180.0,355.680409,60.770255,55.94729,102.188452],[90.0,190.0,351.593216,61.221051,56.473035,103.840105],[90.0,200.0,347.985296,61.618987,56.935334,105.508403],[90.0,210.0,344.770489,61.973564,57.344194,107.190355],[90.0,220.0,341.918727,62.288098,57.710944,108.884917],[90.0,230.0,339.340793,62.572431,58.04332,110.588989],[90.0,240.0,337.017751,62.828651,58.34845,112.301914],[90.0,250.0,334.900729,63.062148,58.629065,114.021994],[100.0,0.0,581.226,35.89372,28.714976,79.887298],[100.0,10.0,561.8664,38.028986,30.850242,81.008511],[100.0,20.0,542.5068,40.164251,32.985507,82.129725],[100.0,30.0,523.1472,42.299517,35.120773,83.250938],[100.0,40.0,503.795768,44.433882,37.256039,84.372435],[100.0,50.0,484.523744,46.559488,39.391304,85.49669],[100.0,60.0,465.43979,48.664352,41.525633,86.627477],[100.0,70.0,446.799662,50.720263,43.65302,87.773679],[100.0,80.0,429.03,52.680167,45.751893,88.950114],[100.0,90.0,412.523366,54.500765,47.782592,90.170416],[100.0,100.0,397.43259,56.165201,49.685147,91.439894],[100.0,110.0,383.985255,57.648374,51.411729,92.766451],[100.0,120.0,372.280396,58.93936,52.910948,94.153528],[100.0,130.0,362.374544,60.031926,54.177275,95.603088],[100.0,140.0,354.075635,60.947253,55.243853,97.108459],[100.0,150.0,347.155111,61.710552,56.143399,98.661705],[100.0,160.0,341.3301,62.353021,56.906397,100.253],[100.0,170.0,336.400726,62.896706,57.554761,101.875402],[100.0,180.0,332.093475,63.371774,58.114701,103.519412],[100.0,190.0,328.346658,63.785029,58.605107,105.182886],[100.0,200.0,325.065941,64.146875,59.034988,106.862549],[100.0,210.0,322.178432,64.465353,59.419148,108.555869],[100.0,220.0,319.608816,64.748768,59.763424,110.26023],[100.0,230.0,317.274542,65.006227,60.075826,111.972765],[100.0,240.0,315.152283,65.240301,60.363362,113.692664],[100.0,250.0,313.212183,65.454285,60.624857,115.418889],[110.0,0.0,548.6826,39.483092,31.586473,80.907183],[110.0,10.0,529.323,41.618357,33.721739,82.028397],[110.0,20.0,509.9634,43.753623,35.857005,83.14961],[110.0,30.0,490.616007,45.887543,37.992271,84.271247],[110.0,40.0,471.361935,48.011169,40.127536,85.396126],[110.0,50.0,452.296398,50.114001,42.262313,86.527552],[110.0,60.0,433.659069,52.169604,44.392031,87.673852],[110.0,70.0,415.780769,54.14149,46.501679,88.846513],[110.0,80.0,399.064216,55.985241,48.562808,90.059525],[110.0,90.0,383.603267,57.690505,50.520668,91.316145],[110.0,100.0,369.505964,59.245366,52.332443,92.620128],[110.0,110.0,356.904978,60.635191,53.955016,93.976081],[110.0,120.0,346.069685,61.830269,55.360215,95.393359],[110.0,130.0,336.922384,62.83917,56.552747,96.869265],[110.0,140.0,329.271232,63.683053,57.558619,98.397134],[110.0,150.0,322.892975,64.386542,58.404595,99.969214],[110.0,160.0,317.568442,64.973811,59.119529,101.577892],[110.0,170.0,313.041346,65.473127,59.720322,103.214266],[110.0,180.0,309.132561,65.904246,60.243601,104.872115],[110.0,190.0,305.729122,66.279628,60.70185,106.547515],[110.0,200.0,302.754888,66.607671,61.105915,108.237823],[110.0,210.0,300.112965,66.899062,61.466549,109.939673],[110.0,220.0,297.748824,67.159815,61.788067,111.65117],[110.0,230.0,295.618105,67.394822,62.078631,113.370775],[110.0,240.0,293.657868,67.611026,62.341085,115.096301],[110.0,250.0,291.878192,67.807316,62.57895,116.828098],[120.0,0.0,516.140081,43.072367,34.457971,81.927099],[120.0,10.0,496.78225,45.207437,36.593237,83.048374],[120.0,20.0,477.45027,47.339657,38.728502,84.170546],[120.0,30.0,458.223714,49.460248,40.863768,85.296381],[120.0,40.0,439.217408,51.556547,42.998779,86.429864],[120.0,50.0,420.627012,53.606974,45.129964,87.577794],[120.0,60.0,402.712907,55.582809,47.245363,88.749212],[120.0,70.0,385.854723,57.442181,49.323858,89.957304],[120.0,80.0,370.179557,59.171072,51.323965,91.206485],[120.0,90.0,355.675962,60.770745,53.194315,92.496356],[120.0,100.0,342.467748,62.227544,54.907775,93.831219],[120.0,110.0,330.743052,63.520719,56.430356,95.217606],[120.0,120.0,320.717058,64.626535,57.758063,96.662993],[120.0,130.0,312.247069,65.560732,58.884461,98.162423],[120.0,140.0,305.209391,66.336952,59.830697,99.7116],[120.0,150.0,299.37126,66.980868,60.620586,101.302439],[120.0,160.0,294.512975,67.516712,61.286371,102.92731],[120.0,170.0,290.359761,67.974791,61.846995,104.57667],[120.0,180.0,286.771944,68.370509,62.337699,106.245667],[120.0,190.0,283.642505,68.71567,62.767235,107.930584],[120.0,200.0,280.90228,69.017903,63.144516,109.629019],[120.0,210.0,278.468867,69.286296,63.476882,111.338111],[120.0,220.0,276.305976,69.524852,63.771668,113.056598],[120.0,230.0,274.333245,69.742434,64.038305,114.78169],[120.0,240.0,272.528783,69.941457,64.280604,116.512626],[120.0,250.0,270.889972,70.12221,64.50231,118.249316],[130.0,0.0,483.808541,46.638371,37.329469,82.954342],[130.0,10.0,464.511446,48.766743,39.464734,84.077727],[130.0,20.0,445.352867,50.879837,41.6,85.205922],[130.0,30.0,426.447974,52.964951,43.735168,86.342928],[130.0,40.0,407.937394,55.006574,45.867203,87.493629],[130.0,50.0,390.051585,56.979288,47.985611,88.66603],[130.0,60.0,373.161384,58.842192,50.075492,89.87301],[130.0,70.0,357.330429,60.588266,52.102403,91.11678],[130.0,80.0,342.641065,62.208428,54.018414,92.400199],[130.0,90.0,329.00971,63.711898,55.791036,93.720365],[130.0,100.0,316.61616,65.078843,57.407904,95.083523],[130.0,110.0,305.744563,66.277925,58.853758,96.49954],[130.0,120.0,296.453793,67.30265,60.107138,97.970463],[130.0,130.0,288.609622,68.167822,61.165463,99.491629],[130.0,140.0,282.123565,68.883201,62.050263,101.059964],[130.0,150.0,276.730864,69.477989,62.789249,102.666274],[130.0,160.0,272.253535,69.971816,63.409696,104.304377],[130.0,170.0,268.416514,70.39502,63.936797,105.964718],[130.0,180.0,265.106506,70.760097,64.393588,107.643364],[130.0,190.0,262.218852,71.07859,64.791161,109.336679],[130.0,200.0,259.687179,71.357821,65.138243,111.042358],[130.0,210.0,257.449665,71.604608,65.444468,112.758253],[130.0,220.0,255.445033,71.825708,65.718869,114.482237],[130.0,230.0,253.617522,72.027273,65.966755,116.212373],[130.0,240.0,251.945111,72.211732,66.193041,117.947895],[130.0,250.0,250.422412,72.379678,66.400094,119.688617],[140.0,0.0,452.551778,50.085834,40.200966,84.018915],[140.0,10.0,433.497881,52.187382,42.336232,85.150746],[140.0,20.0,414.722762,54.258183,44.471466,86.292259],[140.0,30.0,396.355845,56.28396,46.603951,87.44795],[140.0,40.0,378.537807,58.2492,48.723738,88.622705],[140.0,50.0,361.67075,60.10955,50.819172,89.830489],[140.0,60.0,345.762435,61.864157,52.860599,91.071572],[140.0,70.0,330.947025,63.498221,54.812577,92.350613],[140.0,80.0,317.077493,65.027961,56.632346,93.662507],[140.0,90.0,304.23894,66.443988,58.314951,95.010209],[140.0,100.0,292.634269,67.723924,59.850487,96.400765],[140.0,110.0,282.518224,68.839673,61.220724,97.843024],[140.0,120.0,273.846083,69.796166,62.39679,99.335433],[140.0,130.0,266.55246,70.600615,63.390459,100.875721],[140.0,140.0,260.543343,71.263391,64.221375,102.460621],[140.0,150.0,255.532605,71.81605,64.912505,104.080197],[140.0,160.0,251.377048,72.274386,65.488691,105.729476],[140.0,170.0,247.825726,72.666079,65.978829,107.39974],[140.0,180.0,244.74498,73.00587,66.402167,109.086348],[140.0,190.0,242.062707,73.301711,66.770753,110.786797],[140.0,200.0,239.717063,73.560424,67.093627,112.498936],[140.0,210.0,237.639123,73.78961,67.380354,114.220374],[140.0,220.0,235.773523,73.995376,67.636339,115.949187],[140.0,230.0,234.073004,74.182935,67.867692,117.683733],[140.0,240.0,232.512197,74.355084,68.080522,119.423132],[140.0,250.0,231.097766,74.511088,68.273594,121.167615],[150.0,0.0,423.172541,53.326215,43.072367,85.148697],[150.0,10.0,404.543858,55.380864,45.207437,86.295297],[150.0,20.0,386.336728,57.389018,47.339657,87.456537],[150.0,30.0,368.630914,59.34188,49.460248,88.63519],[150.0,40.0,351.83166,61.194752,51.556547,89.845329],[150.0,50.0,335.932874,62.948308,53.606974,91.086743],[150.0,60.0,321.000402,64.595284,55.582809,92.361718],[150.0,70.0,306.990215,66.140536,57.442181,93.668727],[150.0,80.0,293.829662,67.592078,59.171072,95.005245],[150.0,90.0,281.670812,68.933138,60.770745,96.376554],[150.0,100.0,270.765231,70.135968,62.227544,97.791391],[150.0,110.0,261.308215,71.179029,63.520719,99.256539],[150.0,120.0,253.169827,72.076652,64.626535,100.767486],[150.0,130.0,246.359865,72.827756,65.560732,102.324572],[150.0,140.0,240.73395,73.448266,66.336952,103.922782],[150.0,150.0,236.081667,73.961389,66.980868,105.554808],[150.0,160.0,232.202441,74.389248,67.516712,107.213684],[150.0,170.0,228.884142,74.75524,67.974791,108.892042],[150.0,180.0,226.011326,75.072097,68.370509,110.585872],[150.0,190.0,223.513,75.34765,68.71567,112.292709],[150.0,200.0,221.332883,75.588105,69.017903,114.010598],[150.0,210.0,219.404389,75.800809,69.286296,115.737226],[150.0,220.0,217.667131,75.992419,69.524852,117.470496],[150.0,230.0,216.070669,76.168501,69.742434,119.208657],[150.0,240.0,214.620768,76.328418,69.941457,120.951907],[150.0,250.0,213.299757,76.474119,70.12221,122.699635],[160.0,0.0,396.240893,56.296639,45.931076,86.363489],[160.0,10.0,378.232803,58.28284,48.062027,87.531643],[160.0,20.0,360.680987,60.218716,50.18134,88.715644],[160.0,30.0,343.950389,62.064016,52.274644,89.928167],[160.0,40.0,328.062791,63.816338,54.329383,91.16997],[160.0,50.0,313.028141,65.474584,56.320572,92.441397],[160.0,60.0,298.881643,67.034871,58.206771,93.743671],[160.0,70.0,285.506002,68.510136,59.977214,95.072718],[160.0,80.0,272.948984,69.895111,61.616131,96.430198],[160.0,90.0,261.403537,71.168516,63.137904,97.822812],[160.0,100.0,251.159094,72.298426,64.523301,99.260611],[160.0,110.0,242.245229,73.28158,65.740313,100.744625],[160.0,120.0,234.581962,74.126799,66.780111,102.272073],[160.0,130.0,228.202379,74.830435,67.658601,103.844107],[160.0,140.0,222.917595,75.41332,68.385107,105.454165],[160.0,150.0,218.583386,75.891361,68.988985,107.097238],[160.0,160.0,214.953394,76.291731,69.490678,108.764771],[160.0,170.0,211.85076,76.633936,69.920591,110.450619],[160.0,180.0,209.156655,76.931082,70.291329,112.150656],[160.0,190.0,206.831313,77.187555,70.614862,113.863501],[160.0,200.0,204.799083,77.4117,70.898672,115.586526],[160.0,210.0,202.990794,77.611145,71.149064,117.31733],[160.0,220.0,201.359781,77.791037,71.373535,119.05429],[160.0,230.0,199.862267,77.956206,71.578216,120.795887],[160.0,240.0,198.502695,78.106159,71.765413,122.542275],[160.0,250.0,197.267367,78.24241,71.935614,124.292978],[170.0,0.0,372.099239,58.959341,48.727296,87.675182],[170.0,10.0,354.673531,60.881308,50.842471,88.863563],[170.0,20.0,337.984272,62.722049,52.932503,90.077523],[170.0,30.0,322.108907,64.473021,54.985807,91.31975],[170.0,40.0,307.032512,66.135871,56.982619,92.589727],[170.0,50.0,292.705891,67.716025,58.891199,93.885745],[170.0,60.0,279.159787,69.210091,60.690487,95.208872],[170.0,70.0,266.30462,70.627951,62.364403,96.555997],[170.0,80.0,254.308493,71.951063,63.930804,97.932957],[170.0,90.0,243.360511,73.15857,65.378823,99.346322],[170.0,100.0,233.716594,74.222245,66.692404,100.804979],[170.0,110.0,225.269848,75.153878,67.84074,102.305216],[170.0,120.0,218.059309,75.949164,68.823632,103.848389],[170.0,130.0,212.056512,76.611242,69.651511,105.433509],[170.0,140.0,207.084769,77.1596,70.333625,107.05444],[170.0,150.0,203.039836,77.605736,70.902863,108.70756],[170.0,160.0,199.62537,77.982334,71.375078,110.382578],[170.0,170.0,196.708019,78.304103,71.778512,112.074861],[170.0,180.0,194.188104,78.582037,72.127719,113.780948],[170.0,190.0,192.00357,78.82298,72.432301,115.498684],[170.0,200.0,190.092627,79.033747,72.69866,117.225922],[170.0,210.0,188.398085,79.220647,72.934331,118.960676],[170.0,220.0,186.865411,79.389693,73.14629,120.701052],[170.0,230.0,185.466235,79.544015,73.339179,122.446064],[170.0,240.0,184.196934,79.684012,73.516105,124.195587],[170.0,250.0,183.045001,79.811065,73.676691,125.949187],[180.0,0.0,350.460656,61.345967,51.412447,89.073812],[180.0,10.0,333.822841,63.181034,53.495882,90.289558],[180.0,20.0,317.952056,64.931501,55.544708,91.531945],[180.0,30.0,302.834773,66.59886,57.542769,92.800502],[180.0,40.0,288.353767,68.196042,59.468406,94.091158],[180.0,50.0,274.631929,69.709491,61.284327,95.408181],[180.0,60.0,261.579473,71.149111,62.99278,96.748453],[180.0,70.0,249.231248,72.511057,64.589212,98.113185],[180.0,80.0,237.764467,73.775785,66.085579,99.508531],[180.0,90.0,227.4029,74.918613,67.470875,100.942262],[180.0,100.0,218.290462,75.923669,68.718565,102.419379],[180.0,110.0,210.268803,76.808417,69.80403,103.93438],[180.0,120.0,203.459886,77.559406,70.735523,105.491502],[180.0,130.0,197.783722,78.185458,71.517956,107.087967],[180.0,140.0,193.11931,78.699919,72.163425,108.719572],[180.0,150.0,189.297993,79.121391,72.699402,110.380459],[180.0,160.0,186.083989,79.47588,73.145399,112.062439],[180.0,170.0,183.334627,79.77912,73.526466,113.760557],[180.0,180.0,180.966497,80.040313,73.856995,115.471916],[180.0,190.0,178.920205,80.266009,74.144554,117.194453],[180.0,200.0,177.129596,80.463504,74.3959,118.92587],[180.0,210.0,175.545495,80.638222,74.618298,120.66446],[180.0,220.0,174.102165,80.797414,74.818022,122.407939],[180.0,230.0,172.788962,80.942254,75.000629,124.155937],[180.0,240.0,171.603098,81.073049,75.167686,125.908358],[180.0,250.0,170.52317,81.192159,75.31917,127.664459],[190.0,0.0,331.07264,63.484367,53.943328,90.550609],[190.0,10.0,315.201625,65.234859,55.986081,91.792987],[190.0,20.0,300.039054,66.907214,57.980866,93.059971],[190.0,30.0,285.460184,68.515189,59.915668,94.347228],[190.0,40.0,271.55308,70.049072,61.744847,95.657817],[190.0,50.0,258.330089,71.507501,63.477339,96.992166],[190.0,60.0,245.739541,72.896175,65.1063,98.348481],[190.0,70.0,233.886205,74.203538,66.63579,99.730401],[190.0,80.0,222.935996,75.41129,68.073587,101.143688],[190.0,90.0,213.110935,76.494945,69.400659,102.596054],[190.0,100.0,204.443136,77.450959,70.58833,104.088614],[190.0,110.0,196.820923,78.29165,71.618595,105.617488],[190.0,120.0,190.362176,79.004017,72.505247,107.186773],[190.0,130.0,184.986555,79.596921,73.246382,108.793676],[190.0,140.0,180.613258,80.079274,73.858952,110.435391],[190.0,150.0,176.995506,80.478293,74.36476,112.103349],[190.0,160.0,173.966841,80.81234,74.787089,113.791766],[190.0,170.0,171.375882,81.098109,75.148079,115.495385],[190.0,180.0,169.153723,81.343202,75.460776,117.211814],[190.0,190.0,167.234265,81.554909,75.732364,118.938756],[190.0,200.0,165.558089,81.739782,75.969416,120.674148],[190.0,210.0,164.062123,81.90478,76.179219,122.415799],[190.0,220.0,162.70235,82.054756,76.368258,124.16218],[190.0,230.0,161.469831,82.190697,76.542173,125.912981],[190.0,240.0,160.358071,82.313318,76.699864,127.667976],[190.0,250.0,159.344852,82.425071,76.843746,129.426393],[200.0,0.0,313.586098,65.413044,56.296639,92.093446],[200.0,10.0,298.384714,67.089679,58.28284,93.359082],[200.0,20.0,283.735213,68.705445,60.218716,94.643886],[200.0,30.0,269.669354,70.256838,62.064016,95.948961],[200.0,40.0,256.271379,71.734567,63.816338,97.277233],[200.0,50.0,243.485663,73.144766,65.474584,98.62677],[200.0,60.0,231.337334,74.484665,67.034871,99.998444],[200.0,70.0,219.96656,75.738804,68.510136,101.397124],[200.0,80.0,209.510368,76.892069,69.895111,102.827569],[200.0,90.0,200.175797,77.921625,71.168516,104.296971],[200.0,100.0,191.89578,78.834869,72.298426,105.802999],[200.0,110.0,184.657435,79.633221,73.28158,107.345206],[200.0,120.0,178.531815,80.308846,74.126799,108.92606],[200.0,130.0,173.429982,80.871553,74.830435,110.542473],[200.0,140.0,169.317098,81.325183,75.41332,112.193233],[200.0,150.0,165.890407,81.703129,75.891361,113.867826],[200.0,160.0,163.040464,82.017464,76.291731,115.562451],[200.0,170.0,160.597373,82.286924,76.633936,117.271206],[200.0,180.0,158.514551,82.516649,76.931082,118.992474],[200.0,190.0,156.709451,82.715742,77.187555,120.723388],[200.0,200.0,155.128991,82.890059,77.4117,122.462104],[200.0,210.0,153.71157,83.046393,77.611145,124.206483],[200.0,220.0,152.430287,83.187712,77.791037,125.95559],[200.0,230.0,151.270203,83.315664,77.956206,127.708907],[200.0,240.0,150.221389,83.431343,78.106159,129.466088],[200.0,250.0,149.265871,83.536731,78.24241,131.22651],[210.0,0.0,297.670772,67.168423,58.449392,93.690856],[210.0,10.0,282.958281,68.791137,60.385344,94.973472],[210.0,20.0,268.78852,70.353989,62.246176,96.274938],[210.0,30.0,255.208594,71.851786,64.016558,97.59689],[210.0,40.0,242.246315,73.28146,65.694679,98.940295],[210.0,50.0,229.889637,74.644339,67.288468,100.304732],[210.0,60.0,218.181837,75.93565,68.794817,101.691707],[210.0,70.0,207.251685,77.14119,70.224028,103.105691],[210.0,80.0,197.279056,78.241121,71.559181,104.552931],[210.0,90.0,188.374585,79.223239,72.77995,106.037271],[210.0,100.0,180.473808,80.094654,73.85603,107.556471],[210.0,110.0,173.57914,80.855101,74.797748,109.110614],[210.0,120.0,167.751405,81.497871,75.602647,110.701815],[210.0,130.0,162.917782,82.030995,76.272766,112.327542],[210.0,140.0,159.033596,82.459401,76.827999,113.986246],[210.0,150.0,155.804869,82.815513,77.27977,115.667715],[210.0,160.0,153.108745,83.112882,77.660971,117.367682],[210.0,170.0,150.807601,83.366686,77.986602,119.081367],[210.0,180.0,148.840201,83.583681,78.268041,120.806644],[210.0,190.0,147.134241,83.771839,78.511912,122.541002],[210.0,200.0,145.636938,83.936984,78.725376,124.282606],[210.0,210.0,144.290159,84.085527,78.914892,126.029438],[210.0,220.0,143.082064,84.218774,79.086129,127.781087],[210.0,230.0,141.988697,84.339367,79.242717,129.536721],[210.0,240.0,141.001033,84.448301,79.384508,131.296026],[210.0,250.0,140.108191,84.546777,79.51322,133.058625],[220.0,0.0,283.031095,68.783106,60.422728,95.332571],[220.0,10.0,268.782509,70.354652,62.294962,96.631299],[220.0,20.0,255.048556,71.869438,64.080885,97.947902],[220.0,30.0,241.925622,73.316831,65.77681,99.285726],[220.0,40.0,229.372064,74.701425,67.398637,100.643326],[220.0,50.0,217.413912,76.020348,68.938429,102.021606],[220.0,60.0,206.119544,77.26606,70.39889,103.422939],[220.0,70.0,195.628945,78.423119,71.782272,104.85219],[220.0,80.0,186.102574,79.47383,73.070937,106.31493],[220.0,90.0,177.609513,80.410571,74.239345,107.813558],[220.0,100.0,170.042148,81.245213,75.266388,109.344338],[220.0,110.0,163.465441,81.970591,76.169599,110.909525],[220.0,120.0,157.913785,82.58291,76.937362,112.510314],[220.0,130.0,153.356292,83.085579,77.5774,114.145632],[220.0,140.0,149.67407,83.491709,78.105327,115.81135],[220.0,150.0,146.616287,83.828967,78.53645,117.498756],[220.0,160.0,144.056083,84.111345,78.899675,119.203444],[220.0,170.0,141.880891,84.351257,79.20975,120.921504],[220.0,180.0,140.016571,84.556882,79.477969,122.650361],[220.0,190.0,138.400892,84.735083,79.709428,124.387854],[220.0,200.0,136.978823,84.89193,79.912244,126.132072],[220.0,210.0,135.70584,85.032334,80.091673,127.881467],[220.0,220.0,134.568906,85.157732,80.254341,129.635588],[220.0,230.0,133.536999,85.271546,80.403077,131.393356],[220.0,240.0,132.611804,85.373591,80.537416,133.154831],[220.0,250.0,131.771496,85.466272,80.659547,134.919254],[230.0,0.0,269.539908,70.271115,62.227533,97.014175],[230.0,10.0,255.695588,71.798073,64.029234,98.326944],[230.0,20.0,242.400549,73.264449,65.744968,99.658791],[230.0,30.0,229.654692,74.670252,67.387629,101.009712],[230.0,40.0,217.508728,76.00989,68.959362,102.381469],[230.0,50.0,205.936687,77.286228,70.449166,103.773158],[230.0,60.0,195.052665,78.48668,71.868035,105.188744],[230.0,70.0,184.9866,79.596916,73.208291,106.63274],[230.0,80.0,175.863525,80.603145,74.449355,108.109487],[230.0,90.0,167.736795,81.499482,75.56791,109.620839],[230.0,100.0,160.478671,82.300016,76.55259,111.162359],[230.0,110.0,154.205016,82.991969,77.419306,112.738072],[230.0,120.0,148.91089,83.575884,78.15462,114.347805],[230.0,130.0,144.604424,84.050865,78.767184,115.991842],[230.0,140.0,141.104088,84.436935,79.2687,117.663877],[230.0,150.0,138.199567,84.757289,79.6809,119.356606],[230.0,160.0,135.771963,85.025041,80.027132,121.0659],[230.0,170.0,133.713908,85.252034,80.323443,122.788028],[230.0,180.0,131.948001,85.446805,80.577755,124.520303],[230.0,190.0,130.417417,85.61562,80.797985,126.260752],[230.0,200.0,129.066384,85.764632,80.990175,128.007436],[230.0,210.0,127.87355,85.896196,81.160792,129.759615],[230.0,220.0,126.798864,86.014728,81.316348,131.515898],[230.0,230.0,125.825035,86.122137,81.457363,133.275684],[230.0,240.0,124.9528,86.21834,81.584698,135.038998],[230.0,250.0,124.157553,86.306052,81.700852,136.804986],[240.0,0.0,257.068154,71.646686,63.885591,98.731186],[240.0,10.0,243.613134,73.130707,65.619819,100.057476],[240.0,20.0,230.712565,74.553574,67.280127,101.403024],[240.0,30.0,218.381837,75.913591,68.876706,102.768363],[240.0,40.0,206.601008,77.212957,70.398212,104.152801],[240.0,50.0,195.395817,78.448832,71.846848,105.557233],[240.0,60.0,184.910508,79.605309,73.225971,106.986667],[240.0,70.0,175.240835,80.671825,74.522124,108.444429],[240.0,80.0,166.498424,81.636068,75.718975,109.934397],[240.0,90.0,158.677693,82.498655,76.791401,111.456377],[240.0,100.0,151.72588,83.265405,77.738425,113.008536],[240.0,110.0,145.732505,83.926444,78.570537,114.593984],[240.0,120.0,140.677263,84.484011,79.275239,116.212014],[240.0,130.0,136.609053,84.932714,79.861757,117.864326],[240.0,140.0,133.27664,85.300262,80.338065,119.542194],[240.0,150.0,130.519508,85.60436,80.732952,121.240042],[240.0,160.0,128.21791,85.858215,81.063118,122.953711],[240.0,170.0,126.266411,86.073455,81.345346,124.679541],[240.0,180.0,124.58643,86.258749,81.587491,126.4148],[240.0,190.0,123.13682,86.418633,81.796398,128.158061],[240.0,200.0,121.860625,86.559391,81.978902,129.907345],[240.0,210.0,120.731333,86.683946,82.142166,131.661731],[240.0,220.0,119.716925,86.79583,82.290388,133.420107],[240.0,230.0,118.795635,86.897444,82.424589,135.181718],[240.0,240.0,117.972011,86.988285,82.545647,136.94672],[240.0,250.0,117.219082,87.07133,82.656009,138.714178],[250.0,0.0,245.487467,72.923977,65.413044,100.479145],[250.0,10.0,232.43212,74.363916,67.089679,101.819317],[250.0,20.0,219.918186,75.744139,68.705445,103.178293],[250.0,30.0,207.957384,77.063355,70.256838,104.556481],[250.0,40.0,196.513353,78.325574,71.734567,105.952616],[250.0,50.0,185.663871,79.522217,73.144766,107.369402],[250.0,60.0,175.541606,80.638651,74.484665,108.811445],[250.0,70.0,166.251318,81.663323,75.738804,110.282385],[250.0,80.0,157.85378,82.589529,76.892069,111.784331],[250.0,90.0,150.334008,83.418921,77.921625,113.316764],[250.0,100.0,143.673424,84.15355,78.834869,114.879038],[250.0,110.0,137.942056,84.785691,79.633221,116.473585],[250.0,120.0,133.130516,85.316379,80.308846,118.10008],[250.0,130.0,129.261233,85.743142,80.871553,119.759301],[250.0,140.0,126.08703,86.09324,81.325183,121.442663],[250.0,150.0,123.466308,86.382292,81.703129,123.145249],[250.0,160.0,121.280781,86.623345,82.017464,124.86295],[250.0,170.0,119.423566,86.828186,82.286924,126.592054],[250.0,180.0,117.827788,87.004193,82.516649,128.330238],[250.0,190.0,116.457403,87.155339,82.715742,130.076251],[250.0,200.0,115.249546,87.28856,82.890059,131.827908],[250.0,210.0,114.179284,87.406604,83.046393,133.584345],[250.0,220.0,113.215266,87.51293,83.187712,135.344471],[250.0,230.0,112.341741,87.609276,83.315664,137.10774],[250.0,240.0,111.559963,87.695502,83.431343,138.874196],[250.0,250.0,110.848836,87.773936,83.536731,140.643106]];
+
+const el=id=>document.getElementById(id),v=id=>+el(id).value;
+const fmt=(x,d=1)=>Number(x).toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});
+const money=b=>b>=1000?"$"+fmt(b/1000,2)+"T":b>=1?"$"+fmt(b,2)+"B":"$"+fmt(b*1000,1)+"M";
+const cr=n=>.08/(1-1.08**(-n));
+const rows=[
+["first","size","Nameplate power",1,150,1,100," GW",0],
+["first","load","Electrical load factor",50,100,1,90,"%",0],
+["first","pue","Facility energy ÷ IT energy",1.03,1.40,.01,1.15,"",2],
+["first","rate","Delivered price ($/MWh)",30,200,.01,88.72,"",2],
+["first","shell","Facility cost ($M/IT MW)",5,25,.1,11.3,"",1],
+["first","it","IT cost ($M/IT MW)",5,60,.5,25,"",1],
+["first","life","IT replacement cycle",2,8,1,4," years",0],
+["second","gas","Gas ($/million Btu)",1,14,.25,4,"",2],
+["second","co2","Carbon price ($/tonne)",0,250,5,0,"",0],
+["second","cut","Minimum direct CO₂ reduction",0,90,5,60,"%",0],
+["second","weak","Minimum cut with weaker wind",0,90,5,50,"%",0],
+["third","wet","Marine facility PUE",1.01,1.30,.01,1.08,"",2],
+["third","mass","Orbital system mass",10,100,1,40," kg/kW",0],
+["third","launch","Launch price ($/kg)",10,1500,10,200,"",0],
+["third","duration","Orbital platform life",2,15,1,5," years",0]
+];
+for(const [group,id,title,min,max,step,init] of rows){
+ const label=document.createElement("label");
+ label.htmlFor=id;
+ label.innerHTML='<span class="row"><span>'+title+'</span><output id="'+id+'val" for="'+id+'"></output></span><input id="'+id+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+init+'">';
+ el(group).appendChild(label);
+ el(id).addEventListener('input',update);
+}
+const metrics=pairs=>'<div class="stats">'+pairs.map(([title,val])=>'<div class="metric">'+title+'<b>'+val+'</b></div>').join('')+'</div>';
+const bar=(name,text,ratio,color)=>'<div class="barlabel"><span>'+name+'</span><b>'+text+'</b></div><div class="track"><div class="band" style="width:'+100*ratio+'%;background:'+color+'"></div></div>';
+el("paths").innerHTML=cases.map(r=>'<tr><td>'+r.case+'</td><td>'+money(+r.generation_capex_bn)+'</td><td>'+fmt(r.usd_mwh_served,2)+'</td><td>'+fmt(r.direct_co2_mt)+' Mt</td><td>'+fmt(r.missing_twh,2)+' TWh</td></tr>').join("");
+function update(){
+ for(const [,id,,,,,init,suffix,d] of rows){
+  el(id+"val").value=fmt(v(id),d)+suffix;
+  el(id).setAttribute("aria-valuetext",fmt(v(id),d)+suffix);
+ }
+ const gw=v("size")/(el("basis").value==="it"?1:v("pue"));
+ const avg=gw*v("load")/100, mwh=avg*8.76,energy=mwh*v("pue");
+ const bill=energy*v("rate")/1000;
+ const cap=gw*v("shell"),tech=gw*v("it"),other=cap*(cr(20)+.02),device=tech*cr(v("life"));
+ const all=bill+other+device;
+ el("site").innerHTML=metrics([["Installed IT",fmt(gw,2)+" GW"],["Annual electricity",fmt(energy,2)+" TWh"],["First build with reference supply",money(cap+tech+gw*5.436)],["Annual equivalent",money(all)]])+
+ '<h3>Annual cost by category</h3>'+bar('IT equipment',money(device),device/all,'#00695e')+bar('Campus and operations',money(other),other/all,'#3e748c')+bar('Purchased power',money(bill),bill/all,'#b66031')+
+ '<p class="note">The site requires '+fmt(avg*v("pue"),2)+' GW on average. Without owned generation, the first installation is '+money(cap+tech)+'. At a constant 200 kW per rack this is '+fmt(gw*5000,0)+' rack equivalents.</p>';
+ const eligible=search.filter(a=>a[3]>=v("cut")&&a[4]>=v("weak")).map(a=>[...a,a[5]+a[2]/906.66*((v("gas")-4)*7+v("co2")*7*52.91/1000)]).sort((a,b)=>a[6]-b[6]);
+ if(!eligible.length){el("mix").innerHTML='<p class="alert">None of the 676 designs meets both goals. Try a lower target or investigate storage and additional low-carbon firm power.</p>'}
+ else{
+  const [w,s,g,c,l,base,cost]=eligible[0];
+  el("mix").innerHTML=metrics([["Wind",w+" GW"],["Solar",s+" GW"],["Delivered price","$"+fmt(cost,2)+"/MWh"],["Generation investment",money(240+w*1.712+s*1.484)]])+
+    '<h3>Reduction in direct emissions</h3>'+bar("Base year",fmt(c,2)+"%",c/100,"#00695e")+bar("Wind 20% lower",fmt(l,2)+"%",l/100,"#3e748c")+
+    '<p class="note">'+eligible.length+' designs pass. The lowest-cost design uses '+fmt(g)+' TWh of gas generation and emits '+fmt(g*7*52.91/1000)+' Mt of direct CO₂ a year.</p>';
+ }
+ const savings=mwh*(v("pue")-v("wet"))*v("rate")/1000;
+ const kg=gw*v("mass")*1e6,ceiling=(bill+other)*1e9/cr(v("duration"))/kg,launch=v("launch")*kg/1e9;
+ el("compare").innerHTML=metrics([["Marine savings per year",savings>=0?money(savings):"−"+money(-savings)],["Extra marine investment justified",money(Math.max(0,savings)/cr(20))],["Orbital launch alone",money(launch)],["Total orbital allowance","$"+fmt(ceiling,0)+"/kg"]])+
+ '<h3>Orbit at this scale</h3><p>'+fmt(kg/1e6,0)+' thousand tonnes would take about '+fmt(Math.ceil(kg/200000),0)+' launches carrying 200 tonnes each. The example scales to '+fmt(gw*5.64)+' km² of solar arrays and '+fmt(gw*2.50)+' km² of radiators.</p><p class="note">'+(ceiling>v("launch")?'After launch, about $'+fmt(ceiling-v("launch"),1)+'/kg remains for everything else.':'Launch alone meets or exceeds the available budget.')+'</p>';
+}
+el('basis').addEventListener('change',update);
+el('reset').addEventListener('click',()=>{for(const [,id,,,,,init] of rows)el(id).value=init;el('basis').value='it';update()});
+update();
+</script></body></html>

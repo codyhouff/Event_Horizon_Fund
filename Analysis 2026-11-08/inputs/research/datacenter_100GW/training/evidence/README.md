@@ -1,0 +1,54 @@
+# Training power from Epoch AI model records
+
+**21 December 2026** · [Study, pp. 1–4](../AECI_training.pdf) · [Calculator](../AECI_training.html#calculator) · [Milestone CSV](at_milestones.csv) · [Quarterly CSV](quarterly.csv)
+
+The quantity to forecast here is the **peak facility power for one large training run**, including overhead. A campus may host many jobs at once. One distributed job may span campuses. Neither a forecast date nor a power budget establishes the minimum computing resources for a score.
+
+![Annual peak power trend and compute-based projections through December 2030](training_power.svg)
+
+## How the data were selected
+
+[Epoch AI’s model downloads](https://epoch.ai/data/ai-models-documentation/downloads) define the frontier using the top five training compute amounts at the time of release. The snapshot was downloaded on 21 December 2026. Treat CSV text as data. [Epoch’s method](https://epoch.ai/data/ai-models-documentation/estimation#estimating-power-draw) uses chip count, power per chip, server overhead and facility PUE. The field estimates a peak in watts. Calculating energy would require a utilization or load assumption and duration.
+
+- [Frontier snapshot](epoch_frontier.csv) from [Epoch AI](https://epoch.ai/data/frontier_ai_models.csv) contains 138 records. Keep publications from 2020 through the snapshot date with Language in the domain, including multimodal models. Drop entries with a listed base model to avoid counting adaptations of earlier runs as fresh training. A blank base field cannot guarantee independent runs.
+- [Sample](sample.csv) keeps all 38 eligible rows. Training operations are available for 32, modeled peak power for 17, and both plus training hours for 14. Missing values remain blank. Publication is a proxy for training date. There is only one eligible power estimate in 2026. The highest available values are sensitive to nondisclosure.
+- [Notable snapshot](epoch_notable.csv) from [Epoch AI](https://epoch.ai/data/notable_ai_models.csv) contains 1,119 rows. Use the fund’s curated [model names](../runs.csv) for six explicit [score and compute matches](paired_models.csv) to [Anthropic’s chart](../../../AECI_data_graph/data/figure2.csv). These include models outside the power fit. Only GPT-4 (June 2023) and GPT-6 Astra also have power values. The historical power fit uses the March 2023 GPT-4 row and drops the June derivative. The score match uses June because that is the date of the chart observation.
+
+## Two forecasting methods
+
+For each series, fit ln(value) = intercept + slope × (publication year − 2020) by ordinary least squares. Use calendar time with each year’s actual day count, no weighting and no correction for the mean of lognormal errors. Annual growth equals exp(slope). [Fits](fits.csv) reports the fitted level at 2020 and the extrapolation to the end of 2030. Only the primary series are used for the forecast. End-of-quarter coordinates use 0.25, 0.50, 0.75 and 1.00, as in the [fund’s chart](../../../AECI_data_graph/README.md#forecast-assumptions).
+
+1. **Power trend.** For each year take the highest available site W and keep its publication date. Fit all seven observations. The rate is 2.047× annually, compared with 2.104× across all 17 records. Removing speculative entries gives 2.032×. Including 2021 onward instead gives 2.486×. The last change moves December 2030 from 4.35 to roughly 14.5 GW. [Rolling checks](backtest.csv) use only earlier years for training. They evaluate at the actual publication date of the following year’s highest observed run. These are retrospective checks using current estimates. They cannot test whether a lab’s next release date was predictable.
+2. **Compute projection.** Use the 32 training FLOP rows to fit growth g = 4.480× per year. For each of the 14 complete rows compute throughput per rated facility watt as training FLOP / (hours × 3,600 × peak W). Fit h = 1.579× annually. This combines hardware, utilization, precision, overhead and estimation effects. Some quantities were estimated from each other. The three complete-sample slopes obey the accounting identity by construction. They do not independently validate each other.
+
+![Trends in operations, training time and throughput per peak watt for the same 14 runs](growth_drivers.svg)
+
+The compute projection uses [GPT-6 Astra](https://epoch.ai/models/gpt-6-astra), dated 3 September 2026, as the most recent power anchor. Epoch’s compute notes use about 90 days and at least 100,000 GB200 chips. The duration is an assumption and is deliberately excluded from the 14 complete rows. Power or FLOP revisions would change the level substantially.
+
+For t years after that date and D training days, projected peak GW = 0.232669 × (g/h)ᵗ × 90/D. The main calculation assumes 120 days. The [quarterly scenarios](quarterly.csv) also use 90 and 180 days and a 1.34× efficiency proxy from [Epoch’s historical GPU trend](https://epoch.ai/trends). A GPU-only improvement rate applied to the entire system is a sensitivity test. It gives 32.43 GW at the end of 2030. Extrapolating the faster historical system proxy with 120 days gives 15.93 GW. Longer runs, power scarcity, capital costs or poor interconnect scaling could all change the outcome.
+
+The [Epoch and EPRI comparison](https://epoch.ai/publications/power-demands-of-frontier-ai-training) from August 2025 gives 4–16 GW for the largest individual runs in 2030. The figures share underlying evidence and differ in method. The two fitted results are scenarios, without assigned coverage probabilities. The older [power growth chart](https://epoch.ai/data-insights/power-usage-trend) and [compute decomposition](https://epoch.ai/data-insights/training-compute-decomposition) motivate the split.
+
+## What would a single 100 GW run take?
+
+Starting from 232.7 MW, reaching **100 GW of peak facility load** by December 2030 takes 4.06× annual power growth. For **100 GW of IT** with the study’s assumed 1.15 PUE, use a 115 GW peak facility target. Over 4.33 years the required power rate is 4.19×. Keeping 120 days and the fitted throughput gains would take roughly **7.07× annual growth in operations**. This is the calculator’s stress case. All three assume sufficient hardware and nearly perfect scaling across the job. Average meter load would also depend on the duty cycle.
+
+## What do the AECI calculations test?
+
+The [milestone table](at_milestones.csv) retains all 12 future thresholds on three paths. It checks each of the 36 dates against [quarterly scores](../../../AECI_data_graph/AECI_quarterly.csv). Six thresholds stay beyond the chart on the selected path. Their power fields are blank. Neither trend uses score as a power predictor.
+
+Software that enables equal quality with fewer training operations is distinct from hardware that runs more operations per watt. [Ho et al.](https://arxiv.org/abs/2403.05812) studied language pretraining on two datasets from 2012–23. A halving every eight months converts to 2^(12/8) ≈ 2.83× per year. The five-to-fourteen-month interval is broad. [Ho’s later judgment](https://epoch.ai/gradient-updates/the-least-understood-driver-of-ai-progress) of 10× per year, with a subjective 2–50× interval, includes post-training. [Scaling for Performance](https://epoch.ai/files/Scaling_for_Performance.pdf#page=12) discusses why progress measured in loss may differ from useful performance. Dividing the empirical power trends again by these software factors would confuse the physical growth of actual runs with an estimate for fixed quality.
+
+The [1,080 diagnostic rows](score_tests.csv) cross 30 dated targets with four capacity cases, three slopes and three software assumptions. The two 100 GW cases distinguish facility from IT power. For W in peak facility GW, operation ratio R = (W/0.232669) × (120/90) × hᵗ. At software factor a and slope b, score test = 173.6 + b × ln(R × aᵗ). The annual residual solving for a target S equals exp(((S − 173.6)/b − ln R)/t). Large residuals flag disagreement between the assumptions. They cannot measure an actual required annual innovation rate.
+
+The 4–6 point slopes come from older public ECI families discussed by [Jones et al., pp. 16–17](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=17). Applying them to future AECI is a speculative test. It is neither the paper’s research feedback model nor a fitted law of intelligence. [Anthropic](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) describes evaluation differences between labs. Page 4 anchors to a matched OpenAI score and hardware estimate, while the older budget example uses 186.3 and an assumed 3 × 10²⁶ FLOP for an internal Anthropic model. This accounts for the different score tests.
+
+## AI 2027 and the difference between a lab and a run
+
+The [AI 2027 compute supplement](https://ai-2027.com/research/compute-forecast) gives a scenario of approximately 10 GW for the leading company and 60 GW worldwide in December 2027. Its section 3 allocation for the leading company in the Q4 racing case is 35% experiments, 22% synthetic data, 20% training, 13% external use, 6% research automation and 4% monitoring. Of training, 5% goes to pretraining and 95% to post-training. Chip type and utilization vary, so those compute shares cannot be converted directly into power shares. [Epoch’s historical analysis](https://epoch.ai/gradient-updates/r-and-d-vs-training-compute) estimates that final runs represented 9.6–22.6% of R&D compute spending in three lab examples. That is a spending denominator and covers multiple releases.
+
+The project’s [AI 2027 evidence review](../../../../../Deployment%20Strategy/Allocation%20Review%202026-12-15/AI%202027%20evidence%202026-12-16/AI%202027%20-%20Evidence%20and%20Allocation%202026-12-16.md) and [tracker audit](../../../../../Deployment%20Strategy/Allocation%20Review%202026-12-15/AI%202027%20evidence%202026-12-16/tracker-scores.csv) mark P073–P078 as provisional. The [AECI extract](../../../../../Deployment%20Strategy/Allocation%20Review%202026-12-15/AI%202027%20evidence%202026-12-16/tracker-aeci.csv) tracks scores and dates. These files add context without supplying independent measurements of training watts. They are outside the public research directory, so the calculator and rebuild never require them.
+
+## Reproduction
+
+From the parent training folder run `python -B -X utf8 build.py` with Python 3.10+ and WeasyPrint. [trend.py](trend.py) uses the two frozen Epoch CSVs, the local run mapping and the AECI files. It writes both SVGs and seven derived CSVs and fills [pages.in](pages.in). The parent builder creates the HTML calculator and PDF. The snapshot checks guard the displayed numbers. Revisit the narrative, date coverage and anchor before substituting a new release.

@@ -1,0 +1,167 @@
+﻿date,case,delay_years,basis,largest_campus,largest_IT_MW,all_IT_MW,snapshot_live_group_MW,snapshot_pending_group_MW,Ohio_IT_MW,sites_online,sites_1GW_or_more
+2023-03-31,Epoch only,0,historical estimate,Google Papillion,79.0,146.0,146.0,0.0,0,3,0
+2023-06-30,Epoch only,0,historical estimate,Microsoft Project Osmium,95.0,275.0,275.0,0.0,0,4,0
+2023-09-30,Epoch only,0,historical estimate,Microsoft Project Osmium,95.0,401.0,401.0,0.0,0,6,0
+2023-12-31,Epoch only,0,historical estimate,Microsoft Project Osmium,95.0,401.0,401.0,0.0,0,6,0
+2024-03-31,Epoch only,0,historical estimate,Microsoft Project Osmium,95.0,534.0,534.0,0.0,0,9,0
+2024-06-30,Epoch only,0,historical estimate,Microsoft Project Osmium,95.0,935.0,935.0,0.0,0,14,0
+2024-09-30,Epoch only,0,historical estimate,Google Papillion,237.0,1381.0,1381.0,0.0,0,17,0
+2024-12-31,Epoch only,0,historical estimate,Google Papillion,237.0,2019.0,2019.0,0.0,0,23,0
+2025-03-31,Epoch only,0,historical estimate,Colossus 1,278.0,2691.32971,2691.32971,0.0,0,27,0
+2025-06-30,Epoch only,0,historical estimate,Anthropic-Amazon New Carlisle,398.0,3957.72971,3957.72971,0.0,0,32,0
+2025-09-30,Epoch only,0,historical estimate,Anthropic-Amazon New Carlisle,398.0,4884.72971,4884.72971,0.0,0,41,0
+2025-12-31,Epoch only,0,historical estimate,Anthropic-Amazon New Carlisle,626.0,7007.72971,7007.72971,0.0,0,48,0
+2026-03-31,Epoch only,0,historical estimate,Anthropic-Amazon New Carlisle,910.0,8643.927417,8643.927417,0.0,0,56,0
+2026-06-30,Epoch only,0,historical estimate,Colossus 2,946.0,12472.488238,12472.488238,0.0,0,71,0
+2026-09-30,Epoch only,0,historical estimate,Colossus 2,1119.0,14594.809806,14594.809806,0.0,0,78,1
+2026-12-14,Epoch only,0,historical estimate,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2026-12-31,Epoch only,0,projected,Colossus 2,1246.0,18012.631374,16718.631374,1294.0,0,88,2
+2026-12-31,Epoch only,1,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2026-12-31,Epoch only,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2026-12-31,Epoch plus Ohio,0,projected,Colossus 2,1246.0,18012.631374,16718.631374,1294.0,0,88,2
+2026-12-31,Epoch plus Ohio,1,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2026-12-31,Epoch plus Ohio,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-03-31,Epoch only,0,projected,Colossus 2,1776.0,20003.631374,18306.631374,1697.0,0,91,2
+2027-03-31,Epoch only,1,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-03-31,Epoch only,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-03-31,Epoch plus Ohio,0,projected,Colossus 2,1776.0,20003.631374,18306.631374,1697.0,0,91,2
+2027-03-31,Epoch plus Ohio,1,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-03-31,Epoch plus Ohio,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-06-30,Epoch only,0,projected,Colossus 2,1776.0,21111.631374,19079.631374,2032.0,0,93,3
+2027-06-30,Epoch only,1,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-06-30,Epoch only,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-06-30,Epoch plus Ohio,0,projected,Colossus 2,1776.0,21111.631374,19079.631374,2032.0,0,93,3
+2027-06-30,Epoch plus Ohio,1,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-06-30,Epoch plus Ohio,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-09-30,Epoch only,0,projected,Colossus 2,1776.0,23794.631374,20978.631374,2816.0,0,96,3
+2027-09-30,Epoch only,1,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-09-30,Epoch only,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-09-30,Epoch plus Ohio,0,projected,Colossus 2,1776.0,23794.631374,20978.631374,2816.0,0,96,3
+2027-09-30,Epoch plus Ohio,1,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-09-30,Epoch plus Ohio,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-12-31,Epoch only,0,projected,Colossus 2,1776.0,26847.631374,21518.631374,5329.0,0,96,5
+2027-12-31,Epoch only,1,projected,Colossus 2,1246.0,18012.631374,16718.631374,1294.0,0,88,2
+2027-12-31,Epoch only,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2027-12-31,Epoch plus Ohio,0,projected,Colossus 2,1776.0,26847.631374,21518.631374,5329.0,0,96,5
+2027-12-31,Epoch plus Ohio,1,projected,Colossus 2,1246.0,18012.631374,16718.631374,1294.0,0,88,2
+2027-12-31,Epoch plus Ohio,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2028-03-31,Epoch only,0,projected,Anthropic-Amazon New Carlisle,1925.0,30577.331374,24709.331374,5868.0,0,96,6
+2028-03-31,Epoch only,1,projected,Colossus 2,1776.0,20003.631374,18306.631374,1697.0,0,91,2
+2028-03-31,Epoch only,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2028-03-31,Epoch plus Ohio,0,projected,Anthropic-Amazon New Carlisle,1925.0,30577.331374,24709.331374,5868.0,0,96,6
+2028-03-31,Epoch plus Ohio,1,projected,Colossus 2,1776.0,20003.631374,18306.631374,1697.0,0,91,2
+2028-03-31,Epoch plus Ohio,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2028-06-30,Epoch only,0,projected,Anthropic-Amazon New Carlisle,1925.0,31054.331374,24882.331374,6172.0,0,96,6
+2028-06-30,Epoch only,1,projected,Colossus 2,1776.0,21111.631374,19079.631374,2032.0,0,93,3
+2028-06-30,Epoch only,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2028-06-30,Epoch plus Ohio,0,projected,Anthropic-Amazon New Carlisle,1925.0,31054.331374,24882.331374,6172.0,0,96,6
+2028-06-30,Epoch plus Ohio,1,projected,Colossus 2,1776.0,21111.631374,19079.631374,2032.0,0,93,3
+2028-06-30,Epoch plus Ohio,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2028-09-30,Epoch only,0,projected,Anthropic-Amazon New Carlisle,1925.0,32228.331374,26056.331374,6172.0,0,96,6
+2028-09-30,Epoch only,1,projected,Colossus 2,1776.0,23794.631374,20978.631374,2816.0,0,96,3
+2028-09-30,Epoch only,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2028-09-30,Epoch plus Ohio,0,projected,Anthropic-Amazon New Carlisle,1925.0,32228.331374,26056.331374,6172.0,0,96,6
+2028-09-30,Epoch plus Ohio,1,projected,Colossus 2,1776.0,23794.631374,20978.631374,2816.0,0,96,3
+2028-09-30,Epoch plus Ohio,2,projected,Colossus 2,1246.0,16442.031374,16442.031374,0.0,0,81,2
+2028-12-31,Epoch only,0,projected,Anthropic-Amazon New Carlisle,1925.0,38262.331374,26056.331374,12206.0,0,101,9
+2028-12-31,Epoch only,1,projected,Colossus 2,1776.0,26847.631374,21518.631374,5329.0,0,96,5
+2028-12-31,Epoch only,2,projected,Colossus 2,1246.0,18012.631374,16718.631374,1294.0,0,88,2
+2028-12-31,Epoch plus Ohio,0,projected,Anthropic-Amazon New Carlisle,1925.0,38734.331374,26056.331374,12206.0,472,102,9
+2028-12-31,Epoch plus Ohio,1,projected,Colossus 2,1776.0,26847.631374,21518.631374,5329.0,0,96,5
+2028-12-31,Epoch plus Ohio,2,projected,Colossus 2,1246.0,18012.631374,16718.631374,1294.0,0,88,2
+2029-03-31,Epoch only,0,projected,Anthropic-Amazon New Carlisle,1925.0,39460.331374,27108.331374,12352.0,0,101,10
+2029-03-31,Epoch only,1,projected,Anthropic-Amazon New Carlisle,1925.0,30577.331374,24709.331374,5868.0,0,96,6
+2029-03-31,Epoch only,2,projected,Colossus 2,1776.0,20003.631374,18306.631374,1697.0,0,91,2
+2029-03-31,Epoch plus Ohio,0,projected,Anthropic-Amazon New Carlisle,1925.0,39932.331374,27108.331374,12352.0,472,102,10
+2029-03-31,Epoch plus Ohio,1,projected,Anthropic-Amazon New Carlisle,1925.0,30577.331374,24709.331374,5868.0,0,96,6
+2029-03-31,Epoch plus Ohio,2,projected,Colossus 2,1776.0,20003.631374,18306.631374,1697.0,0,91,2
+2029-06-30,Epoch only,0,projected,Anthropic-Amazon New Carlisle,1925.0,39460.331374,27108.331374,12352.0,0,101,10
+2029-06-30,Epoch only,1,projected,Anthropic-Amazon New Carlisle,1925.0,31054.331374,24882.331374,6172.0,0,96,6
+2029-06-30,Epoch only,2,projected,Colossus 2,1776.0,21111.631374,19079.631374,2032.0,0,93,3
+2029-06-30,Epoch plus Ohio,0,projected,Anthropic-Amazon New Carlisle,1925.0,39932.331374,27108.331374,12352.0,472,102,10
+2029-06-30,Epoch plus Ohio,1,projected,Anthropic-Amazon New Carlisle,1925.0,31054.331374,24882.331374,6172.0,0,96,6
+2029-06-30,Epoch plus Ohio,2,projected,Colossus 2,1776.0,21111.631374,19079.631374,2032.0,0,93,3
+2029-09-30,Epoch only,0,projected,Anthropic-Amazon New Carlisle,1925.0,39763.331374,27411.331374,12352.0,0,101,10
+2029-09-30,Epoch only,1,projected,Anthropic-Amazon New Carlisle,1925.0,32228.331374,26056.331374,6172.0,0,96,6
+2029-09-30,Epoch only,2,projected,Colossus 2,1776.0,23794.631374,20978.631374,2816.0,0,96,3
+2029-09-30,Epoch plus Ohio,0,projected,Anthropic-Amazon New Carlisle,1925.0,40235.331374,27411.331374,12352.0,472,102,10
+2029-09-30,Epoch plus Ohio,1,projected,Anthropic-Amazon New Carlisle,1925.0,32228.331374,26056.331374,6172.0,0,96,6
+2029-09-30,Epoch plus Ohio,2,projected,Colossus 2,1776.0,23794.631374,20978.631374,2816.0,0,96,3
+2029-12-31,Epoch only,0,projected,Meta Hyperion,2064.0,40710.331374,27411.331374,13299.0,0,101,10
+2029-12-31,Epoch only,1,projected,Anthropic-Amazon New Carlisle,1925.0,38262.331374,26056.331374,12206.0,0,101,9
+2029-12-31,Epoch only,2,projected,Colossus 2,1776.0,26847.631374,21518.631374,5329.0,0,96,5
+2029-12-31,Epoch plus Ohio,0,projected,Meta Hyperion,2064.0,42126.331374,27411.331374,13299.0,1416,102,11
+2029-12-31,Epoch plus Ohio,1,projected,Anthropic-Amazon New Carlisle,1925.0,38734.331374,26056.331374,12206.0,472,102,9
+2029-12-31,Epoch plus Ohio,2,projected,Colossus 2,1776.0,26847.631374,21518.631374,5329.0,0,96,5
+2030-03-31,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2030-03-31,Epoch only,1,projected,Anthropic-Amazon New Carlisle,1925.0,39460.331374,27108.331374,12352.0,0,101,10
+2030-03-31,Epoch only,2,projected,Anthropic-Amazon New Carlisle,1925.0,30577.331374,24709.331374,5868.0,0,96,6
+2030-03-31,Epoch plus Ohio,0,projected,Microsoft Fairwater Wisconsin,2347.0,42972.331374,28257.331374,13299.0,1416,102,11
+2030-03-31,Epoch plus Ohio,1,projected,Anthropic-Amazon New Carlisle,1925.0,39932.331374,27108.331374,12352.0,472,102,10
+2030-03-31,Epoch plus Ohio,2,projected,Anthropic-Amazon New Carlisle,1925.0,30577.331374,24709.331374,5868.0,0,96,6
+2030-06-30,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2030-06-30,Epoch only,1,projected,Anthropic-Amazon New Carlisle,1925.0,39460.331374,27108.331374,12352.0,0,101,10
+2030-06-30,Epoch only,2,projected,Anthropic-Amazon New Carlisle,1925.0,31054.331374,24882.331374,6172.0,0,96,6
+2030-06-30,Epoch plus Ohio,0,projected,Microsoft Fairwater Wisconsin,2347.0,42972.331374,28257.331374,13299.0,1416,102,11
+2030-06-30,Epoch plus Ohio,1,projected,Anthropic-Amazon New Carlisle,1925.0,39932.331374,27108.331374,12352.0,472,102,10
+2030-06-30,Epoch plus Ohio,2,projected,Anthropic-Amazon New Carlisle,1925.0,31054.331374,24882.331374,6172.0,0,96,6
+2030-09-30,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2030-09-30,Epoch only,1,projected,Anthropic-Amazon New Carlisle,1925.0,39763.331374,27411.331374,12352.0,0,101,10
+2030-09-30,Epoch only,2,projected,Anthropic-Amazon New Carlisle,1925.0,32228.331374,26056.331374,6172.0,0,96,6
+2030-09-30,Epoch plus Ohio,0,projected,Microsoft Fairwater Wisconsin,2347.0,42972.331374,28257.331374,13299.0,1416,102,11
+2030-09-30,Epoch plus Ohio,1,projected,Anthropic-Amazon New Carlisle,1925.0,40235.331374,27411.331374,12352.0,472,102,10
+2030-09-30,Epoch plus Ohio,2,projected,Anthropic-Amazon New Carlisle,1925.0,32228.331374,26056.331374,6172.0,0,96,6
+2030-12-31,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2030-12-31,Epoch only,1,projected,Meta Hyperion,2064.0,40710.331374,27411.331374,13299.0,0,101,10
+2030-12-31,Epoch only,2,projected,Anthropic-Amazon New Carlisle,1925.0,38262.331374,26056.331374,12206.0,0,101,9
+2030-12-31,Epoch plus Ohio,0,projected,PORTS-Pike · Ohio,2832,44388.331374,28257.331374,13299.0,2832,102,11
+2030-12-31,Epoch plus Ohio,1,projected,Meta Hyperion,2064.0,42126.331374,27411.331374,13299.0,1416,102,11
+2030-12-31,Epoch plus Ohio,2,projected,Anthropic-Amazon New Carlisle,1925.0,38734.331374,26056.331374,12206.0,472,102,9
+2031-03-31,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2031-03-31,Epoch only,1,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2031-03-31,Epoch only,2,projected,Anthropic-Amazon New Carlisle,1925.0,39460.331374,27108.331374,12352.0,0,101,10
+2031-03-31,Epoch plus Ohio,0,projected,PORTS-Pike · Ohio,2832,44388.331374,28257.331374,13299.0,2832,102,11
+2031-03-31,Epoch plus Ohio,1,projected,Microsoft Fairwater Wisconsin,2347.0,42972.331374,28257.331374,13299.0,1416,102,11
+2031-03-31,Epoch plus Ohio,2,projected,Anthropic-Amazon New Carlisle,1925.0,39932.331374,27108.331374,12352.0,472,102,10
+2031-06-30,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2031-06-30,Epoch only,1,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2031-06-30,Epoch only,2,projected,Anthropic-Amazon New Carlisle,1925.0,39460.331374,27108.331374,12352.0,0,101,10
+2031-06-30,Epoch plus Ohio,0,projected,PORTS-Pike · Ohio,2832,44388.331374,28257.331374,13299.0,2832,102,11
+2031-06-30,Epoch plus Ohio,1,projected,Microsoft Fairwater Wisconsin,2347.0,42972.331374,28257.331374,13299.0,1416,102,11
+2031-06-30,Epoch plus Ohio,2,projected,Anthropic-Amazon New Carlisle,1925.0,39932.331374,27108.331374,12352.0,472,102,10
+2031-09-30,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2031-09-30,Epoch only,1,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2031-09-30,Epoch only,2,projected,Anthropic-Amazon New Carlisle,1925.0,39763.331374,27411.331374,12352.0,0,101,10
+2031-09-30,Epoch plus Ohio,0,projected,PORTS-Pike · Ohio,2832,44388.331374,28257.331374,13299.0,2832,102,11
+2031-09-30,Epoch plus Ohio,1,projected,Microsoft Fairwater Wisconsin,2347.0,42972.331374,28257.331374,13299.0,1416,102,11
+2031-09-30,Epoch plus Ohio,2,projected,Anthropic-Amazon New Carlisle,1925.0,40235.331374,27411.331374,12352.0,472,102,10
+2031-12-31,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2031-12-31,Epoch only,1,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2031-12-31,Epoch only,2,projected,Meta Hyperion,2064.0,40710.331374,27411.331374,13299.0,0,101,10
+2031-12-31,Epoch plus Ohio,0,projected,PORTS-Pike · Ohio,4248,45804.331374,28257.331374,13299.0,4248,102,11
+2031-12-31,Epoch plus Ohio,1,projected,PORTS-Pike · Ohio,2832,44388.331374,28257.331374,13299.0,2832,102,11
+2031-12-31,Epoch plus Ohio,2,projected,Meta Hyperion,2064.0,42126.331374,27411.331374,13299.0,1416,102,11
+2032-03-31,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-03-31,Epoch only,1,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-03-31,Epoch only,2,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-03-31,Epoch plus Ohio,0,projected,PORTS-Pike · Ohio,4248,45804.331374,28257.331374,13299.0,4248,102,11
+2032-03-31,Epoch plus Ohio,1,projected,PORTS-Pike · Ohio,2832,44388.331374,28257.331374,13299.0,2832,102,11
+2032-03-31,Epoch plus Ohio,2,projected,Microsoft Fairwater Wisconsin,2347.0,42972.331374,28257.331374,13299.0,1416,102,11
+2032-06-30,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-06-30,Epoch only,1,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-06-30,Epoch only,2,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-06-30,Epoch plus Ohio,0,projected,PORTS-Pike · Ohio,4248,45804.331374,28257.331374,13299.0,4248,102,11
+2032-06-30,Epoch plus Ohio,1,projected,PORTS-Pike · Ohio,2832,44388.331374,28257.331374,13299.0,2832,102,11
+2032-06-30,Epoch plus Ohio,2,projected,Microsoft Fairwater Wisconsin,2347.0,42972.331374,28257.331374,13299.0,1416,102,11
+2032-09-30,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-09-30,Epoch only,1,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-09-30,Epoch only,2,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-09-30,Epoch plus Ohio,0,projected,PORTS-Pike · Ohio,4248,45804.331374,28257.331374,13299.0,4248,102,11
+2032-09-30,Epoch plus Ohio,1,projected,PORTS-Pike · Ohio,2832,44388.331374,28257.331374,13299.0,2832,102,11
+2032-09-30,Epoch plus Ohio,2,projected,Microsoft Fairwater Wisconsin,2347.0,42972.331374,28257.331374,13299.0,1416,102,11
+2032-12-31,Epoch only,0,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-12-31,Epoch only,1,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-12-31,Epoch only,2,projected,Microsoft Fairwater Wisconsin,2347.0,41556.331374,28257.331374,13299.0,0,101,10
+2032-12-31,Epoch plus Ohio,0,projected,PORTS-Pike · Ohio,8024,49580.331374,28257.331374,13299.0,8024,102,11
+2032-12-31,Epoch plus Ohio,1,projected,PORTS-Pike · Ohio,4248,45804.331374,28257.331374,13299.0,4248,102,11
+2032-12-31,Epoch plus Ohio,2,projected,PORTS-Pike · Ohio,2832,44388.331374,28257.331374,13299.0,2832,102,11

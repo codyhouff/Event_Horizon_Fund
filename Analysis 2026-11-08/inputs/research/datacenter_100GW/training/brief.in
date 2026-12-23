@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Training power from 195 to 450 AECI | Event Horizon Fund</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e8eff0;color:#153649;font:16px/1.43 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+article{background:white;max-width:920px;margin:24px auto;padding:36px 46px;border-top:6px solid #10384b}
+header{color:#036d64;font-weight:700;text-transform:uppercase;font-size:.74em;letter-spacing:.105em}
+header span{float:right;color:#496477}
+h1,h2,p{margin:0}
+h1{font-size:2.08em;letter-spacing:-.038em;line-height:1.12;margin:.45em 0}
+h2{font-size:1.21em;line-height:1.24;letter-spacing:-.02em;margin:1em 0 .32em}
+p+p{margin-top:.65em}
+a{color:#00665d;text-underline-offset:2px}
+.intro{font-size:1.065em}
+.note,footer{font-size:.855em;color:#415c6e}
+.callout{background:#e5f4ee;color:#104d48;border-left:4px solid #087565;margin:.9em 0;padding:.78em 1em}
+footer{border-top:1px solid #b7c7ce;padding-top:.7em;margin-top:1em}
+.scroll{overflow:auto}
+table{width:100%;font-size:.89em;line-height:1.25;border-collapse:collapse;margin:.7em 0}
+td,th{text-align:right;border-bottom:1px solid #cfdbdd;padding:.5em .62em}
+th{background:#12394c;color:white;font-weight:600}
+th:first-child,td:first-child,.data td:nth-child(2),.data th:nth-child(2){text-align:left}
+.data td:first-child{font-weight:600}
+.data td:nth-child(2){max-width:14.5em}
+#forecast .data td:nth-child(3),.appendix .data tr:not(.anchor):not(.extension) td:nth-child(4),.check td:nth-child(3){background:#edf6f4;color:#03675d}
+#forecast .data tr.anchor td,.data tr.anchor td{background:#d9eee9;color:#074d48;font-weight:700}
+#forecast .data tr.extension td,.data tr.extension td{background:#fff6e9;color:#7c4115;border-color:#ebddcb}
+#forecast .data tr.extension:last-child td,.data tr.extension:last-child td{background:#fbe7ce;font-weight:700}
+.data td b,.data td small,.miss{white-space:nowrap}
+.miss{font-size:.9em;color:#5b6570;font-weight:400}
+.growth td:nth-child(n+5){background:#fff6e9;color:#7c4115}
+.growth td,.growth th{white-space:nowrap}
+.trend svg{width:100%;height:auto;display:block}
+@media screen{.trend svg{min-width:640px}}
+@media print{#forecast .data td,.appendix .data td{padding:.31em .55em}}
+#past td{padding:.39em .55em}
+#past td:nth-child(4){white-space:nowrap;background:#edf6f4;color:#035850}
+#past tr:last-child td{background:white;color:#153649;font-weight:normal}
+#past tr:last-child td:nth-child(4){background:#edf6f4;color:#035850}
+td small{display:block;color:#4d6472;font-size:.82em;margin-top:.08em;font-weight:400}
+sup{font-size:.72em;line-height:0}
+.bars{font-size:.92em;margin:.62em 0}
+.line{display:flex;align-items:center;margin:.4em 0}
+.line b{width:16%}.line strong{width:15%;text-align:right}.line span{background:#e6eef0;width:69%;height:.86em}
+.line i{height:100%;display:block;background:#117968}
+.line:last-child i{background:#c4742d}
+.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:1em;background:#eef4f5;padding:1em}
+label{display:block;font-weight:600;font-size:.85em}
+input,select,button{font:inherit}input[type=number]{padding:.5em .7em;border:1px solid #a8bfc5;border-radius:4px;color:#153649}
+input,select{width:100%;margin:.5em 0 0;accent-color:#087566}
+select,button{background:white;color:#153649;border:1px solid #a8bfc5;padding:.5em .7em;border-radius:4px}
+button{font-size:.84em;cursor:pointer}
+button:hover{background:#e7f5f1}
+output{float:right;color:#03685f}
+.metrics{display:flex;flex-wrap:wrap;background:#12394c;color:white;margin:.65em 0}
+.metrics div{width:33.33%;padding:.82em 1em}
+.metrics small{color:#cae7e7}
+.metrics strong{font-size:1.45em;font-weight:600;display:block}
+.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:.8em 0}
+@media screen and (max-width:720px){
+article{padding:20px 16px;margin:0 0 12px}
+header span{float:none;display:block}
+h1{font-size:1.73em}.controls{grid-template-columns:1fr 1fr}
+table{min-width:535px}.line b,.line strong{width:23%}.line span{width:54%}
+.metrics div{width:50%;padding:.6em}.metrics strong{font-size:1.15em}
+}
+@page{size:Letter;margin:.56in .59in .53in}
+@media print{
+body{background:white;font-size:10.35pt;line-height:1.36;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+article{margin:0;max-width:none;padding:12pt 0 0;break-before:page;border-width:4pt}
+article:first-child{break-before:auto}article:first-child,.appendix{font-size:9.9pt;line-height:1.31}#power-chart,#forecast{font-size:9.9pt;line-height:1.30}#power-chart td,#forecast td{padding:.35em .55em}
+.scroll{overflow:visible}
+.screen{display:none}
+}
+#forecast td small{font-size:.91em}summary{font-weight:600;cursor:pointer;color:#005b53}
+details{padding:1em;border:1px solid #c4d6d9;margin-top:1em}
+details p{margin-top:.6em}
+.empirical .data td:nth-child(n+3){min-width:7.3em}
+.empirical td small{font-size:.93em}
+.empirical .data tr.anchor td{background:#d9eee9}
+.metrics strong{overflow-wrap:anywhere}
+@media print{
+ article.empirical{font-size:10.1pt;line-height:1.33}
+ .empirical td{padding:.39em .55em}
+ .empirical .data td{padding:.34em .55em}
+}
+</style>
+</head>
+<body>
+@EVIDENCE@
+<article id="forecast">
+<header><span>05 / 11 &nbsp; · &nbsp; Budget test</span>Event Horizon Fund &nbsp; / &nbsp; AECI forecasts</header>
+<h1>Original IT budget from 195 to 450 AECI</h1>
+<p class="intro"><b>The Combined path reaches 300 AECI in Q2 2028.</b> Moderate reaches it in Q1 2029 and Linear in Q2 2030. This earlier budget test assumes a starting run of 3 × 10<sup>26</sup> FLOP. See page 3 for estimates from historical power data.</p>
+<div class="buttons screen"><a href="#calculator">AECI calculator</a> &nbsp; <a href="#fleet">Research fleet</a> &nbsp; <a href="AECI_training.pdf">11-page PDF</a> &nbsp; <a href="AECI_power_by_level.csv">12 milestones</a> &nbsp; <a href="power_to_450.svg">Forecast chart</a> &nbsp; <a href="../../AECI_data_graph/AECI_2030.html">AECI dashboard</a></div>
+<h2>First quarter at each score and the IT power budget</h2>
+<p>Dates come from the fund’s AECI forecasts. Power is the installed IT capacity for a 120-day run at 90% load. A larger training budget later in the decade explains the higher power estimates.</p>
+<div class="scroll"><table class="data">
+<thead><tr><th>AECI</th><th>Illustrative comparison</th><th>Combined</th><th>Moderate</th><th>Linear</th></tr></thead>
+<tbody>@LEVELS@</tbody></table></div>
+<p class="note">Each cell uses the first quarter ending at or above the target. Two scores in the same quarter share a budget. “Not by 2030” means the forecast ends below that score. Orange rows extend beyond 300. The labels are speculative comparisons.</p>
+<div class="callout"><b>Does 300 require a 100 GW campus?</b> The three budgets support runs of 383 MW, 865 MW and 3.36 GW. The forecasts leave open whether a run of that size could reach 300. A lab may also need capacity for experiments and serving users.</div>
+<footer><b>Sources.</b> The <a href="../../AECI_data_graph/AECI_crossings.csv">fund’s crossings</a> are checked against its <a href="../../AECI_data_graph/AECI_quarterly.csv">quarterly scores</a>. The calendar drives the power calculation on page 6. Pages 10–11 test independent constant rates.</footer>
+</article>
+<article id="power-chart">
+<header><span>06 / 11 &nbsp; · &nbsp; 300 AECI</span>Event Horizon Fund &nbsp; / &nbsp; Forecast and budget</header>
+<h1>Original budget at the three 300 crossings</h1>
+<p class="intro">Follow each marker down to the power budget in that quarter. The model starts with 3 × 10<sup>26</sup> operations in November 2026. Operations per run grow 4× annually and useful operations per joule grow 35%, so installed power grows about 2.96× a year.</p>
+<div class="trend scroll">@FORECAST@</div>
+<h2>How much electricity would each run use?</h2>
+<div class="scroll"><table class="check"><thead><tr><th>Forecast</th><th>Crossing</th><th>Run FLOP</th><th>IT power</th><th>Site TWh</th><th>Starting budget test</th></tr></thead><tbody>@300@</tbody></table></div>
+<p class="note">Site energy includes cooling and overhead at 1.15 PUE. The final column varies the starting run from 10<sup>26</sup> to 10<sup>27</sup> operations. Its actual size is unknown.</p>
+<div class="callout"><b>Why the later dates in the appendix?</b> Going from 186.3 in November 2026 to 300 by June 2028 takes an average of 69 points a year. Holding the pace to 32 points a year pushes that crossing to 2030. The Combined path allows progress to accelerate.</div>
+<footer>The <a href="../../AECI_data_graph/README.md#forecast-assumptions">fund’s assumptions</a> use quarterly estimates through 2028, then extend each path by its 2028 annual gain. A forecast date gives no physical minimum for training.</footer>
+</article>
+<article>
+<header><span>07 / 11 &nbsp; · &nbsp; Evidence</span>Event Horizon Fund &nbsp; / &nbsp; AI infrastructure</header>
+<h1>What recent runs tell us</h1>
+<p class="intro"><a href="@site@">Anthropic</a> says most Claude releases in 2026 used less than 10<sup>26</sup> training FLOP, including some frontier advances. <a href="@gpt@">Epoch AI estimates</a> GPT-6 Astra at 9.4 × 10<sup>26</sup>. Lab strategy and training methods can change the budget by an order of magnitude.</p>
+<div class="scroll"><table class="data" id="past"><thead><tr><th>Year</th><th>Model</th><th>AECI</th><th>Training FLOP</th><th>Peak MW</th><th>Run GWh</th></tr></thead>
+<tbody>@HISTORY@</tbody></table></div>
+<p class="note"><a href="@epoch@">Epoch’s database</a> supplies training estimates. Peak MW includes facility overhead. Illustrative GWh assumes 75% of modeled peak for the recorded duration, or 90 days for GPT-6 Astra per Epoch’s estimate notes. These are not utility readings. Blanks indicate missing inputs or no match in the fund’s AECI chart. AECI settings differ across labs. The <a href="@est@#estimating-power-draw">peak calculation</a> differs from the future installed IT convention on page 6.</p>
+<h2>Three different efficiency questions</h2>
+<p><b>How much more computation?</b> <a href="@trend@">Epoch</a> estimates about 5× annual growth for frontier language models since 2020. The GPT-4 to GPT-6 Astra estimates in this sample grew about 45× in 3.2 years, or 3.25× per year. I use 4× for a scenario between those rates.</p>
+<p><b>How much more work per joule?</b> Epoch reports 34% yearly GPU efficiency gains since 2008. I use 35% for the whole IT system as a scenario. The three 2026 GB200 examples imply roughly 0.28–0.75 trillion useful operations per IT joule. The model starts at 0.50.</p>
+<p><b>How much less training for the same score?</b> <a href="@ho@">Anson Ho</a> gives a subjective 10× annual midpoint with an 80% interval of 2–50×. <a href="@msft@">Microsoft</a> reports 4.2–12.3× better pretraining efficiency against one competitor on four tests. That comparison does not measure annual progress.</p>
+<footer>Direct checks include <a href="https://arxiv.org/pdf/2407.21783#page=1">Meta’s Llama 3 paper</a>, <a href="@deeps@">DeepSeek’s 2.788 million GPU-hours</a> and <a href="@msft@">Microsoft’s 16,000 GB200s for 38 days</a>. <a href="@groku@">Epoch’s separate Grok 4 analysis</a> estimates 310 GWh. Its inputs differ from the matching rules above.</footer>
+</article>
+<article>
+<header><span>08 / 11 &nbsp; · &nbsp; Sensitivity</span>Event Horizon Fund &nbsp; / &nbsp; AI infrastructure</header>
+<h1>What could 100 times the power buy?</h1>
+<p class="intro">For a fixed training window and hardware, 100 times the power could deliver 100 times the operations if the network scales perfectly. The capability gain could be much smaller. We can test this using a deliberately simple relationship.</p>
+<h2>How far would older scaling patterns take us by mid-2030?</h2>
+<p>At the Linear crossing date, the default 3.36 GW run scores only 253.5 under this test. It assumes 10× annual software gains and five points per natural log unit of effective compute. The bars show gains above 186.3.</p>
+<div class="bars">
+<div class="line"><b>1 GW</b><span><i style="width:53.76%"></i></span><strong>247</strong></div>
+<div class="line"><b>10 GW</b><span><i style="width:63.89%"></i></span><strong>259</strong></div>
+<div class="line"><b>100 GW</b><span><i style="width:74.01%"></i></span><strong>270</strong></div>
+<div class="line"><b>Target</b><span><i style="width:100%"></i></span><strong>300</strong></div>
+</div>
+<p class="note">These numbers test an extrapolation. The <a href="@paper@#page=17">working paper, pp. 16–17, note 10</a>, cites 4–6 points per natural log unit within older model families on public ECI. Applying that range to AECI and modern reasoning systems is speculative. This is a separate calculation from the authors’ research model.</p>
+<div class="callout"><b>Even 100 GW could fall short.</b> At 100 GW, changing the slope from 4 to 6 moves the result from 254 to 287. To reach 300 at slope 5 takes the equivalent of about 51× software improvement each year, or a different relationship altogether. An early 300 would be evidence to revisit the assumptions.</div>
+<h2>How much of the apparent progress comes from software?</h2>
+<p>GPT-4 to GPT-6 Astra gained 53.4 points. At slope 5, about 19 points come from the 45× increase in estimated physical compute. The other 34 points imply an <b>8.4× yearly improvement</b> at fixed compute. Claude 2 to 3.7 Sonnet gives <b>4.8×</b>. These residuals also absorb estimation errors, evaluation settings, extra reasoning at test time and changes in what the index measures.</p>
+<h2>When would the full fleet make sense?</h2>
+<p><a href="@pow@">Epoch and EPRI’s 2025 projection</a> put the largest individual training runs in 2030 at 4–16 GW of electrical demand, subject to supply and engineering constraints. Even a successful run leaves a lab with evaluations, failed attempts, follow-up experiments and ongoing user requests.</p>
+<p>One possible use for 100 GW of installed IT is 5 GW for the largest run, 15 GW for other research and 80 GW serving users and AI workers. This example needs a separate demand case. Under the study’s operating assumptions, all 100 GW consume 907 TWh each year. A 5 GW training block uses about 15 TWh in 120 days.</p>
+<footer><b>Reproduction.</b> With t years after 2026.857, the run budget is 3 × 10<sup>26</sup> × 4<sup>t</sup> FLOP. Divide by 120 days in seconds, 90% load and 0.50 × 1.35<sup>t</sup> trillion FLOP per IT joule to obtain rated watts. The score test uses 186.3 + slope × ln[(run FLOP / starting FLOP) × software gain<sup>t</sup>]. It assumes <a href="@tnet@">communication and synchronization</a> can keep up.</footer>
+</article>
+<article id="research">
+<header><span>09 / 11 &nbsp; · &nbsp; Research demand</span>Event Horizon Fund &nbsp; / &nbsp; AI infrastructure</header>
+<h1>How much power does the whole lab need?</h1>
+<p class="intro">A lab can improve its models faster without a corresponding jump in the size of its biggest training run. It can use more computing time to test new ideas, generate data, evaluate results and automate research. The distinction matters when sizing a campus.</p>
+<h2>What the new evidence changes</h2>
+<p><b>Capability growth.</b> <a href="https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=2">METR’s assessment of Anthropic</a> put the pace of AECI gains at 1.9× the earlier rate, with a 95% interval of 1.5–2.8×. METR ruled out a speedup in training-compute growth as the explanation. The underlying compute figures were redacted. <a href="https://openai.com/index/research-acceleration-jagged-frontier/">OpenAI</a> separately reported 1.68× as many logged experiments per active experimenter as in 2025 over four weeks ending October 18, 2026.</p>
+<p><b>Timing.</b> <a href="@paper@#page=13">Anthropic assumes</a> 5× yearly growth in research compute and 2× in researchers. In <a href="@paper@#page=29">Table 1</a>, holding both fixed from January 2027 lowers the share of cases at 300 by end-2028 from 69% to 42%. The median delay is 3.4 months under strong feedback and 67.4 months in the transition cases. These are scenarios. The paper gives no required GW per model.</p>
+<h2>What might the Q2 2028 budget imply for the lab?</h2>
+<p><a href="https://epoch.ai/gradient-updates/r-and-d-vs-training-compute">Denain and Wu</a> estimated the share of annual R&amp;D compute spending devoted to final runs for released models at three labs in 2024–25. Suppose the annual total of all those runs is equivalent to one 383 MW job lasting 120 days, the Combined example on page 5. That is equivalent to reserving 126 MW for a year.</p>
+<div class="scroll"><table class="check"><thead><tr><th>Share source</th><th>Final spend</th><th>Annual R&amp;D¹</th><th>During run²</th><th>Two runs¹</th></tr></thead><tbody>@FLEET@</tbody></table></div>
+<p class="note">¹ Annualized IT capacity for all research including final runs. Two runs doubles the annual workload. ² One active run alongside evenly spread other research. All columns assume equal spending per reserved IT GW-day. Actual prices, hardware and workloads differ. These are hypothetical budgets using historical spending shares, with no customer inference.</p>
+<div class="callout"><b>Why it matters.</b> At a 10% final-run spending share, one 383 MW run-equivalent implies 1.26 GW of annualized research capacity. If other R&amp;D costs twice as much per GW-day, that falls to 693 MW. If it costs half as much, it rises to 2.39 GW. A spending share alone cannot size the electrical connection.</div>
+<p><b>Later crossings.</b> At the same 10% share and equal cost per GW-day, one run at the Moderate budget implies 2.84 GW annualized. The Linear budget implies 11.06 GW.</p><footer><a href="https://epoch.ai/files/Scaling_for_Performance.pdf#page=5">Trammell and Carey</a> distinguish training efficiency at fixed loss from efficiency at fixed useful work per inference FLOP. A better score might still require expensive inference. Sizing a 100 GW fleet needs evidence on the number of paying users, automated research jobs and energy per completed task.</footer>
+</article>
+<article id="fixed-rates" class="appendix">
+<header><span>10 / 11 &nbsp; · &nbsp; Appendix A</span>Event Horizon Fund &nbsp; / &nbsp; Constant-rate test</header>
+<h1>What if progress stayed at a fixed pace?</h1>
+<p class="intro"><b>These dates come from a separate sensitivity test.</b> Each column holds one rate constant from 186.3 in November 2026. Even the fastest test reaches 300 in Q2 2030, two years after the fund’s Combined forecast on page 5.</p>
+<div class="buttons screen"><a href="#forecast">Return to forecasts</a> &nbsp; <a href="constant_rate_by_level.csv">Constant-rate table</a> &nbsp; <a href="crossings_by_efficiency.csv">444 sensitivity cases</a></div>
+<h2>Power and date under constant annual gains</h2>
+<p>The three rates below replace the quarterly score paths. The training budget and hardware assumptions stay the same. The later the crossing, the longer the assumed budget compounds.</p>
+<div class="scroll"><table class="data">
+<thead><tr><th>AECI</th><th>Illustrative comparison</th><th>32 points/yr</th><th>26.5 points/yr</th><th>18.4 points/yr</th></tr></thead>
+<tbody>@CROSSINGS@</tbody></table></div>
+<p class="note">The first scenario sustains the <a href="@paper@#page=28">recent pace cited by Anthropic</a>. The other two use 50× and 10× annual software improvement respectively, with five points per natural log unit of effective compute. The 50× case is at the high end of <a href="@ho@">one researcher’s uncertainty interval</a>. The dates show model arithmetic, with no quarter-level predictive precision.</p>
+<div class="callout"><b>Reading the orange rows.</b> Above 300, the model extrapolates far beyond the available evidence. The largest examples assume unlimited chips, energy and funding. One terawatt (TW) equals 1,000 GW.</div>
+<footer><b>See page 3 for the fund’s dates.</b> A fixed rate of 32 points and the fund’s Linear path both reach 300 in Q2 2030. This test uses the exact fractional year. Page 5 uses the quarter end, so the power values differ.</footer>
+</article>
+<article id="fixed-power">
+<header><span>11 / 11 &nbsp; · &nbsp; Appendix B</span>Event Horizon Fund &nbsp; / &nbsp; Constant-rate test</header>
+<h1>Where do the constant rates reach 100 GW?</h1>
+<p class="intro">At 18.4 points a year the model reaches 100 GW near <b>311 AECI</b>. At 26.5 points it reaches that size near <b>366</b>, and at 32 points near <b>403</b>. All three reach 100 GW about 6.8 years after the starting date because they share the same power assumptions.</p>
+<div class="trend scroll">@POWERCHART@</div>
+<p class="note">Each vertical step multiplies power by ten. At 4× annual growth in training operations and 1.35× efficiency, power multiplies by 2.96 each year. The dots show the 100 GW crossings.</p>
+<h2>Would building more always get us there faster?</h2>
+<p>Hold software progress at 10× per year and the slope at five points. Faster annual growth in training operations brings both targets forward at a steep cost in power and electricity.</p>
+<div class="scroll"><table class="check growth"><thead><tr><th>Run growth</th><th>300 AECI</th><th>IT power</th><th>Site TWh</th><th>450 AECI</th><th>IT power</th><th>Site TWh</th></tr></thead><tbody>@RATES@</tbody></table></div>
+<div class="callout"><b>Power versus time.</b> At 450, doubling run operations annually gives 65 GW in 2044. Quadrupling them gives 357 TW in 2041. Both assume software can keep improving independently of spending on research.</div>
+<footer>The lines show installed IT power for a single training job. A research fleet may also run many smaller jobs at once. <a class="screen" href="constant_rate_power.svg">Open the chart</a></footer>
+</article>
+<article id="calculator" class="screen">
+<header>Interactive calculator &nbsp; / &nbsp; Fund forecasts through 2030</header>
+<h1>Choose an AECI target and forecast</h1>
+<p>Choose a date from the fund’s forecast and test the two historical projections. The software and slope assumptions affect only the score test. Scores above 300 are especially speculative.</p>
+<div class="controls">
+<label>Target AECI<select id="target"></select></label>
+<label>Forecast path<select id="path"><option>Combined</option><option>Moderate</option><option>Linear</option></select></label>
+<label>Run length <output id="daysV" for="days"></output><input id="days" type="range" min="30" max="365" value="120"></label>
+<label>Throughput per peak watt<select id="watt"><option value="measured">Historical fit · 1.58×/yr</option><option value="1.34">GPU proxy · 1.34×/yr</option><option value="1">No improvement</option></select></label>
+<label>Operations growth<select id="runRate"><option value="fit">Historical fit · 4.48×/yr</option><option value="3.849">Yearly highs · 3.85×/yr</option><option value="5">Epoch trend · 5×/yr</option><option value="7.0734">Stress test · 7.07×/yr</option></select></label>
+<label>Software for score test<select id="relative"><option value="2.8284271247">2.83×/yr</option><option value="10" selected>10×/yr</option><option value="50">50×/yr</option></select></label>
+<label>Score slope<select id="slope"><option>4</option><option selected>5</option><option>6</option></select></label>
+</div>
+<div class="buttons"><button id="reset">300 · Combined</button><button id="moderate">300 · Moderate</button><button id="compare">300 · Linear</button><button id="upper">450 · Combined</button></div>
+<section aria-live="polite">
+<h2 id="when"></h2>
+<div class="metrics"><div><small>Power trend · site peak</small><strong id="direct"></strong></div><div><small>Compute fit · site peak</small><strong id="projected"></strong></div><div><small>Compute fit · IT at 1.15 PUE</small><strong id="projectedIT"></strong></div></div>
+<p class="note">The direct trend depends only on the quarter. The compute projection uses the chosen operations growth, run length and throughput. Both estimate how large a run could be. No power estimate guarantees the target score.</p>
+<p id="scoreExample" class="callout"></p>
+</section>
+<details id="oldBudget">
+<summary>Compare the earlier IT budget and November 2026 starting point</summary>
+<div class="controls">
+<label>Starting FLOP<select id="base"><option value="1">1 × 10²⁶</option><option value="3" selected>3 × 10²⁶</option><option value="10">1 × 10²⁷</option></select></label>
+<label>Run growth¹ <output id="growthV" for="growth"></output><input id="growth" type="range" min="1" max="6" step=".25" value="4"></label>
+<label>Efficiency gain <output id="gainV" for="gain"></output><input id="gain" type="range" min="0" max="80" step="5" value="35"></label>
+</div>
+<p class="note">¹ Annual multiplier on operations in one training run. These settings affect only the original tests. The run length at the top applies to both calculations.</p>
+<section aria-live="polite">
+<div class="metrics"><div><small>Budgeted FLOP</small><strong id="flops"></strong></div><div><small>Rated IT power</small><strong id="rated"></strong></div><div><small>Site energy</small><strong id="twh"></strong></div></div>
+<p id="description"></p>
+<p class="callout" id="pacecheck"></p>
+</section>
+<details id="campustest">
+<summary>Test a campus against this forecast date</summary>
+<p class="note">This separate calculation uses an older scaling relationship to estimate a score. The software input multiplies the effectiveness of a fixed number of operations each year. Changing these controls leaves the forecast unchanged.</p>
+<div class="controls">
+<label>Test IT capacity<select id="power"><option value=".1">100 MW</option><option value=".5">500 MW</option><option value="1">1 GW</option><option value="5">5 GW</option><option value="10">10 GW</option><option value="100" selected>100 GW</option></select></label>
+<label>Software per year <output id="algV" for="alg"></output><input id="alg" type="range" min="1" max="100" value="10"></label>
+<label>Points per ln unit <output id="betaV" for="beta"></output><input id="beta" type="range" min="3" max="8" step=".25" value="5"></label>
+</div>
+<section aria-live="polite">
+<h2 id="location"></h2>
+<div class="metrics"><div><small>Capacity in FLOP</small><strong id="capacity"></strong></div><div><small>Score test</small><strong id="test"></strong></div><div><small>Target AECI</small><strong id="goal"></strong></div></div>
+<p id="answer" class="callout"></p>
+<p id="break"></p>
+</section>
+</details>
+<details id="ratetest">
+<summary>Appendix · Test a constant rate instead of the forecast path</summary>
+<p class="note">This separate test ignores the fund’s forecast dates. Use the training growth above with software and slope in the campus test, or set the pace to 32 points per year. Choose 4× growth, 50× software and a slope of 5 to reproduce the 26.5-point example.</p>
+<label>Annual pace<select id="pace"><option value="model">Use growth and software</option><option value="32">Hold 32 points per year</option></select></label>
+<p id="endogenous" class="callout" aria-live="polite"></p>
+</details>
+</details>
+<footer>Download <a href="evidence/at_milestones.csv">power projections</a>, <a href="evidence/score_tests.csv">score tests</a>, <a href="AECI_power_by_level.csv">original budget</a>, <a href="scenarios.csv">36 forecast cases</a>, <a href="sensitivity.csv">campus tests</a>, <a href="history.csv">historical inputs</a>, <a href="pairs.csv">efficiency comparisons</a> or <a href="crossings_by_efficiency.csv">444 independent sensitivities</a>. <a href="../100GW_lab.html">Explore the power system</a> or <a href="../../AECI_data_graph/AECI_2030.html">open the AECI chart</a>.</footer>
+</article>
+<article id="fleet" class="screen">
+<header>Interactive calculator &nbsp; / &nbsp; Whole research fleet</header>
+<h1>From one run to a year of research</h1>
+<p>Start with the Combined budget at 300, rounded to 383 MW. Change the run size to test another case. These controls are independent of the forecast calculator. The examples use the three historical <a href="#research">spending shares</a> above. Set the workload to the same size as one or more final runs across the whole lab.</p>
+<div class="controls">
+<label>IT per run (GW)<input id="fpower" type="number" min=".001" max="1000000" value="0.383" step="any"></label>
+<label>Run duration (days)<input id="fdays" type="number" min="1" max="365" value="120" step="1"></label>
+<label>Run equivalents per year <output id="fcountV" for="fcount"></output><input id="fcount" type="range" min="1" max="6" step="1" value="1"></label>
+<label>Final share of spending<select id="fshare"><option value=".10">10% example</option><option value=".096">9.6% · OpenAI</option><option value=".123">12.3% · Z.ai</option><option value=".226">22.6% · MiniMax</option></select></label>
+<label>Other R&amp;D cost per GW-day<select id="fratio"><option value=".5">Half of final run</option><option value="1" selected>Same as final run</option><option value="2">Twice final run</option></select></label>
+</div>
+<div class="buttons"><button id="fearly">Reset to 383 MW</button><button id="freset">3.05 GW stress test</button></div>
+<section aria-live="polite">
+<div class="metrics"><div><small>Annualized final runs</small><strong id="ffinal"></strong></div><div><small>Annualized other R&amp;D</small><strong id="fother"></strong></div><div><small>Total annualized IT</small><strong id="ftotal"></strong></div></div>
+<p id="ftext" class="callout"></p>
+</section>
+<p class="note">For annualized IT, multiply the final run size by days and run equivalents, then divide by 365. Other R&amp;D uses that amount times the ratio of other to final spending, divided by relative price. Electricity assumes 90% average IT load and 1.15 PUE for both. The calculation excludes paying customers’ inference and extra reserve capacity. Power for AI agents doing research is included in other R&amp;D.</p>
+<footer><a href="research_fleet.csv">108 fleet scenarios</a> &nbsp; · &nbsp; <a href="#calculator">Return to AECI scenarios</a></footer>
+</article>
+<script>
+const dates=@DATES@, empirical=@FITS@;
+const el=id=>document.getElementById(id);
+const val=id=>Number(el(id).value);
+const set=(id,s)=>{el(id).textContent=s};
+const units=n=>n<1?(n*1000).toFixed(1)+' MW':n<1000?n.toFixed(2)+' GW':n<1e6?(n/1000).toFixed(n<1e5?2:1)+' TW':(n/1000).toExponential(2)+' TW';
+const factor=n=>n>9999?n.toExponential(2):n.toLocaleString('en-US',{maximumSignificantDigits:3});
+for(const s of Object.keys(dates).map(Number).sort((a,b)=>a-b))el('target').add(new Option(s,s));
+function update(){
+ const s=val('target'), q=dates[s][el('path').selectedIndex];
+ const base=val('base')*1e26;
+ const power=val('power'),days=val('days'),beta=val('beta');
+ for(const [id,unit] of Object.entries({days:' d',growth:'×',gain:'%',alg:'×',beta:''}))set(id+'V',val(id)+unit);
+ const m=empirical.params;
+ if(q.startsWith('Q')){
+  const age=Number(q.slice(-4))+Number(q[1])/4-m.t0;
+  const h=el('watt').value==='measured'?m.h:val('watt');
+  const growth=el('runRate').value==='fit'?m.g:val('runRate');
+  const site=m.p0*(growth/h)**age*90/days;
+  set('direct',units(empirical.quarters[q]));set('projected',units(site));set('projectedIT',units(site/1.15));
+  const capability=gw=>m.score+val('slope')*(Math.log(gw/m.p0*days/90)+age*Math.log(h*val('relative')));
+  set('scoreExample','Starting from GPT-6 Astra, this scaling test gives '+capability(site).toFixed(1)+' AECI for the projected operations. Allocating a full 100 GW of IT for '+days+' days gives '+capability(115).toFixed(1)+' AECI. These figures test a scaling assumption. They do not predict the capabilities of an actual run.');
+ } else {
+  for(const id of ['direct','projected','projectedIT'])set(id,'—');
+  set('scoreExample','This path ends below the target. There is no forecast date for the power comparison.');
+ }
+ const speed=el('pace').value==='32'?32:beta*Math.log(val('growth')*val('alg'));
+ const years=speed>0?(s-186.3)/speed:null;
+ let result='At these growth rates the model makes no progress toward the target.';
+ if(years!==null){
+  const year=2026.857+years;
+  const run=base*val('growth')**years, need=run/(.5*(1+val('gain')/100)**years*1e21*days*86400*.9);
+  result='At '+speed.toFixed(1)+' points per year, '+s+' is reached in Q'+(Math.floor((year%1)*4)+1)+' '+Math.floor(year)+'. That run uses '+run.toExponential(2)+' FLOP, '+units(need)+' of installed IT capacity and '+(need*.9*1.15*days*24/1000).toPrecision(3)+' TWh of electricity.';
+  if(year>=2036)result+=' This crossing falls beyond 2035.';
+  if(need>100)result+=' Sustaining this scale would be a serious feasibility problem.';
+ }
+ if(s>300)result+=' Above 300, the result is an uncalibrated extrapolation.';
+ set('endogenous',result);
+ if(!q.startsWith('Q')){
+  set('when',el('path').value+' · '+s+' AECI · Not by 2030');
+  for(const id of ['flops','rated','twh','capacity','test'])set(id,'—');
+  set('goal',s);
+  set('description','The '+el('path').value.toLowerCase()+' path does not reach '+s+' by the end of the chart. There is no dated budget for this target.');
+  set('pacecheck','Select a lower target or the Combined path for a dated estimate. No forecast extends beyond 2030.');
+  set('location','No forecast date for the campus test');
+  set('answer','The campus test needs a crossing quarter. The separate constant-rate test below still works.');
+  set('break','');
+  return;
+ }
+ const t=Number(q.slice(-4))+Number(q[1])/4-2026.857;
+ const budget=base*val('growth')**t;
+ const eff=.5*(1+val('gain')/100)**t, capacity=eff*1e21*days*86400*.9;
+ const rated=budget/capacity, meter=rated*.9*1.15;
+ const score=186.3+beta*(Math.log(power*capacity/base)+t*Math.log(val('alg')));
+ const needed=Math.exp(((s-186.3)/beta-Math.log(power*capacity/base))/t);
+ const req=power*Math.exp((s-score)/beta);
+ set('when',el('path').value+' · '+s+' AECI · '+q);
+ set('pacecheck','To reach '+s+' by '+q+' from 186.3 in November 2026 would take an average gain of '+((s-186.3)/t).toFixed(1)+' points per year. '+(s>300?'This extends beyond the 300 AECI research milestone.':'The forecast allows the rate to vary from quarter to quarter.'));
+ set('flops',budget.toExponential(2));set('rated',units(rated));set('twh',(meter*days*24/1000).toPrecision(3)+' TWh');
+ set('description','The modeled run draws '+units(meter)+' at the meter on average. This is the run budget at the forecast date. Reaching the score with that budget is uncertain.');
+ set('location','Score test using all '+units(power)+' for '+days+' days');
+ set('capacity',(power*capacity).toExponential(2));set('test',score.toFixed(1));set('goal',s);
+ set('answer','The selected campus offers '+factor(power/rated)+'× the modeled IT power for that run. Under the old relationship, reaching '+s+' by '+q+' at this size implies a software multiplier of '+factor(needed)+'× per year. '+(needed<1?'Even unchanged software clears the target in this test.':needed>50?'This exceeds the upper end of Ho’s subjective 80% interval.':'The scaling assumptions remain unverified.'));
+ set('break','Solving the same equation for installed power at '+val('alg')+'× yearly software progress gives '+(req>100?'more than 100 GW. Such an extrapolation is too fragile for facility planning.':req<.001?'under 1 MW. Such small extrapolations ignore minimum memory and networking needs.':units(req)+'. Treat this as a sensitivity test only.'));
+}
+function reset(i,target=300){
+ for(const input of document.querySelectorAll('#calculator input'))input.value=input.defaultValue;
+ for(const [id,n] of Object.entries({base:1,power:5,path:i,pace:0,runRate:0,watt:0,relative:1,slope:1}))el(id).selectedIndex=n;
+ el('target').value=target;update();
+}
+for(const inp of document.querySelectorAll('#calculator input,#calculator select'))inp.addEventListener('input',update);
+el('reset').onclick=()=>reset(0);el('moderate').onclick=()=>reset(1);el('compare').onclick=()=>reset(2);el('upper').onclick=()=>reset(0,450);reset(0);
+function updateFleet(){
+ const gw=val('fpower'), days=val('fdays'), n=val('fcount'), share=val('fshare'), k=val('fratio');
+ set('fcountV',n);
+ if(gw<.001||gw>1000000||days<1||days>365||!Number.isInteger(days)){
+  for(const id of ['ffinal','fother','ftotal'])set(id,'—');
+  set('ftext','Use a run size of 0.001–1,000,000 GW and a whole number of days from 1 to 365.');
+  return;
+ }
+ const final=gw*days*n/365, other=final*(1-share)/(share*k), total=final+other;
+ set('ffinal',units(final));set('fother',units(other));set('ftotal',units(total));
+ const concurrent=days*n<=365?'With other work spread evenly over the year, one active run brings simultaneous IT needs to '+units(other+gw)+'.':'The run days exceed one year. Concurrent runs or a longer timetable are needed.';
+ set('ftext','This is '+(total*.9*1.15*8.76).toPrecision(3)+' TWh of site electricity annually if all work uses the same load factor and overhead. '+concurrent);
+}
+function fleetPreset(gw){
+ el('fpower').value=gw;el('fdays').value=120;el('fshare').value='.10';el('fratio').value='1';el('fcount').value=1;updateFleet();
+}
+for(const node of document.querySelectorAll('#fleet input,#fleet select'))node.addEventListener('input',updateFleet);
+el('fearly').onclick=()=>fleetPreset(.383);
+el('freset').onclick=()=>fleetPreset(3.05);
+updateFleet();
+</script>
+</body>
+</html>

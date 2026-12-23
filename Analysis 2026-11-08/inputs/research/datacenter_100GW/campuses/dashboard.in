@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Largest AI campuses · Active vs. planned capacity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eaf0f3;color:#102f43;font:16px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1160px,100%);margin:auto}nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 21px;padding:20px 0}
+nav b{margin-right:auto}a{color:#006956;text-underline-offset:3px}a:hover{color:#a24518}
+figure{margin:0;background:white;overflow:auto}svg{display:block;width:100%;height:auto}
+section{background:white;margin:0 0 26px;padding:34px 42px;border-top:5px solid #007968}
+h1,h2,h3,p{margin:0 0 .56em}h1{font-size:1.85em;line-height:1.22}h2{font-size:1.3em;line-height:1.3}
+.note{color:#526a7a;font-size:.93em}.links{font-size:.92em;justify-content:flex-end}
+.controls{padding:18px;background:#f1f5f8;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:20px;margin:18px 0}
+label{display:block;font-weight:600;font-size:.92em}select,input,button{font:inherit;color:inherit;min-width:0;accent-color:#007968}
+select,input{width:100%;margin-top:8px}select,button{background:white;border:1px solid #a2b7c4;border-radius:5px;padding:7px 10px}
+output{float:right;color:#007968}.metrics{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:1px;background:#335267;color:white;margin:14px 0}
+.metrics div{padding:14px;background:#102f43}.metrics span{display:block;color:#c6d7e0;font-size:.86em}.metrics b{font-size:1.27em}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px auto}.tools label{flex:1;min-width:180px}
+.tools input{border:1px solid #a2b7c4;padding:7px 10px;margin:0;border-radius:4px}
+button{cursor:pointer}button:hover{background:#f0f6f6}
+.scroller{max-height:560px;overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.93em}th{background:#14394c;color:white;position:sticky;top:0;z-index:2}
+th,td{padding:10px 8px;border-bottom:1px solid #d4dee2}td small{display:block;color:#476577}td:first-child{font-weight:600}td:nth-child(n+3),th:nth-child(n+3){text-align:right;white-space:nowrap}
+.track{background:#edf2f5;display:flex;min-width:170px;height:16px;border-radius:3px;overflow:hidden}.track i{display:block;height:100%}
+.legend{color:#36596c;font-size:.91em}.lg{font-weight:700;color:#007968}.lb{font-weight:700;color:#3062ad}.lo{font-weight:700;color:#ab4a21}
+li+li{margin-top:.6em}li{padding-left:.2em}#readout,#inspect{padding:.8em 1em;background:#e5f2ef;border-left:4px solid #007968;margin:14px 0}
+@media screen and (max-width:800px){nav,.links,section{padding:14px}nav b{width:100%}.controls{grid-template-columns:1fr;gap:12px}.metrics{grid-template-columns:1fr 1fr}svg{min-width:710px}.links{justify-content:flex-start}section{font-size:.92em}figure{border-right:3px solid #99bfc1}}
+@page{size:1160px 880px;margin:0}
+@media print{body{background:white}main{width:1160px}nav,section,.links{display:none}figure{overflow:visible;break-after:page;width:1160px;height:880px}svg{width:1160px;height:880px}}
+</style></head>
+<body><main>
+<nav><b>AI campuses &nbsp; / &nbsp; 2023–32</b><a href="#settings">Forecast settings</a><a href="#explore">Explore all sites</a><a href="campus_chips.html">Chips</a><a href="#top">Buildouts</a><a href="#pike">Ohio</a><a href="#all">Total GW</a><a href="#sources">Evidence</a><a href="campuses.pdf">5-page PDF</a></nav>
+<figure id="compare">@CHART1@</figure>
+<div class="links"><a href="active_vs_planned.png">Default chart PNG</a><a href="active_vs_planned.csv">Annual data</a><a href="announcements.csv">Plan sources</a><a href="#sources">Methods</a></div>
+<section id="settings">
+<h2>How big could the largest campus get?</h2>
+<p><b class="lg">Active</b> tracks the largest estimated IT capacity online at one site. <b class="lo">Planned</b> tracks the largest full campus target in the announcements reviewed by that year, even if completion is years away. The two leaders can be different sites. A future target only counts as active when its phases enter service.</p>
+<div class="controls">
+<label>Active capacity schedule<select id="delivery"><option value="active_IT_MW">Epoch sites + Ohio</option><option value="active_1yr_late_MW">All phases one year late</option><option value="active_2yr_late_MW">All phases two years late</option><option value="active_excluding_Ohio_MW">Epoch sites only</option></select></label>
+<label for="pace">Growth in planned size <output id="rate" for="pace"></output><input type="range" min="0" max="4" step="0.1" value="1.7" id="pace"></label>
+<label for="atYear">Inspect year <output id="yearDisplay" for="atYear"></output><input type="range" min="2023" max="2032" step="1" value="2032" id="atYear"></label>
+</div>
+<p id="inspect" aria-live="polite"></p>
+<div class="tools"><button id="flat">Hold plans at 8.024 GW</button><button id="baseline">Restore default forecast</button><button id="saveChart">Save current chart as SVG</button></div>
+<p class="note">Only the dotted lines respond to the scenario controls. The default adds 1.7 GW per year to the largest plan, the median of three annual changes. The 2032 active estimate depends on Ohio completing all 17 buildings. Neither outcome is guaranteed. The PNG, PDF and CSV keep the defaults.</p>
+</section>
+<figure>@CHART2@</figure>
+<div class="links"><a href="largest_campus.png">PNG chart</a><a href="largest_steps.csv">Milestone data</a><a href="quarterly.csv">Quarterly scenarios</a></div>
+<section id="explore">
+<h1>Which sites could be online by then?</h1>
+<p>Move through the dated construction milestones, delay future phases or add the contracted Ohio project. Capacity is IT power available to computing equipment. Actual demand varies with use.</p>
+<div class="controls">
+<label for="asof">View date <output id="stamp" for="asof"></output><input type="range" id="asof" min="0" max="40" step="1" value="15"></label>
+<label>Coverage<select id="scope"><option value="base">101 Epoch sites</option><option value="ohio">Add PORTS-Pike scenario</option></select></label>
+<label>Delay after the snapshot<select id="delay"><option value="0">No delay</option><option value="1">One year late</option><option value="2">Two years late</option></select></label>
+</div>
+<div class="tools"><button id="reset">Online snapshot</button><button id="end">End of 2030</button><button id="full">2032 with Ohio</button><button id="late">2032 with one year delay</button></div>
+<div class="metrics" aria-live="polite"><div><span>Largest campus</span><b id="biggest"></b></div><div><span>Largest IT capacity</span><b id="peak"></b></div><div><span>All selected sites</span><b id="sum"></b></div><div><span>Sites at 1 GW or more</span><b id="count"></b></div></div>
+<p id="readout"></p>
+<div class="tools"><label>Sort by <select id="order"><option value="view">IT power at view date</option><option value="final">Final size</option><option value="additional">Largest remaining buildout</option></select></label>
+<label>Show <select id="filter"><option value="all">All campuses</option><option value="live">Online at snapshot</option><option value="pending">No capacity at snapshot</option><option value="expansion">Online and expanding</option></select></label>
+<label>Find a campus <input id="find" type="search" placeholder="Name or location"></label></div>
+<p class="legend"><span class="lg">■ Online by snapshot</span> &nbsp; <span class="lb">■ Projected by view date</span> &nbsp; <span class="lo">■ Still to come</span> &nbsp; · &nbsp; GW of IT power. All bars share one scale.</p>
+<div class="scroller"><table><thead><tr><th>Campus</th><th>Capacity by stage</th><th>View date</th><th>Final</th><th>Remaining</th></tr></thead><tbody id="rank"></tbody></table></div>
+<p class="note" id="status"></p>
+<p class="note">The controls update this table and its totals. Static charts retain their labeled scenarios. A blank future pipeline is never evidence that no more projects will be built. <a href="campuses.csv">Site data</a> · <a href="phases.csv">Dated phases</a></p>
+</section>
+<figure id="top">@CHART3@</figure>
+<div class="links"><a href="campus_ranking.png">PNG ranking</a><a href="campuses.csv">Full campus list</a></div>
+<figure id="pike">@CHART4@</figure>
+<div class="links"><a href="ohio_cases.png">PNG scenarios</a><a href="ohio_scenario.csv">Ohio assumptions</a></div>
+<figure id="all">@CHART5@</figure>
+<div class="links"><a href="tracked_capacity.png">PNG totals</a><a href="quarterly.csv">Quarterly data</a></div>
+<section id="sources"><h1>What counts as live?</h1>
+<p><a href="https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity">Epoch AI’s ranking</a> estimates IT capacity that could be used. Its <a href="https://epoch.ai/data/data-centers-documentation/methodology">methodology</a> combines imagery, equipment and public records. It includes selected construction projects. The list omits many smaller, older and unannounced sites. A zero means no capacity credited in the dataset.</p>
+<h2>Evidence of actual operations</h2>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm">SpaceX</a> describes bringing the first two clusters of Colossus II online. Epoch’s 1.246 GW covers more than those initial clusters.</li>
+<li><a href="https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster">AWS</a> confirms Anthropic workloads on Project Rainier. That covers a network of facilities and does not establish the exact load in New Carlisle.</li>
+<li><a href="https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/">Meta</a> describes training models on Prometheus. <a href="https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/">OpenAI</a> identifies Abilene as the training site for GPT-5.5.</li>
+<li><a href="https://news.microsoft.com/source/features/ai/from-wisconsin-to-atlanta-microsoft-connects-datacenters-to-build-its-first-ai-superfactory/">Microsoft</a> describes operations in Atlanta and <a href="https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/">the first facility in Wisconsin</a>. Later phases have separate dates.</li>
+</ul>
+<h2>What the planned line includes</h2>
+<p>The <a href="announcements.csv">selected announcements</a> trace full site targets. We use the <a href="https://www.yondrgroup.com/newsroom/press-release/yondr-group-powers-up-its-first-data-center-campus-in-malaysia-within-two-years-of-market-entry/">300 MW described by Yondr in 2024</a> for its 2023 power agreement. <a href="https://www.datacenterdynamics.com/en/news/meta-announces-4-million-sq-ft-louisiana-data-center-campus/">Meta’s initial Louisiana plan</a> supplies an approximate 2 GW in 2024 and 2025. Its <a href="https://datacenters.atmeta.com/2026/07/deepening-our-investment-in-richland-parish-louisiana/">5 GW expansion</a> was overtaken by the Ohio agreement in 2026. The early plans are approximate and the two samples have different coverage. These are selected leaders, so larger projects may be missing.</p>
+<h2>Where the forecast ends</h2>
+<p>The last dated Epoch phase is in March 2030. Thereafter we hold that set constant. The extra <a href="https://openai.com/index/openai-joins-ports-pike-project/">Ohio contract</a> is outside this dataset. <a href="https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm">SB Energy’s filing</a> puts the last ready-for-service targets for buildings 1–9 in 2031 and 10–17 in 2032. We assume one, three and six buildings cumulatively at year-end 2028, 2029 and 2030. Delays shift every future milestone, including Ohio, by the selected number of years. Power delivery, commissioning and use may differ from the contracts.</p>
+<p class="note">Adapted from Epoch AI, <a href="https://epoch.ai/data/ai-data-centers">AI data centers</a>, via <a href="https://epoch.ai/data/data_centers/data_centers.zip">the public archive</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Calculations, chart design and delay scenarios by Event Horizon Fund. <a href="README.md">Methods</a> · <a href="../training/AECI_training.html">Training power study</a></p>
+</section>
+</main>
+<script>
+const db=@DATA@;
+const id=x=>document.getElementById(x);
+const put=(x,v)=>{id(x).textContent=v};
+const dates=[];
+for(let y=2023;y<=2032;y++){
+ for(const [i,q] of ['03-31','06-30','09-30','12-31'].entries()){
+  if(y===2026&&i===3)dates.push([db.now,'14 Dec 2026']);
+  dates.push([y+'-'+q,'Q'+(i+1)+' '+y]);
+ }
+}
+const fmt=x=>(x/1000).toFixed(3);
+const series=db.comparison;
+const forecastKeys=['active_IT_MW','active_1yr_late_MW','active_2yr_late_MW','active_excluding_Ohio_MW'];
+const descriptions=['the tracked schedule plus assumed Ohio phases','a one-year delay including Ohio','a two-year delay including Ohio','the tracked schedule without Ohio'];
+function updateComparison(){
+ const key=id('delivery').value, rate=Math.round(+id('pace').value*1000);
+ const choice=forecastKeys.indexOf(key), n=+id('atYear').value-2023;
+ const active=series.map(r=>r[key]);
+ const planned=series.map((r,i)=>i<4?r.planned_IT_MW:series[3].planned_IT_MW+(i-3)*rate);
+ const y=mw=>226+50*Math.log2(32000/mw);
+ const planText=rate?'adds '+(rate/1000).toFixed(1)+' GW per year':'holds at 8.024 GW';
+ put('rate',(rate/1000).toFixed(1)+' GW/yr');
+ put('yearDisplay',series[n].year);
+ put('compareAssumption','Active follows '+descriptions[choice]+'. Planned '+planText+'.');
+ for(const [type,values] of [['active',active],['planned',planned]]){
+  const coords=[];
+  for(let i=3;i<values.length;i++){
+   const point=id(type+'Point'+i), height=y(values[i]);
+   point.setAttribute('cy',height.toFixed(2));
+   point.querySelector('title').textContent=series[i].year+' · '+type+' · '+fmt(values[i])+' GW';
+   coords.push((125+102*i)+' '+height.toFixed(2));
+   if(i===7||i===9){
+    put(type+i,(values[i]/1000).toFixed(2)+' GW');
+    id(type+i).setAttribute('y',height+(type==='planned'?-15:(i===9?43:33)));
+   }
+  }
+  id(type+'Future').setAttribute('d','M'+coords.join(' L'));
+ }
+ const site=n<4||!choice?series[n].active_campus:'';
+ const target=n<4?series[n].planned_campus:rate?'hypothetical target':'no larger plan';
+ put('inspect',series[n].year+(n>3?' scenario':' estimate')+'   ·   '+fmt(active[n])+' GW active'+(site?' ('+site+')':'')+'   ·   '+fmt(planned[n])+' GW planned ('+target+').');
+}
+for(const k of ['delivery','pace','atYear']) id(k).addEventListener('input',updateComparison);
+id('flat').onclick=()=>{id('pace').value=0;updateComparison()};
+id('baseline').onclick=()=>{id('pace').value=db.step/1000;id('delivery').selectedIndex=0;id('atYear').value=2032;updateComparison()};
+id('saveChart').onclick=()=>{
+ const svg=new XMLSerializer().serializeToString(id('compare').querySelector('svg'));
+ const link=document.createElement('a');
+ link.download='active_vs_planned_scenario.svg';
+ link.href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+};
+updateComparison();
+function refresh(){
+ const [when,stamp]=dates[+id('asof').value],delay=+id('delay').value,include=id('scope').value==='ohio';
+ let limit=when;
+ if(when>db.now){const delayed=String(Number(when.slice(0,4))-delay)+when.slice(4);limit=delayed>db.now?delayed:db.now}
+ put('stamp',stamp);
+ let sites=db.sites.slice();
+ if(include)sites.push({name:db.ohio,place:'OH',history:Object.entries(db.ramp).map(([yr,n])=>[yr+'-12-31',472*n]),online:0,final:8024});
+ const rows=sites.map(site=>{
+  let view=0;
+  for(const [date,mw] of site.history)if(date<=limit)view=mw;
+  return {...site,view,additional:Math.max(0,site.final-view)}
+ });
+ const largest=rows.reduce((a,b)=>a.view>=b.view?a:b);
+ put('biggest',largest.name);
+ put('peak',fmt(largest.view)+' GW');
+ put('sum',fmt(rows.reduce((s,r)=>s+r.view,0))+' GW');
+ put('count',rows.filter(r=>r.view>=1000).length);
+ put('readout',(when<=db.now?'Historical estimate. ':('Scenario with '+(delay===0?'no delay. ':delay===1?'a one-year delay. ':'a two-year delay. ')))+rows.filter(r=>r.view>0).length+' of '+rows.length+' sites have positive IT capacity at this date.'+(include?' Ohio has '+fmt(rows.at(-1).view)+' GW in this scenario.':'')+(limit>'2030-03-30'?' Epoch sites are held at their final scheduled levels.':''));
+ const field=id('order').value,term=id('find').value.trim().toLowerCase();
+ const filtered=rows.filter(r=>({all:true,live:r.online>0,pending:!r.online,expansion:r.online>0&&r.final>r.online}[id('filter').value])&&(r.name+' '+r.place).toLowerCase().includes(term)).sort((a,b)=>b[field]-a[field]||b.final-a.final||a.name.localeCompare(b.name));
+ const scale=Math.max(...rows.map(r=>Math.max(r.final,r.view)));
+ const parent=id('rank');parent.replaceChildren();
+ const cell=(row,t)=>{let c=row.insertCell();c.textContent=t;return c};
+ for(const r of filtered){
+  const tr=parent.insertRow(),name=cell(tr,r.name);
+  const note=document.createElement('small');note.textContent=r.place;name.append(note);
+  const box=document.createElement('div');box.className='track';cell(tr,'').append(box);
+  const live=when<=db.now?r.view:Math.min(r.online,r.view);
+  for(const [v,color] of [[live,'#007968'],[r.view-live,'#3062ad'],[r.additional,'#c46b37']]){
+    const item=document.createElement('i');item.style.width=(v/scale*100)+'%';item.style.background=color;box.append(item)
+  }
+  for(const v of [r.view,r.final,r.additional])cell(tr,v?fmt(v):'—')
+ }
+ put('status',filtered.length+' of '+rows.length+' campuses shown. Filters affect only rows. The final column basis is the last tracked level, including expansions.');
+}
+function selectCase(i,scope,delay){
+ id('asof').value=i;id('scope').value=scope;id('delay').value=delay;id('find').value='';id('order').value='view';id('filter').value='all';refresh()
+}
+id('reset').onclick=()=>selectCase(15,'base',0);
+id('end').onclick=()=>selectCase(32,'base',0);
+id('full').onclick=()=>selectCase(40,'ohio',0);
+id('late').onclick=()=>selectCase(40,'ohio',1);
+document.querySelectorAll('#explore input,#explore select').forEach(n=>n.addEventListener('input',refresh));refresh();
+</script>
+</body></html>

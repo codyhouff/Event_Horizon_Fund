@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 GW in perspective | Event Horizon Fund</title>
+<style>
+*{box-sizing:border-box}
+body{background:#e8eeef;margin:0;font:16px/1.46 "Segoe UI",Arial,sans-serif;color:#153549}
+main{margin:30px auto;padding:36px 48px 32px;max-width:940px;background:white;border-top:6px solid #10384b}
+h1,h2,p{margin:0}
+h1{font-size:2.38em;letter-spacing:-.032em;line-height:1.12;margin:.38em 0 .28em}
+h2{font-size:1.15em;margin:1.1em 0 .35em;letter-spacing:-.02em;line-height:1.28}
+.kicker,small{font-size:.76em;text-transform:uppercase;letter-spacing:.095em;font-weight:700;color:#126d65}
+time{float:right;color:#506775}
+a{color:#066860;text-underline-offset:2px}
+.deck{font-size:1.06em;max-width:47em}
+.stats{display:flex;margin:1.2em 0 .8em;background:#11364b;color:#fff;padding:1em 0}
+.stats>div{width:33.33%;padding:0 1.35em;border-left:1px solid #4c6976}
+.stats>div:first-child{border:none}
+.stats strong{display:block;font-size:2.02em;line-height:1.24;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.stats small{color:#c3ece4;letter-spacing:.04em}
+.controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin:1em 0 0;padding:1.1em;background:#eff5f5}
+label{font-size:.88em;font-weight:600}
+output{float:right;color:#00685e}
+input{width:100%;accent-color:#007565;margin:12px 0 0;cursor:pointer}
+button{font:inherit;font-size:.85em;background:white;cursor:pointer;color:#16505e;border:1px solid #adc6c9;padding:.38em .7em;border-radius:4px;font-weight:600}
+button:hover{background:#e7f5f1}
+.buttons{display:flex;flex-wrap:wrap;gap:7px;margin:.75em 0}
+.rows{margin:.5em 0 .7em}
+.row{display:flex;align-items:center;padding:.36em 0;border-bottom:1px solid #e0e9eb;line-height:1.34;font-size:.94em}
+.what{width:42%;padding-right:.6em}
+.track{width:47%;background:#ecf1f2;height:.82em;display:block}
+.track i{background:#577582;height:100%;display:block}
+.pct{text-align:right;width:11%;font-variant-numeric:tabular-nums;font-weight:bold}
+.project i{background:#15938a}
+.focus{color:#00615a;font-weight:bold}
+.focus i{background:#03675f}
+.peak i{background:#c4742d}
+.note,footer{font-size:.84em;color:#47606b}
+.detail{padding:.75em 1em;background:#e9f6f1;color:#0c4d49;margin:.9em 0 0;border-left:4px solid #0a746a}
+footer{border-top:1px solid #bacdd0;margin-top:1.2em;padding-top:.7em}
+footer p+p{margin-top:.55em}
+.print{display:none}
+@media screen and (max-width:700px){
+main{margin:0;padding:20px 16px}h1{font-size:1.95em}.kicker{font-size:.68em}time{display:block;float:none}
+.controls{grid-template-columns:1fr;gap:.75em}
+.stats>div{padding:0 .45em}.stats small{font-size:.64em;display:block;line-height:1.25}.stats strong{font-size:clamp(1.08em,5vw,1.6em);margin:.25em 0}
+.row{font-size:.83em}.what{width:49%}.track{width:33%}.pct{width:18%}
+}
+@page{size:Letter;margin:0.52in 0.56in 0.42in}
+@media print{
+body{font-size:10.25pt;line-height:1.34;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+main{padding:12pt 0;margin:0;max-width:none;border-width:4pt}
+h1{font-size:2.25em}.controls,.buttons,.screen{display:none}.print{display:inline}
+.stats{margin:1.15em 0 .7em}.row{padding:.38em 0}.stats>div{padding:0 1em}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="kicker"><time datetime="2026-12-21">21 December 2026</time>Event Horizon Fund &nbsp; / &nbsp; Infrastructure</div>
+<h1>How big is a 100 GW AI buildout?</h1>
+<p class="deck">Building 100 GW over six years would take about the same share of U.S. GDP as <b>all public highway spending in 1959</b>, when the Interstate system was taking shape.</p>
+<div class="controls">
+<label>IT capacity <output for="size" id="sizeV">100 GW</output><input id="size" type="range" min="1" max="100" value="100"></label>
+<label>Build time <output for="years" id="yearsV">6 years</output><input id="years" type="range" min="4" max="10" value="6"></label>
+<label>IT cost per MW <output for="it" id="itV">$25M</output><input id="it" type="range" min="0" max="25" step="0.5" value="25"></label>
+</div>
+<div class="buttons">
+<button id="one">8 GW campus</button><button id="rush">100 GW by 2030</button>
+<button id="infra">Exclude IT equipment</button><button id="reset">Reset to six-year fleet</button>
+</div>
+<h2 id="selection">100 GW over 2027–2032 &nbsp;·&nbsp; $25M of IT per MW</h2>
+<section class="stats" aria-live="polite">
+<div><small>First installation</small><strong id="cap">$4.17T</strong></div>
+<div><small>Average per year</small><strong id="avg">$695.6B</strong></div>
+<div><small>Share of U.S. GDP</small><strong id="share">2.02%</strong></div>
+</section>
+<h2>Spending as a share of U.S. GDP</h2>
+<p class="note">Green bars show modeled spending over the build period. The historical bars show individual years.</p>
+<div class="rows">
+<div class="row focus"><span class="what" id="line">Selected build · 100 GW in 6 years</span><span class="track"><i id="fill" style="width:63.19%"></i></span><span class="pct" id="pc">2.02%</span></div>
+<div class="row project"><span class="what">100 GW · 2027–2030</span><span class="track"><i style="width:96.51%"></i></span><span class="pct">3.09%</span></div>
+<div class="row"><span class="what">U.S. defense spending · FY 2025</span><span class="track"><i style="width:90.625%"></i></span><span class="pct">2.9%</span></div>
+<div class="row"><span class="what">All public highways · 1959</span><span class="track"><i style="width:62.5%"></i></span><span class="pct">≈2%</span></div>
+<div class="row project"><span class="what">100 GW · 2027–2036</span><span class="track"><i style="width:36.55%"></i></span><span class="pct">1.17%</span></div>
+<div class="row peak"><span class="what">Apollo · peak funding in 1966</span><span class="track"><i style="width:12.5%"></i></span><span class="pct">0.4%</span></div>
+<div class="row peak"><span class="what">Manhattan · peak funding in 1946</span><span class="track"><i style="width:12.5%"></i></span><span class="pct">0.4%</span></div>
+</div>
+<p class="note"><span class="screen">Only the first bar varies with the controls. </span>The fixed fleet estimates include $25M per MW of IT. The highway figure includes every level of government and all public highways. Defense covers federal discretionary outlays.</p>
+<div class="detail" id="text" aria-live="polite">At this pace, spending would equal about <b>5.1 times</b> either program’s peak GDP share. It would take <b>19.8&nbsp;GW</b> over the same period to match one such peak.</div>
+<h2>What would have to happen on the ground?</h2>
+<p id="physical">An even rollout would commission <b>1 GW every 22 days</b>. At full deployment, the IT load and supporting systems would draw <b>907 TWh per year</b>, equivalent to 20.5% of U.S. utility-scale generation in 2025.</p>
+<h2>How much of the cost comes from computers?</h2>
+<p id="split">Of the $4.17T initial cost, $2.50T buys computing and networking equipment. The campuses and dedicated generation alone cost $1.67T, equal to <b>0.81% of GDP</b> over 6 years.</p>
+<footer>
+<p><b>Method.</b> Divide initial spending by the sum of U.S. GDP during the build, both in 2026 dollars. Start with $32.274T of 2026 GDP and grow it by 1.9% in 2027 and 1.8% each year thereafter. This ratio measures scale. Imported hardware, displaced investment and financing affect the domestic economic impact.</p>
+<p><b>Design.</b> Each GW adds $11.3B for facilities and cooling plus $5.436B for power plants, before IT. Average IT load is 90% of rated capacity, with 15% facility overhead. Excludes replacements, operation, construction financing, separate land and major offsite works. The schedules are scenarios.</p>
+<p><b>Sources</b> &nbsp; <a href="https://www.everycrsreport.com/reports/RL34645.html">CRS, Table 1</a> · <a href="https://www.cbo.gov/system/files/2026-02/61882-Outlook-2026.pdf#page=163">CBO, GDP projections</a> · <a href="https://www.circleofblue.org/wp-content/uploads/2015/03/CBO-InfrastructureWaterTransport2014.pdf#page=30">Highways, Exhibit 15</a> · <a href="https://www.cbo.gov/system/files/2026-03/61950-federal-budget.pdf#page=1">FY 2025 budget</a> · <a href="https://www.eia.gov/electricity/annual/table.php?t=epa_03_01_a.html">EIA, Table 3.1.A</a> · <span class="screen"><a href="100GW_study.pdf">100 GW study</a></span><span class="print">100 GW study</span></p>
+</footer>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const show = (id,s) => { byId(id).textContent=s; };
+const money = v => v>=1000 ? '$'+(v/1000).toFixed(2)+'T' : '$'+v.toFixed(1)+'B';
+const pct = v => v.toFixed(v<0.1 ? 3 : 2)+'%';
+function calculate(){
+  const gw=+byId('size').value, n=+byId('years').value, it=+byId('it').value;
+  let gdp=0, year=32274;
+  for(let i=0;i<n;i++){year*=i===0?1.019:1.018;gdp+=year;}
+  const infra=gw*(11.3+5.436), total=infra+gw*it, share=100*total/gdp;
+  const energy=gw*0.9*1.15*8.76;
+  show('sizeV',gw+' GW'); show('yearsV',n+' years'); show('itV','$'+it+'M');
+  show('selection',gw+' GW over 2027–'+(2026+n)+'  ·  '+(it?'$'+it+'M of IT per MW':'IT equipment excluded'));
+  show('cap',money(total));show('avg',money(total/n));show('share',pct(share));
+  show('line','Selected build · '+gw+' GW in '+n+' years');
+  show('pc',pct(share));byId('fill').style.width=(share/3.2*100)+'%';
+  const ratio=share/0.4, equivalent=gdp*0.004/(16.736+it);
+  const rel=ratio<1?(ratio*100).toFixed(1)+'% of':ratio.toFixed(1)+' times';
+  byId('text').innerHTML='At this pace, spending would equal about <b>'+rel+'</b> either program’s peak GDP share. It would take <b>'+equivalent.toFixed(1)+' GW</b> at the selected cost over the same period to match one such peak.';
+  const pace=gw>=n?'1 GW every '+Math.round(365.25*n/gw)+' days':Math.round(1000*gw/n)+' MW per year';
+  byId('physical').innerHTML='An even rollout would commission <b>'+pace+'</b>. At full deployment, the IT load and supporting systems would draw <b>'+energy.toFixed(energy<100?1:0)+' TWh per year</b>, equivalent to '+(100*energy/4425.029).toFixed(gw<5?2:1)+'% of U.S. utility-scale generation in 2025.';
+  const equipment=it?'Of the '+money(total)+' initial cost, '+money(gw*it)+' buys computing and networking equipment. ':'This comparison excludes the computers and networking equipment. ';
+  byId('split').innerHTML=equipment+'The campuses and dedicated generation alone cost '+money(infra)+', equal to <b>'+pct(infra*100/gdp)+' of GDP</b> over '+n+' years.';
+}
+for(const input of document.querySelectorAll('input'))input.addEventListener('input',calculate);
+function preset(gw,years,it){
+  byId('size').value=gw;byId('years').value=years;byId('it').value=it;calculate();
+}
+byId('one').onclick=()=>preset(8,6,25);
+byId('rush').onclick=()=>preset(100,4,25);
+byId('infra').onclick=()=>{byId('it').value=0;calculate();};
+byId('reset').onclick=()=>preset(100,6,25);
+calculate();
+</script>
+</body>
+</html>

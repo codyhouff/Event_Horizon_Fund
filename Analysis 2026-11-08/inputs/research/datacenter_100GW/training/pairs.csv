@@ -1,0 +1,6 @@
+first,last,years,AECI_gain,points_per_year,FLOP_multiple,FLOP_growth_per_year,annual_residual_slope_4,annual_residual_slope_5,annual_residual_slope_6
+GPT-4 (Jun 2023),GPT-5,2.151,31.4,14.59786,3.142857,1.702967,22.58065,10.88298,6.68994
+GPT-5,GPT-6 Astra,1.074,22.0,20.48417,14.24242,11.86043,14.12343,5.071449,2.562083
+GPT-4 (Jun 2023),GPT-6 Astra,3.225,53.4,16.55814,44.7619,3.250197,19.31379,8.43941,4.859689
+Claude 2,Claude 3.7 Sonnet,1.611,23.5,14.58721,8.665287,3.820431,10.03862,4.840797,2.97677
+Claude 3.5 Sonnet,Claude 3.7 Sonnet,0.677,10.5,15.5096,1.240741,1.375234,35.12019,16.17224,9.643743

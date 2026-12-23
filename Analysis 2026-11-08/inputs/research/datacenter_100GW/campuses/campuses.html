@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Largest AI campuses · Active vs. planned capacity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eaf0f3;color:#102f43;font:16px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1160px,100%);margin:auto}nav,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 21px;padding:20px 0}
+nav b{margin-right:auto}a{color:#006956;text-underline-offset:3px}a:hover{color:#a24518}
+figure{margin:0;background:white;overflow:auto}svg{display:block;width:100%;height:auto}
+section{background:white;margin:0 0 26px;padding:34px 42px;border-top:5px solid #007968}
+h1,h2,h3,p{margin:0 0 .56em}h1{font-size:1.85em;line-height:1.22}h2{font-size:1.3em;line-height:1.3}
+.note{color:#526a7a;font-size:.93em}.links{font-size:.92em;justify-content:flex-end}
+.controls{padding:18px;background:#f1f5f8;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:20px;margin:18px 0}
+label{display:block;font-weight:600;font-size:.92em}select,input,button{font:inherit;color:inherit;min-width:0;accent-color:#007968}
+select,input{width:100%;margin-top:8px}select,button{background:white;border:1px solid #a2b7c4;border-radius:5px;padding:7px 10px}
+output{float:right;color:#007968}.metrics{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:1px;background:#335267;color:white;margin:14px 0}
+.metrics div{padding:14px;background:#102f43}.metrics span{display:block;color:#c6d7e0;font-size:.86em}.metrics b{font-size:1.27em}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px auto}.tools label{flex:1;min-width:180px}
+.tools input{border:1px solid #a2b7c4;padding:7px 10px;margin:0;border-radius:4px}
+button{cursor:pointer}button:hover{background:#f0f6f6}
+.scroller{max-height:560px;overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.93em}th{background:#14394c;color:white;position:sticky;top:0;z-index:2}
+th,td{padding:10px 8px;border-bottom:1px solid #d4dee2}td small{display:block;color:#476577}td:first-child{font-weight:600}td:nth-child(n+3),th:nth-child(n+3){text-align:right;white-space:nowrap}
+.track{background:#edf2f5;display:flex;min-width:170px;height:16px;border-radius:3px;overflow:hidden}.track i{display:block;height:100%}
+.legend{color:#36596c;font-size:.91em}.lg{font-weight:700;color:#007968}.lb{font-weight:700;color:#3062ad}.lo{font-weight:700;color:#ab4a21}
+li+li{margin-top:.6em}li{padding-left:.2em}#readout,#inspect{padding:.8em 1em;background:#e5f2ef;border-left:4px solid #007968;margin:14px 0}
+@media screen and (max-width:800px){nav,.links,section{padding:14px}nav b{width:100%}.controls{grid-template-columns:1fr;gap:12px}.metrics{grid-template-columns:1fr 1fr}svg{min-width:710px}.links{justify-content:flex-start}section{font-size:.92em}figure{border-right:3px solid #99bfc1}}
+@page{size:1160px 880px;margin:0}
+@media print{body{background:white}main{width:1160px}nav,section,.links{display:none}figure{overflow:visible;break-after:page;width:1160px;height:880px}svg{width:1160px;height:880px}}
+</style></head>
+<body><main>
+<nav><b>AI campuses &nbsp; / &nbsp; 2023–32</b><a href="#settings">Forecast settings</a><a href="#explore">Explore all sites</a><a href="campus_chips.html">Chips</a><a href="#top">Buildouts</a><a href="#pike">Ohio</a><a href="#all">Total GW</a><a href="#sources">Evidence</a><a href="campuses.pdf">5-page PDF</a></nav>
+<figure id="compare"><svg xmlns="http://www.w3.org/2000/svg" width="1160" height="880" viewBox="0 0 1160 880" role="img" aria-labelledby="title1" font-family="Segoe UI, Arial, sans-serif"><title id="title1">Largest active vs. planned data center campus</title>
+<rect x="0.00" y="0.00" width="1160.00" height="880.00" rx="0" fill="#ffffff"/>
+<rect x="0.00" y="0.00" width="1160.00" height="8.00" rx="0" fill="#007968"/>
+<text x="46.00" y="45.00" font-size="15" fill="#007968" font-weight="700" text-anchor="start">EVENT HORIZON FUND    /    CAMPUS SCALE</text>
+<text x="1114.00" y="45.00" font-size="15" fill="#526a7a" font-weight="600" text-anchor="end">21 DEC 2026      •      01 / 05</text>
+<text x="45.00" y="97.00" font-size="38" fill="#102f43" font-weight="700" text-anchor="start">Largest active vs. planned data center campus</text>
+<text x="46.00" y="133.00" font-size="19" fill="#526a7a" font-weight="400" text-anchor="start">GW of IT capacity at one campus   /   Log scale · each grid step doubles capacity   /   Selected sites, 2023–2032</text>
+<line x1="48.00" x2="84.00" y1="175.00" y2="175.00" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="66.00" cy="175.00" r="6" fill="#007968" stroke="white" stroke-width="2"/>
+<text x="95.00" y="181.00" font-size="18" fill="#007968" font-weight="700" text-anchor="start">Active capacity</text>
+<line x1="278.00" x2="314.00" y1="175.00" y2="175.00" stroke="#ab4a21" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="296.00" cy="175.00" r="6" fill="#ab4a21" stroke="white" stroke-width="2"/>
+<text x="325.00" y="181.00" font-size="18" fill="#ab4a21" font-weight="700" text-anchor="start">Planned full buildout</text>
+<line x1="619.00" x2="660.00" y1="175.00" y2="175.00" stroke="#102f43" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="671.00" y="181.00" font-size="17" fill="#102f43" font-weight="600" text-anchor="start">History</text>
+<circle cx="811" cy="175" r="2.5" fill="#102f43"/>
+<circle cx="821" cy="175" r="2.5" fill="#102f43"/>
+<circle cx="831" cy="175" r="2.5" fill="#102f43"/>
+<circle cx="841" cy="175" r="2.5" fill="#102f43"/>
+<circle cx="851" cy="175" r="2.5" fill="#102f43"/>
+<text x="862.00" y="181.00" font-size="17" fill="#102f43" font-weight="600" text-anchor="start">Forecast scenarios</text>
+<rect x="431.00" y="201.00" width="683.00" height="461.00" rx="5" fill="#f1f6fa"/>
+<line x1="102.00" x2="1114.00" y1="226.00" y2="226.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="88.00" y="232.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">32</text>
+<line x1="102.00" x2="1114.00" y1="276.00" y2="276.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="88.00" y="282.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">16</text>
+<line x1="102.00" x2="1114.00" y1="326.00" y2="326.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="88.00" y="332.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">8</text>
+<line x1="102.00" x2="1114.00" y1="376.00" y2="376.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="88.00" y="382.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">4</text>
+<line x1="102.00" x2="1114.00" y1="426.00" y2="426.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="88.00" y="432.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">2</text>
+<line x1="102.00" x2="1114.00" y1="476.00" y2="476.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="88.00" y="482.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">1</text>
+<line x1="102.00" x2="1114.00" y1="526.00" y2="526.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="88.00" y="532.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">0.5</text>
+<line x1="102.00" x2="1114.00" y1="576.00" y2="576.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="88.00" y="582.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">0.25</text>
+<line x1="102.00" x2="1114.00" y1="626.00" y2="626.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="88.00" y="632.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">0.125</text>
+<text x="125.00" y="687.00" font-size="17" fill="#102f43" font-weight="500" text-anchor="middle">2023</text>
+<line x1="125.00" x2="125.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="227.00" y="687.00" font-size="17" fill="#102f43" font-weight="500" text-anchor="middle">2024</text>
+<line x1="227.00" x2="227.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="329.00" y="687.00" font-size="17" fill="#102f43" font-weight="500" text-anchor="middle">2025</text>
+<line x1="329.00" x2="329.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="431.00" y="687.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">2026</text>
+<line x1="431.00" x2="431.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="533.00" y="687.00" font-size="17" fill="#102f43" font-weight="500" text-anchor="middle">2027</text>
+<line x1="533.00" x2="533.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="635.00" y="687.00" font-size="17" fill="#102f43" font-weight="500" text-anchor="middle">2028</text>
+<line x1="635.00" x2="635.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="737.00" y="687.00" font-size="17" fill="#102f43" font-weight="500" text-anchor="middle">2029</text>
+<line x1="737.00" x2="737.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="839.00" y="687.00" font-size="17" fill="#102f43" font-weight="500" text-anchor="middle">2030</text>
+<line x1="839.00" x2="839.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="941.00" y="687.00" font-size="17" fill="#102f43" font-weight="500" text-anchor="middle">2031</text>
+<line x1="941.00" x2="941.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="1043.00" y="687.00" font-size="17" fill="#102f43" font-weight="500" text-anchor="middle">2032</text>
+<line x1="1043.00" x2="1043.00" y1="660.00" y2="667.00" stroke="#526a7a" stroke-width="1.3" stroke-dasharray="none"/>
+<line x1="431.00" x2="431.00" y1="203.00" y2="660.00" stroke="#7895a5" stroke-width="1.6" stroke-dasharray="4 5"/>
+<text x="419.00" y="218.00" font-size="14" fill="#526a7a" font-weight="700" text-anchor="end">14 DEC 2026</text>
+<text x="444.00" y="218.00" font-size="14" fill="#526a7a" font-weight="700" text-anchor="start">FORECAST</text>
+<path id="plannedHistory" d="M125 562.85 L227 426.00 L329 426.00 L431 325.78" stroke="#ab4a21" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="plannedFuture" d="M431 325.78 L533 311.92 L635 300.30 L737 290.29 L839 281.51 L941 273.68 L1043 266.61" stroke="#ab4a21" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.8 10"/>
+<circle id="plannedPoint0" cx="125" cy="562.85" r="6" fill="#ab4a21" stroke="white" stroke-width="2.6"><title>2023 · planned · 0.300 GW</title></circle>
+<circle id="plannedPoint1" cx="227" cy="426.00" r="6" fill="#ab4a21" stroke="white" stroke-width="2.6"><title>2024 · planned · 2.000 GW</title></circle>
+<circle id="plannedPoint2" cx="329" cy="426.00" r="6" fill="#ab4a21" stroke="white" stroke-width="2.6"><title>2025 · planned · 2.000 GW</title></circle>
+<circle id="plannedPoint3" cx="431" cy="325.78" r="6" fill="#ab4a21" stroke="white" stroke-width="2.6"><title>2026 · planned · 8.024 GW</title></circle>
+<circle id="plannedPoint4" cx="533" cy="311.92" r="4.5" fill="white" stroke="#ab4a21" stroke-width="2.6"><title>2027 · planned · 9.724 GW</title></circle>
+<circle id="plannedPoint5" cx="635" cy="300.30" r="4.5" fill="white" stroke="#ab4a21" stroke-width="2.6"><title>2028 · planned · 11.424 GW</title></circle>
+<circle id="plannedPoint6" cx="737" cy="290.29" r="4.5" fill="white" stroke="#ab4a21" stroke-width="2.6"><title>2029 · planned · 13.124 GW</title></circle>
+<circle id="plannedPoint7" cx="839" cy="281.51" r="4.5" fill="white" stroke="#ab4a21" stroke-width="2.6"><title>2030 · planned · 14.824 GW</title></circle>
+<circle id="plannedPoint8" cx="941" cy="273.68" r="4.5" fill="white" stroke="#ab4a21" stroke-width="2.6"><title>2031 · planned · 16.524 GW</title></circle>
+<circle id="plannedPoint9" cx="1043" cy="266.61" r="6" fill="white" stroke="#ab4a21" stroke-width="2.6"><title>2032 · planned · 18.224 GW</title></circle>
+<text id="planned7" x="839.00" y="266.51" font-size="17" fill="#ab4a21" font-weight="700" text-anchor="middle">14.82 GW</text>
+<text id="planned9" x="1043.00" y="251.61" font-size="20" fill="#ab4a21" font-weight="700" text-anchor="middle">18.22 GW</text>
+<path id="activeHistory" d="M125 645.80 L227 579.85 L329 509.79 L431 460.13" stroke="#007968" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="activeFuture" d="M431 460.13 L533 434.57 L635 428.76 L737 423.73 L839 400.91 L941 371.66 L1043 325.78" stroke="#007968" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.8 10"/>
+<circle id="activePoint0" cx="125" cy="645.80" r="6" fill="#007968" stroke="white" stroke-width="2.6"><title>2023 · active · 0.095 GW</title></circle>
+<circle id="activePoint1" cx="227" cy="579.85" r="6" fill="#007968" stroke="white" stroke-width="2.6"><title>2024 · active · 0.237 GW</title></circle>
+<circle id="activePoint2" cx="329" cy="509.79" r="6" fill="#007968" stroke="white" stroke-width="2.6"><title>2025 · active · 0.626 GW</title></circle>
+<circle id="activePoint3" cx="431" cy="460.13" r="6" fill="#007968" stroke="white" stroke-width="2.6"><title>2026 · active · 1.246 GW</title></circle>
+<circle id="activePoint4" cx="533" cy="434.57" r="4.5" fill="white" stroke="#007968" stroke-width="2.6"><title>2027 · active · 1.776 GW</title></circle>
+<circle id="activePoint5" cx="635" cy="428.76" r="4.5" fill="white" stroke="#007968" stroke-width="2.6"><title>2028 · active · 1.925 GW</title></circle>
+<circle id="activePoint6" cx="737" cy="423.73" r="4.5" fill="white" stroke="#007968" stroke-width="2.6"><title>2029 · active · 2.064 GW</title></circle>
+<circle id="activePoint7" cx="839" cy="400.91" r="4.5" fill="white" stroke="#007968" stroke-width="2.6"><title>2030 · active · 2.832 GW</title></circle>
+<circle id="activePoint8" cx="941" cy="371.66" r="4.5" fill="white" stroke="#007968" stroke-width="2.6"><title>2031 · active · 4.248 GW</title></circle>
+<circle id="activePoint9" cx="1043" cy="325.78" r="6" fill="white" stroke="#007968" stroke-width="2.6"><title>2032 · active · 8.024 GW</title></circle>
+<text id="active7" x="839.00" y="433.91" font-size="17" fill="#007968" font-weight="700" text-anchor="middle">2.83 GW</text>
+<text id="active9" x="1043.00" y="368.78" font-size="20" fill="#007968" font-weight="700" text-anchor="middle">8.02 GW</text>
+<text x="137.00" y="568.85" font-size="17" fill="#ab4a21" font-weight="700" text-anchor="start">≈0.30</text>
+<text x="278.00" y="410.00" font-size="17" fill="#ab4a21" font-weight="700" text-anchor="middle">Hyperion  ≈2.00</text>
+<text x="419.00" y="311.78" font-size="18" fill="#ab4a21" font-weight="700" text-anchor="end">PORTS-Pike  8.024</text>
+<text x="171.00" y="653.80" font-size="17" fill="#007968" font-weight="700" text-anchor="middle">0.095</text>
+<text x="231.00" y="609.85" font-size="17" fill="#007968" font-weight="700" text-anchor="middle">0.237</text>
+<text x="332.00" y="540.79" font-size="17" fill="#007968" font-weight="700" text-anchor="middle">0.626</text>
+<text x="473.00" y="492.13" font-size="17" fill="#007968" font-weight="700" text-anchor="middle">1.246</text>
+<text x="509.00" y="492.13" font-size="16" fill="#007968" font-weight="500" text-anchor="start">Colossus 2</text>
+<rect x="46.00" y="708.00" width="1068.00" height="78.00" rx="6" fill="#e5f2ef"/>
+<rect x="46.00" y="708.00" width="5.00" height="78.00" rx="0" fill="#007968"/>
+<text id="compareAssumption" x="64.00" y="738.00" font-size="19" fill="#102f43" font-weight="700" text-anchor="start">Active follows the tracked schedule plus assumed Ohio phases. Planned adds 1.7 GW per year.</text>
+<text x="64.00" y="766.00" font-size="16" fill="#526a7a" font-weight="400" text-anchor="start">The planned trend uses just three annual changes. Future targets are hypothetical. Active capacity measures available power.</text>
+<line x1="46.00" x2="1114.00" y1="805.00" y2="805.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="46.00" y="831.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Selected plans include Yondr, Meta and PORTS-Pike. Early targets are approximate. Neither sample covers every campus.</text>
+<text x="46.00" y="856.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Epoch AI  /  AI data centers  ·  14 Dec 2026 snapshot  ·  CC BY 4.0     |     Event Horizon Fund calculations</text>
+</svg></figure>
+<div class="links"><a href="active_vs_planned.png">Default chart PNG</a><a href="active_vs_planned.csv">Annual data</a><a href="announcements.csv">Plan sources</a><a href="#sources">Methods</a></div>
+<section id="settings">
+<h2>How big could the largest campus get?</h2>
+<p><b class="lg">Active</b> tracks the largest estimated IT capacity online at one site. <b class="lo">Planned</b> tracks the largest full campus target in the announcements reviewed by that year, even if completion is years away. The two leaders can be different sites. A future target only counts as active when its phases enter service.</p>
+<div class="controls">
+<label>Active capacity schedule<select id="delivery"><option value="active_IT_MW">Epoch sites + Ohio</option><option value="active_1yr_late_MW">All phases one year late</option><option value="active_2yr_late_MW">All phases two years late</option><option value="active_excluding_Ohio_MW">Epoch sites only</option></select></label>
+<label for="pace">Growth in planned size <output id="rate" for="pace"></output><input type="range" min="0" max="4" step="0.1" value="1.7" id="pace"></label>
+<label for="atYear">Inspect year <output id="yearDisplay" for="atYear"></output><input type="range" min="2023" max="2032" step="1" value="2032" id="atYear"></label>
+</div>
+<p id="inspect" aria-live="polite"></p>
+<div class="tools"><button id="flat">Hold plans at 8.024 GW</button><button id="baseline">Restore default forecast</button><button id="saveChart">Save current chart as SVG</button></div>
+<p class="note">Only the dotted lines respond to the scenario controls. The default adds 1.7 GW per year to the largest plan, the median of three annual changes. The 2032 active estimate depends on Ohio completing all 17 buildings. Neither outcome is guaranteed. The PNG, PDF and CSV keep the defaults.</p>
+</section>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="1160" height="880" viewBox="0 0 1160 880" role="img" aria-labelledby="title2" font-family="Segoe UI, Arial, sans-serif"><title id="title2">How large is the biggest AI campus?</title>
+<rect x="0.00" y="0.00" width="1160.00" height="880.00" rx="0" fill="#ffffff"/>
+<rect x="0.00" y="0.00" width="1160.00" height="8.00" rx="0" fill="#007968"/>
+<text x="46.00" y="45.00" font-size="15" fill="#007968" font-weight="700" text-anchor="start">EVENT HORIZON FUND    /    LARGEST AI CAMPUS</text>
+<text x="1114.00" y="45.00" font-size="15" fill="#526a7a" font-weight="600" text-anchor="end">21 DEC 2026      •      02 / 05</text>
+<text x="45.00" y="97.00" font-size="38" fill="#102f43" font-weight="700" text-anchor="start">How large is the biggest AI campus?</text>
+<text x="46.00" y="133.00" font-size="19" fill="#526a7a" font-weight="400" text-anchor="start">Peak IT capacity at one site, in GW. Each step marks a new leader or a larger phase at the leading campus.</text>
+<rect x="586.32" y="201.00" width="493.68" height="439.00" rx="0" fill="#f0f5fb"/>
+<line x1="104.00" x2="104.00" y1="201.00" y2="640.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="165.00" y="669.00" font-size="17" fill="#526a7a" font-weight="500" text-anchor="middle">2023</text>
+<line x1="226.00" x2="226.00" y1="201.00" y2="640.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="287.00" y="669.00" font-size="17" fill="#526a7a" font-weight="500" text-anchor="middle">2024</text>
+<line x1="348.00" x2="348.00" y1="201.00" y2="640.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="409.00" y="669.00" font-size="17" fill="#526a7a" font-weight="500" text-anchor="middle">2025</text>
+<line x1="470.00" x2="470.00" y1="201.00" y2="640.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="531.00" y="669.00" font-size="17" fill="#526a7a" font-weight="500" text-anchor="middle">2026</text>
+<line x1="592.00" x2="592.00" y1="201.00" y2="640.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="653.00" y="669.00" font-size="17" fill="#526a7a" font-weight="500" text-anchor="middle">2027</text>
+<line x1="714.00" x2="714.00" y1="201.00" y2="640.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="775.00" y="669.00" font-size="17" fill="#526a7a" font-weight="500" text-anchor="middle">2028</text>
+<line x1="836.00" x2="836.00" y1="201.00" y2="640.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="897.00" y="669.00" font-size="17" fill="#526a7a" font-weight="500" text-anchor="middle">2029</text>
+<line x1="958.00" x2="958.00" y1="201.00" y2="640.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="1019.00" y="669.00" font-size="17" fill="#526a7a" font-weight="500" text-anchor="middle">2030</text>
+<line x1="104.00" x2="1080.00" y1="640.00" y2="640.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="646.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">0.0</text>
+<line x1="104.00" x2="1080.00" y1="558.00" y2="558.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="564.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">0.5</text>
+<line x1="104.00" x2="1080.00" y1="476.00" y2="476.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="482.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">1.0</text>
+<line x1="104.00" x2="1080.00" y1="394.00" y2="394.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="400.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">1.5</text>
+<line x1="104.00" x2="1080.00" y1="312.00" y2="312.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="318.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">2.0</text>
+<line x1="104.00" x2="1080.00" y1="230.00" y2="230.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="236.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">2.5</text>
+<line x1="586.32" x2="586.32" y1="194.00" y2="640.00" stroke="#526a7a" stroke-width="1.5" stroke-dasharray="5 6"/>
+<line x1="104.00" x2="135.00" y1="172.00" y2="172.00" stroke="#007968" stroke-width="5" stroke-dasharray="none"/>
+<text x="146.00" y="178.00" font-size="17" fill="#007968" font-weight="600" text-anchor="start">Estimated online capacity</text>
+<line x1="604.32" x2="635.32" y1="172.00" y2="172.00" stroke="#3062ad" stroke-width="5" stroke-dasharray="none"/>
+<text x="646.32" y="178.00" font-size="17" fill="#3062ad" font-weight="600" text-anchor="start">Scheduled phases in the 101-site dataset</text>
+<line x1="104.33" x2="111.69" y1="632.13" y2="632.13" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="111.69" x2="111.69" y1="632.13" y2="627.04" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="111.69" x2="164.50" y1="627.04" y2="627.04" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="164.50" x2="164.50" y1="627.04" y2="624.42" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="164.50" x2="298.00" y1="624.42" y2="624.42" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="298.00" x2="298.00" y1="624.42" y2="601.13" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="298.00" x2="364.04" y1="601.13" y2="601.13" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="364.04" x2="364.04" y1="601.13" y2="594.41" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="364.04" x2="406.16" y1="594.41" y2="594.41" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="406.16" x2="406.16" y1="594.41" y2="574.73" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="406.16" x2="467.33" y1="574.73" y2="574.73" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="467.33" x2="467.33" y1="574.73" y2="537.34" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="467.33" x2="497.41" y1="537.34" y2="537.34" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="497.41" x2="497.41" y1="537.34" y2="490.76" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="497.41" x2="525.48" y1="490.76" y2="490.76" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="525.48" x2="525.48" y1="490.76" y2="484.86" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="525.48" x2="556.57" y1="484.86" y2="484.86" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="556.57" x2="556.57" y1="484.86" y2="456.48" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="556.57" x2="570.61" y1="456.48" y2="456.48" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="570.61" x2="570.61" y1="456.48" y2="435.66" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="570.61" x2="586.32" y1="435.66" y2="435.66" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="586.32" x2="586.32" y1="435.66" y2="435.66" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<line x1="586.32" x2="604.03" y1="435.66" y2="435.66" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="604.03" x2="604.03" y1="435.66" y2="392.20" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="604.03" x2="613.39" y1="392.20" y2="392.20" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="613.39" x2="613.39" y1="392.20" y2="348.74" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="613.39" x2="739.67" y1="348.74" y2="348.74" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="739.67" x2="739.67" y1="348.74" y2="324.30" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="739.67" x2="958.00" y1="324.30" y2="324.30" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="958.00" x2="958.00" y1="324.30" y2="301.50" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="958.00" x2="987.75" y1="301.50" y2="301.50" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="987.75" x2="987.75" y1="301.50" y2="255.09" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="987.75" x2="1080.00" y1="255.09" y2="255.09" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<line x1="1080.00" x2="1080.00" y1="255.09" y2="255.09" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="104.33" cy="632.13" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="111.69" cy="627.04" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="164.50" cy="624.42" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="298.00" cy="601.13" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="364.04" cy="594.41" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="406.16" cy="574.73" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="467.33" cy="537.34" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="497.41" cy="490.76" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="525.48" cy="484.86" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="556.57" cy="456.48" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="570.61" cy="435.66" r="5" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="586.32" cy="435.66" r="8" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="604.03" cy="392.20" r="5" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="613.39" cy="348.74" r="5" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="739.67" cy="324.30" r="5" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="958.00" cy="301.50" r="5" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="987.75" cy="255.09" r="5" fill="#3062ad" stroke="white" stroke-width="2"/>
+<line x1="203.00" x2="203.00" y1="618.42" y2="594.00" stroke="#007968" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="135.00" y="563.00" font-size="16" fill="#007968" font-weight="600" text-anchor="start">Project Osmium</text>
+<text x="135.00" y="585.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="start">0.095 GW</text>
+<line x1="331.00" x2="331.00" y1="595.13" y2="552.00" stroke="#007968" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="292.00" y="521.00" font-size="16" fill="#007968" font-weight="600" text-anchor="start">Google Papillion</text>
+<text x="292.00" y="543.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="start">0.237 GW</text>
+<line x1="467.00" x2="467.00" y1="531.34" y2="480.00" stroke="#007968" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="349.00" y="449.00" font-size="16" fill="#007968" font-weight="600" text-anchor="start">New Carlisle</text>
+<text x="349.00" y="471.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="start">0.626 GW</text>
+<line x1="583.32" x2="571.00" y1="429.66" y2="360.00" stroke="#007968" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="466.00" y="329.00" font-size="16" fill="#007968" font-weight="600" text-anchor="start">Colossus 2</text>
+<text x="466.00" y="351.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="start">1.246 GW</text>
+<line x1="650.00" x2="650.00" y1="354.74" y2="391.00" stroke="#3062ad" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="634.00" y="410.00" font-size="16" fill="#3062ad" font-weight="600" text-anchor="start">Colossus 2</text>
+<text x="634.00" y="432.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="start">1.776 GW</text>
+<line x1="751.00" x2="751.00" y1="318.30" y2="277.00" stroke="#3062ad" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="731.00" y="246.00" font-size="16" fill="#3062ad" font-weight="600" text-anchor="start">New Carlisle</text>
+<text x="731.00" y="268.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="start">1.925 GW</text>
+<line x1="958.00" x2="958.00" y1="307.50" y2="336.00" stroke="#3062ad" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="856.00" y="355.00" font-size="16" fill="#3062ad" font-weight="600" text-anchor="start">Meta Hyperion</text>
+<text x="856.00" y="377.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="start">2.064 GW</text>
+<line x1="1030.00" x2="1030.00" y1="261.09" y2="301.00" stroke="#3062ad" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="993.00" y="320.00" font-size="16" fill="#3062ad" font-weight="600" text-anchor="start">Fairwater WI</text>
+<text x="993.00" y="342.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="start">2.347 GW</text>
+<rect x="46.00" y="705.00" width="1068.00" height="78.00" rx="6" fill="#e5f2ef"/>
+<rect x="46.00" y="705.00" width="5.00" height="78.00" rx="0" fill="#007968"/>
+<text x="64.00" y="735.00" font-size="19" fill="#102f43" font-weight="700" text-anchor="start">The largest tracked site rises from 1.246 GW online to 2.347 GW on the 2030 schedule.</text>
+<text x="64.00" y="763.00" font-size="16" fill="#526a7a" font-weight="400" text-anchor="start">The lead changes three times after 2026. Page 4 adds a separate 8.024 GW Ohio contract outside this dataset.</text>
+<line x1="46.00" x2="1114.00" y1="805.00" y2="805.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="46.00" y="831.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Capacity excludes cooling. Only dated phases count. Gaps between milestones hold the previous estimate constant.</text>
+<text x="46.00" y="856.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Epoch AI  /  AI data centers  ·  14 Dec 2026 snapshot  ·  CC BY 4.0     |     Event Horizon Fund calculations</text>
+</svg></figure>
+<div class="links"><a href="largest_campus.png">PNG chart</a><a href="largest_steps.csv">Milestone data</a><a href="quarterly.csv">Quarterly scenarios</a></div>
+<section id="explore">
+<h1>Which sites could be online by then?</h1>
+<p>Move through the dated construction milestones, delay future phases or add the contracted Ohio project. Capacity is IT power available to computing equipment. Actual demand varies with use.</p>
+<div class="controls">
+<label for="asof">View date <output id="stamp" for="asof"></output><input type="range" id="asof" min="0" max="40" step="1" value="15"></label>
+<label>Coverage<select id="scope"><option value="base">101 Epoch sites</option><option value="ohio">Add PORTS-Pike scenario</option></select></label>
+<label>Delay after the snapshot<select id="delay"><option value="0">No delay</option><option value="1">One year late</option><option value="2">Two years late</option></select></label>
+</div>
+<div class="tools"><button id="reset">Online snapshot</button><button id="end">End of 2030</button><button id="full">2032 with Ohio</button><button id="late">2032 with one year delay</button></div>
+<div class="metrics" aria-live="polite"><div><span>Largest campus</span><b id="biggest"></b></div><div><span>Largest IT capacity</span><b id="peak"></b></div><div><span>All selected sites</span><b id="sum"></b></div><div><span>Sites at 1 GW or more</span><b id="count"></b></div></div>
+<p id="readout"></p>
+<div class="tools"><label>Sort by <select id="order"><option value="view">IT power at view date</option><option value="final">Final size</option><option value="additional">Largest remaining buildout</option></select></label>
+<label>Show <select id="filter"><option value="all">All campuses</option><option value="live">Online at snapshot</option><option value="pending">No capacity at snapshot</option><option value="expansion">Online and expanding</option></select></label>
+<label>Find a campus <input id="find" type="search" placeholder="Name or location"></label></div>
+<p class="legend"><span class="lg">■ Online by snapshot</span> &nbsp; <span class="lb">■ Projected by view date</span> &nbsp; <span class="lo">■ Still to come</span> &nbsp; · &nbsp; GW of IT power. All bars share one scale.</p>
+<div class="scroller"><table><thead><tr><th>Campus</th><th>Capacity by stage</th><th>View date</th><th>Final</th><th>Remaining</th></tr></thead><tbody id="rank"></tbody></table></div>
+<p class="note" id="status"></p>
+<p class="note">The controls update this table and its totals. Static charts retain their labeled scenarios. A blank future pipeline is never evidence that no more projects will be built. <a href="campuses.csv">Site data</a> · <a href="phases.csv">Dated phases</a></p>
+</section>
+<figure id="top"><svg xmlns="http://www.w3.org/2000/svg" width="1160" height="880" viewBox="0 0 1160 880" role="img" aria-labelledby="title3" font-family="Segoe UI, Arial, sans-serif"><title id="title3">Which campuses are online or expanding?</title>
+<rect x="0.00" y="0.00" width="1160.00" height="880.00" rx="0" fill="#ffffff"/>
+<rect x="0.00" y="0.00" width="1160.00" height="8.00" rx="0" fill="#007968"/>
+<text x="46.00" y="45.00" font-size="15" fill="#007968" font-weight="700" text-anchor="start">EVENT HORIZON FUND    /    SITES SIDE BY SIDE</text>
+<text x="1114.00" y="45.00" font-size="15" fill="#526a7a" font-weight="600" text-anchor="end">21 DEC 2026      •      03 / 05</text>
+<text x="45.00" y="97.00" font-size="38" fill="#102f43" font-weight="700" text-anchor="start">Which campuses are online or expanding?</text>
+<text x="46.00" y="133.00" font-size="19" fill="#526a7a" font-weight="400" text-anchor="start">Ranked by final tracked IT capacity. Green shows capacity already online. Blue shows only the additional buildout.</text>
+<rect x="47.00" y="165.00" width="22.00" height="13.00" rx="2" fill="#007968"/>
+<text x="78.00" y="178.00" font-size="16" fill="#007968" font-weight="600" text-anchor="start">Online · 14 Dec 2026</text>
+<rect x="310.00" y="165.00" width="22.00" height="13.00" rx="2" fill="#3062ad"/>
+<text x="341.00" y="178.00" font-size="16" fill="#3062ad" font-weight="600" text-anchor="start">Future phases</text>
+<text x="1113.00" y="178.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">All figures in GW of IT capacity</text>
+<text x="46.00" y="217.00" font-size="16" fill="#526a7a" font-weight="600" text-anchor="start">Campus</text>
+<text x="304.00" y="217.00" font-size="16" fill="#526a7a" font-weight="600" text-anchor="start">Place</text>
+<text x="846.00" y="217.00" font-size="16" fill="#526a7a" font-weight="600" text-anchor="end">Online</text>
+<text x="948.00" y="217.00" font-size="16" fill="#526a7a" font-weight="600" text-anchor="end">Final</text>
+<text x="1112.00" y="217.00" font-size="16" fill="#526a7a" font-weight="600" text-anchor="end">At final level</text>
+<text x="403.00" y="217.00" font-size="15" fill="#526a7a" font-weight="600" text-anchor="middle">0</text>
+<text x="547.00" y="217.00" font-size="15" fill="#526a7a" font-weight="600" text-anchor="middle">1</text>
+<text x="691.00" y="217.00" font-size="15" fill="#526a7a" font-weight="600" text-anchor="middle">2</text>
+<rect x="42.00" y="229.00" width="1075.00" height="38.00" rx="0" fill="#f2f6f8"/>
+<text x="47.00" y="254.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Fairwater Wisconsin</text>
+<text x="304.00" y="254.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">WI</text>
+<rect x="403.00" y="240.00" width="337.97" height="16.00" rx="2" fill="#3062ad"/>
+<rect x="403.00" y="240.00" width="53.14" height="16.00" rx="2" fill="#007968"/>
+<line x1="403.00" x2="403.00" y1="229.00" y2="267.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="229.00" y2="267.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="229.00" y2="267.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="254.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">0.369</text>
+<text x="948.00" y="254.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">2.347</text>
+<text x="1112.00" y="254.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q1 2030</text>
+<text x="47.00" y="292.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Meta Hyperion</text>
+<text x="304.00" y="292.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">LA</text>
+<rect x="403.00" y="278.00" width="297.22" height="16.00" rx="2" fill="#3062ad"/>
+<line x1="403.00" x2="403.00" y1="267.00" y2="305.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="267.00" y2="305.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="267.00" y2="305.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="292.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">—</text>
+<text x="948.00" y="292.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">2.064</text>
+<text x="1112.00" y="292.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q4 2029</text>
+<rect x="42.00" y="305.00" width="1075.00" height="38.00" rx="0" fill="#f2f6f8"/>
+<text x="47.00" y="330.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Amazon · New Carlisle</text>
+<text x="304.00" y="330.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">IN</text>
+<rect x="403.00" y="316.00" width="277.20" height="16.00" rx="2" fill="#3062ad"/>
+<rect x="403.00" y="316.00" width="149.33" height="16.00" rx="2" fill="#007968"/>
+<line x1="403.00" x2="403.00" y1="305.00" y2="343.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="305.00" y2="343.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="305.00" y2="343.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="330.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">1.037</text>
+<text x="948.00" y="330.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">1.925</text>
+<text x="1112.00" y="330.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q1 2028</text>
+<text x="47.00" y="368.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Colossus 2</text>
+<text x="304.00" y="368.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">TN / MS</text>
+<rect x="403.00" y="354.00" width="255.74" height="16.00" rx="2" fill="#3062ad"/>
+<rect x="403.00" y="354.00" width="179.42" height="16.00" rx="2" fill="#007968"/>
+<line x1="403.00" x2="403.00" y1="343.00" y2="381.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="343.00" y2="381.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="343.00" y2="381.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="368.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">1.246</text>
+<text x="948.00" y="368.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">1.776</text>
+<text x="1112.00" y="368.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q1 2027</text>
+<rect x="42.00" y="381.00" width="1075.00" height="38.00" rx="0" fill="#f2f6f8"/>
+<text x="47.00" y="406.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Stargate New Mexico</text>
+<text x="304.00" y="406.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">NM</text>
+<rect x="403.00" y="392.00" width="252.00" height="16.00" rx="2" fill="#3062ad"/>
+<line x1="403.00" x2="403.00" y1="381.00" y2="419.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="381.00" y2="419.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="381.00" y2="419.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="406.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">—</text>
+<text x="948.00" y="406.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">1.750</text>
+<text x="1112.00" y="406.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q4 2028</text>
+<text x="47.00" y="444.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Meta Prometheus</text>
+<text x="304.00" y="444.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">OH</text>
+<rect x="403.00" y="430.00" width="204.62" height="16.00" rx="2" fill="#3062ad"/>
+<rect x="403.00" y="430.00" width="119.95" height="16.00" rx="2" fill="#007968"/>
+<line x1="403.00" x2="403.00" y1="419.00" y2="457.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="419.00" y2="457.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="419.00" y2="457.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="444.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">0.833</text>
+<text x="948.00" y="444.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">1.421</text>
+<text x="1112.00" y="444.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q3 2027</text>
+<rect x="42.00" y="457.00" width="1075.00" height="38.00" rx="0" fill="#f2f6f8"/>
+<text x="47.00" y="482.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Stargate Shackelford</text>
+<text x="304.00" y="482.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">TX</text>
+<rect x="403.00" y="468.00" width="201.60" height="16.00" rx="2" fill="#3062ad"/>
+<line x1="403.00" x2="403.00" y1="457.00" y2="495.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="457.00" y2="495.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="457.00" y2="495.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="482.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">—</text>
+<text x="948.00" y="482.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">1.400</text>
+<text x="1112.00" y="482.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q4 2028</text>
+<text x="47.00" y="520.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">QTS Cedar Rapids</text>
+<text x="304.00" y="520.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">IA</text>
+<rect x="403.00" y="506.00" width="163.15" height="16.00" rx="2" fill="#3062ad"/>
+<line x1="403.00" x2="403.00" y1="495.00" y2="533.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="495.00" y2="533.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="495.00" y2="533.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="520.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">—</text>
+<text x="948.00" y="520.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">1.133</text>
+<text x="1112.00" y="520.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q4 2027</text>
+<rect x="42.00" y="533.00" width="1075.00" height="38.00" rx="0" fill="#f2f6f8"/>
+<text x="47.00" y="558.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Goodnight</text>
+<text x="304.00" y="558.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">TX</text>
+<rect x="403.00" y="544.00" width="144.86" height="16.00" rx="2" fill="#3062ad"/>
+<line x1="403.00" x2="403.00" y1="533.00" y2="571.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="533.00" y2="571.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="533.00" y2="571.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="558.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">—</text>
+<text x="948.00" y="558.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">1.006</text>
+<text x="1112.00" y="558.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q4 2027</text>
+<text x="47.00" y="596.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Stargate UAE</text>
+<text x="304.00" y="596.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">UAE</text>
+<rect x="403.00" y="582.00" width="144.00" height="16.00" rx="2" fill="#3062ad"/>
+<rect x="403.00" y="582.00" width="28.80" height="16.00" rx="2" fill="#007968"/>
+<line x1="403.00" x2="403.00" y1="571.00" y2="609.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="571.00" y2="609.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="571.00" y2="609.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="596.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">0.200</text>
+<text x="948.00" y="596.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">1.000</text>
+<text x="1112.00" y="596.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Q1 2028</text>
+<rect x="42.00" y="609.00" width="1075.00" height="38.00" rx="0" fill="#f2f6f8"/>
+<text x="47.00" y="634.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Stargate Abilene</text>
+<text x="304.00" y="634.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">TX</text>
+<rect x="403.00" y="620.00" width="118.66" height="16.00" rx="2" fill="#3062ad"/>
+<rect x="403.00" y="620.00" width="118.66" height="16.00" rx="2" fill="#007968"/>
+<line x1="403.00" x2="403.00" y1="609.00" y2="647.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="609.00" y2="647.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="609.00" y2="647.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="634.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">0.824</text>
+<text x="948.00" y="634.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">0.824</text>
+<text x="1112.00" y="634.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Online</text>
+<text x="47.00" y="672.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="start">Fairwater Atlanta</text>
+<text x="304.00" y="672.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">GA</text>
+<rect x="403.00" y="658.00" width="91.58" height="16.00" rx="2" fill="#3062ad"/>
+<rect x="403.00" y="658.00" width="91.58" height="16.00" rx="2" fill="#007968"/>
+<line x1="403.00" x2="403.00" y1="647.00" y2="685.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="547.00" x2="547.00" y1="647.00" y2="685.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<line x1="691.00" x2="691.00" y1="647.00" y2="685.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="846.00" y="672.00" font-size="17" fill="#007968" font-weight="600" text-anchor="end">0.636</text>
+<text x="948.00" y="672.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="end">0.636</text>
+<text x="1112.00" y="672.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">Online</text>
+<rect x="46.00" y="705.00" width="1068.00" height="78.00" rx="6" fill="#e5f2ef"/>
+<rect x="46.00" y="705.00" width="5.00" height="78.00" rx="0" fill="#007968"/>
+<text x="64.00" y="735.00" font-size="19" fill="#102f43" font-weight="700" text-anchor="start">Fairwater Wisconsin has 369 MW online. Its remaining 1,978 MW is scheduled in stages.</text>
+<text x="64.00" y="763.00" font-size="16" fill="#526a7a" font-weight="400" text-anchor="start">The final column gives the quarter of the last modeled capacity increase. A dash means no online IT capacity yet.</text>
+<line x1="46.00" x2="1114.00" y1="805.00" y2="805.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="46.00" y="831.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Includes the ten largest scheduled endpoints and the five largest sites online. Endpoints already include online capacity.</text>
+<text x="46.00" y="856.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Epoch AI  /  AI data centers  ·  14 Dec 2026 snapshot  ·  CC BY 4.0     |     Event Horizon Fund calculations</text>
+</svg></figure>
+<div class="links"><a href="campus_ranking.png">PNG ranking</a><a href="campuses.csv">Full campus list</a></div>
+<figure id="pike"><svg xmlns="http://www.w3.org/2000/svg" width="1160" height="880" viewBox="0 0 1160 880" role="img" aria-labelledby="title4" font-family="Segoe UI, Arial, sans-serif"><title id="title4">How much could one Ohio campus change?</title>
+<rect x="0.00" y="0.00" width="1160.00" height="880.00" rx="0" fill="#ffffff"/>
+<rect x="0.00" y="0.00" width="1160.00" height="8.00" rx="0" fill="#007968"/>
+<text x="46.00" y="45.00" font-size="15" fill="#007968" font-weight="700" text-anchor="start">EVENT HORIZON FUND    /    CONTRACTED CAPACITY OUTSIDE THE TRACKER</text>
+<text x="1114.00" y="45.00" font-size="15" fill="#526a7a" font-weight="600" text-anchor="end">21 DEC 2026      •      04 / 05</text>
+<text x="45.00" y="97.00" font-size="38" fill="#102f43" font-weight="700" text-anchor="start">How much could one Ohio campus change?</text>
+<text x="46.00" y="133.00" font-size="19" fill="#526a7a" font-weight="400" text-anchor="start">Largest single campus at year-end, in GW of IT capacity. The Ohio cases add PORTS-Pike to the same 101 sites.</text>
+<line x1="70.00" x2="104.00" y1="172.00" y2="172.00" stroke="#3062ad" stroke-width="4" stroke-dasharray="none"/>
+<text x="115.00" y="178.00" font-size="16" fill="#3062ad" font-weight="600" text-anchor="start">Epoch schedule</text>
+<line x1="359.00" x2="393.00" y1="172.00" y2="172.00" stroke="#007968" stroke-width="4" stroke-dasharray="none"/>
+<text x="404.00" y="178.00" font-size="16" fill="#007968" font-weight="600" text-anchor="start">With Ohio · illustrative phases</text>
+<line x1="749.00" x2="783.00" y1="172.00" y2="172.00" stroke="#ab4a21" stroke-width="4" stroke-dasharray="7 4"/>
+<text x="794.00" y="178.00" font-size="16" fill="#ab4a21" font-weight="600" text-anchor="start">All future phases one year late</text>
+<line x1="115.00" x2="1003.00" y1="543.00" y2="543.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="96.00" y="549.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">0</text>
+<line x1="115.00" x2="1003.00" y1="459.00" y2="459.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="96.00" y="465.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">2</text>
+<line x1="115.00" x2="1003.00" y1="375.00" y2="375.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="96.00" y="381.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">4</text>
+<line x1="115.00" x2="1003.00" y1="291.00" y2="291.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="96.00" y="297.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">6</text>
+<line x1="115.00" x2="1003.00" y1="207.00" y2="207.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="96.00" y="213.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">8</text>
+<line x1="115.00" x2="115.00" y1="204.00" y2="543.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="568.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="middle">Dec 2026</text>
+<line x1="263.00" x2="263.00" y1="204.00" y2="543.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="263.00" y="568.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="middle">2027</text>
+<line x1="411.00" x2="411.00" y1="204.00" y2="543.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="411.00" y="568.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="middle">2028</text>
+<line x1="559.00" x2="559.00" y1="204.00" y2="543.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="559.00" y="568.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="middle">2029</text>
+<line x1="707.00" x2="707.00" y1="204.00" y2="543.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="707.00" y="568.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="middle">2030</text>
+<line x1="855.00" x2="855.00" y1="204.00" y2="543.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="855.00" y="568.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="middle">2031</text>
+<line x1="1003.00" x2="1003.00" y1="204.00" y2="543.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="1003.00" y="568.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="middle">2032</text>
+<line x1="115.00" x2="263.00" y1="490.67" y2="468.41" stroke="#3062ad" stroke-width="3.6" stroke-dasharray="none"/>
+<line x1="263.00" x2="411.00" y1="468.41" y2="462.15" stroke="#3062ad" stroke-width="3.6" stroke-dasharray="none"/>
+<line x1="411.00" x2="559.00" y1="462.15" y2="456.31" stroke="#3062ad" stroke-width="3.6" stroke-dasharray="none"/>
+<line x1="559.00" x2="707.00" y1="456.31" y2="444.43" stroke="#3062ad" stroke-width="3.6" stroke-dasharray="none"/>
+<line x1="707.00" x2="855.00" y1="444.43" y2="444.43" stroke="#3062ad" stroke-width="3.6" stroke-dasharray="none"/>
+<line x1="855.00" x2="1003.00" y1="444.43" y2="444.43" stroke="#3062ad" stroke-width="3.6" stroke-dasharray="none"/>
+<circle cx="115.00" cy="490.67" r="5.8" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="263.00" cy="468.41" r="5.8" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="411.00" cy="462.15" r="5.8" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="559.00" cy="456.31" r="5.8" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="707.00" cy="444.43" r="5.8" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="855.00" cy="444.43" r="5.8" fill="#3062ad" stroke="white" stroke-width="2"/>
+<circle cx="1003.00" cy="444.43" r="5.8" fill="#3062ad" stroke="white" stroke-width="2"/>
+<text x="1018.00" y="450.43" font-size="18" fill="#3062ad" font-weight="700" text-anchor="start">2.347</text>
+<line x1="559.00" x2="707.00" y1="456.31" y2="424.06" stroke="#007968" stroke-width="3.6" stroke-dasharray="none"/>
+<line x1="707.00" x2="855.00" y1="424.06" y2="364.58" stroke="#007968" stroke-width="3.6" stroke-dasharray="none"/>
+<line x1="855.00" x2="1003.00" y1="364.58" y2="205.99" stroke="#007968" stroke-width="3.6" stroke-dasharray="none"/>
+<circle cx="707.00" cy="424.06" r="5.8" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="855.00" cy="364.58" r="5.8" fill="#007968" stroke="white" stroke-width="2"/>
+<circle cx="1003.00" cy="205.99" r="5.8" fill="#007968" stroke="white" stroke-width="2"/>
+<text x="1018.00" y="211.99" font-size="18" fill="#007968" font-weight="700" text-anchor="start">8.024</text>
+<line x1="115.00" x2="263.00" y1="490.67" y2="490.67" stroke="#ab4a21" stroke-width="3.6" stroke-dasharray="8 6"/>
+<line x1="263.00" x2="411.00" y1="490.67" y2="468.41" stroke="#ab4a21" stroke-width="3.6" stroke-dasharray="8 6"/>
+<line x1="411.00" x2="559.00" y1="468.41" y2="462.15" stroke="#ab4a21" stroke-width="3.6" stroke-dasharray="8 6"/>
+<line x1="559.00" x2="707.00" y1="462.15" y2="456.31" stroke="#ab4a21" stroke-width="3.6" stroke-dasharray="8 6"/>
+<line x1="707.00" x2="855.00" y1="456.31" y2="424.06" stroke="#ab4a21" stroke-width="3.6" stroke-dasharray="8 6"/>
+<line x1="855.00" x2="1003.00" y1="424.06" y2="364.58" stroke="#ab4a21" stroke-width="3.6" stroke-dasharray="8 6"/>
+<circle cx="263.00" cy="490.67" r="5.8" fill="#ab4a21" stroke="white" stroke-width="2"/>
+<circle cx="411.00" cy="468.41" r="5.8" fill="#ab4a21" stroke="white" stroke-width="2"/>
+<circle cx="559.00" cy="462.15" r="5.8" fill="#ab4a21" stroke="white" stroke-width="2"/>
+<circle cx="707.00" cy="456.31" r="5.8" fill="#ab4a21" stroke="white" stroke-width="2"/>
+<circle cx="855.00" cy="424.06" r="5.8" fill="#ab4a21" stroke="white" stroke-width="2"/>
+<circle cx="1003.00" cy="364.58" r="5.8" fill="#ab4a21" stroke="white" stroke-width="2"/>
+<text x="1018.00" y="370.58" font-size="18" fill="#ab4a21" font-weight="700" text-anchor="start">4.248</text>
+<text x="681.00" y="389.00" font-size="17" fill="#007968" font-weight="700" text-anchor="end">2.832 GW</text>
+<line x1="687.00" x2="704.00" y1="391.00" y2="419.06" stroke="#007968" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="610.00" font-size="19" fill="#102f43" font-weight="700" text-anchor="start">PORTS-Pike buildout</text>
+<text x="115.00" y="640.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="start">Modeled through 2030</text>
+<text x="115.00" y="664.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="start">Contract targets in 2031–32</text>
+<rect x="433.00" y="596.00" width="120.00" height="84.00" rx="4" fill="#f2f6f8"/>
+<text x="493.00" y="618.00" font-size="15" fill="#102f43" font-weight="600" text-anchor="middle">2028</text>
+<text x="493.00" y="643.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">0.472 GW</text>
+<text x="493.00" y="665.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">1 building</text>
+<rect x="562.00" y="596.00" width="120.00" height="84.00" rx="4" fill="#f2f6f8"/>
+<text x="622.00" y="618.00" font-size="15" fill="#102f43" font-weight="600" text-anchor="middle">2029</text>
+<text x="622.00" y="643.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">1.416 GW</text>
+<text x="622.00" y="665.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">3 buildings</text>
+<rect x="691.00" y="596.00" width="120.00" height="84.00" rx="4" fill="#f2f6f8"/>
+<text x="751.00" y="618.00" font-size="15" fill="#102f43" font-weight="600" text-anchor="middle">2030</text>
+<text x="751.00" y="643.00" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">2.832 GW</text>
+<text x="751.00" y="665.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">6 buildings</text>
+<rect x="820.00" y="596.00" width="120.00" height="84.00" rx="4" fill="#e5f2ef"/>
+<text x="880.00" y="618.00" font-size="15" fill="#007968" font-weight="600" text-anchor="middle">2031</text>
+<text x="880.00" y="643.00" font-size="17" fill="#007968" font-weight="700" text-anchor="middle">4.248 GW</text>
+<text x="880.00" y="665.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">9 buildings</text>
+<rect x="949.00" y="596.00" width="120.00" height="84.00" rx="4" fill="#e5f2ef"/>
+<text x="1009.00" y="618.00" font-size="15" fill="#007968" font-weight="600" text-anchor="middle">2032</text>
+<text x="1009.00" y="643.00" font-size="17" fill="#007968" font-weight="700" text-anchor="middle">8.024 GW</text>
+<text x="1009.00" y="665.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">17 buildings</text>
+<rect x="46.00" y="705.00" width="1068.00" height="78.00" rx="6" fill="#e5f2ef"/>
+<rect x="46.00" y="705.00" width="5.00" height="78.00" rx="0" fill="#007968"/>
+<text x="64.00" y="735.00" font-size="19" fill="#102f43" font-weight="700" text-anchor="start">8.024 GW of IT and about 10 GW of gross power describe the same Ohio project.</text>
+<text x="64.00" y="763.00" font-size="16" fill="#526a7a" font-weight="400" text-anchor="start">SB Energy lists 17 buildings of 472 MW each. Contracts and target dates do not establish that power will be delivered.</text>
+<line x1="46.00" x2="1114.00" y1="805.00" y2="805.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="46.00" y="831.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Ohio targets follow the SB Energy S-1/A. The blue and green paths coincide through 2029. No later sites are assumed.</text>
+<text x="46.00" y="856.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Epoch AI  /  AI data centers  ·  14 Dec 2026 snapshot  ·  CC BY 4.0     |     Event Horizon Fund calculations</text>
+</svg></figure>
+<div class="links"><a href="ohio_cases.png">PNG scenarios</a><a href="ohio_scenario.csv">Ohio assumptions</a></div>
+<figure id="all"><svg xmlns="http://www.w3.org/2000/svg" width="1160" height="880" viewBox="0 0 1160 880" role="img" aria-labelledby="title5" font-family="Segoe UI, Arial, sans-serif"><title id="title5">Where could another 25 GW come from?</title>
+<rect x="0.00" y="0.00" width="1160.00" height="880.00" rx="0" fill="#ffffff"/>
+<rect x="0.00" y="0.00" width="1160.00" height="8.00" rx="0" fill="#007968"/>
+<text x="46.00" y="45.00" font-size="15" fill="#007968" font-weight="700" text-anchor="start">EVENT HORIZON FUND    /    ALL TRACKED CAMPUSES</text>
+<text x="1114.00" y="45.00" font-size="15" fill="#526a7a" font-weight="600" text-anchor="end">21 DEC 2026      •      05 / 05</text>
+<text x="45.00" y="97.00" font-size="38" fill="#102f43" font-weight="700" text-anchor="start">Where could another 25 GW come from?</text>
+<text x="46.00" y="133.00" font-size="19" fill="#526a7a" font-weight="400" text-anchor="start">Combined IT capacity of the 101 campuses in the December snapshot. PORTS-Pike is excluded from this view.</text>
+<rect x="55.00" y="166.00" width="22.00" height="14.00" rx="2" fill="#007968"/>
+<text x="87.00" y="179.00" font-size="16" fill="#007968" font-weight="600" text-anchor="start">IT capacity online</text>
+<rect x="365.00" y="166.00" width="22.00" height="14.00" rx="2" fill="#3062ad"/>
+<text x="397.00" y="179.00" font-size="16" fill="#3062ad" font-weight="600" text-anchor="start">Expansions at operating sites</text>
+<rect x="762.00" y="166.00" width="22.00" height="14.00" rx="2" fill="#ab4a21"/>
+<text x="794.00" y="179.00" font-size="16" fill="#ab4a21" font-weight="600" text-anchor="start">Sites awaiting first service</text>
+<line x1="86.00" x2="1110.00" y1="590.00" y2="590.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="595.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">0</text>
+<line x1="86.00" x2="1110.00" y1="510.00" y2="510.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="515.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">10</text>
+<line x1="86.00" x2="1110.00" y1="430.00" y2="430.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="435.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">20</text>
+<line x1="86.00" x2="1110.00" y1="350.00" y2="350.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="355.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">30</text>
+<line x1="86.00" x2="1110.00" y1="270.00" y2="270.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="275.00" font-size="16" fill="#526a7a" font-weight="500" text-anchor="end">40</text>
+<text x="85.00" y="222.00" font-size="16" fill="#526a7a" font-weight="600" text-anchor="start">GW</text>
+<line x1="598.00" x2="598.00" y1="210.00" y2="626.00" stroke="#526a7a" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="580.00" y="224.00" font-size="16" fill="#007968" font-weight="600" text-anchor="end">Historical estimates</text>
+<text x="618.00" y="224.00" font-size="16" fill="#3062ad" font-weight="600" text-anchor="start">Scheduled delivery</text>
+<rect x="111.00" y="586.79" width="78.00" height="3.21" rx="0" fill="#007968"/>
+<rect x="111.00" y="586.79" width="78.00" height="0.00" rx="0" fill="#3062ad"/>
+<rect x="111.00" y="586.79" width="78.00" height="0.00" rx="0" fill="#ab4a21"/>
+<text x="150.00" y="575.79" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">0.40</text>
+<text x="150.00" y="619.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="middle">2023</text>
+<text x="150.00" y="648.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">6 sites</text>
+<rect x="239.00" y="573.85" width="78.00" height="16.15" rx="0" fill="#007968"/>
+<rect x="239.00" y="573.85" width="78.00" height="0.00" rx="0" fill="#3062ad"/>
+<rect x="239.00" y="573.85" width="78.00" height="0.00" rx="0" fill="#ab4a21"/>
+<text x="278.00" y="562.85" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">2.02</text>
+<text x="278.00" y="619.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="middle">2024</text>
+<text x="278.00" y="648.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">23 sites</text>
+<rect x="367.00" y="533.94" width="78.00" height="56.06" rx="0" fill="#007968"/>
+<text x="406.00" y="567.97" font-size="16" fill="white" font-weight="600" text-anchor="middle">7.0</text>
+<rect x="367.00" y="533.94" width="78.00" height="0.00" rx="0" fill="#3062ad"/>
+<rect x="367.00" y="533.94" width="78.00" height="0.00" rx="0" fill="#ab4a21"/>
+<text x="406.00" y="522.94" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">7.01</text>
+<text x="406.00" y="619.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="middle">2025</text>
+<text x="406.00" y="648.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">48 sites</text>
+<rect x="495.00" y="458.46" width="78.00" height="131.54" rx="0" fill="#007968"/>
+<text x="534.00" y="530.23" font-size="16" fill="white" font-weight="600" text-anchor="middle">16.4</text>
+<rect x="495.00" y="458.46" width="78.00" height="0.00" rx="0" fill="#3062ad"/>
+<rect x="495.00" y="458.46" width="78.00" height="0.00" rx="0" fill="#ab4a21"/>
+<text x="534.00" y="447.46" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">16.44</text>
+<text x="534.00" y="619.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="middle">Dec 2026</text>
+<text x="534.00" y="648.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">81 sites</text>
+<rect x="623.00" y="458.46" width="78.00" height="131.54" rx="0" fill="#007968"/>
+<text x="662.00" y="530.23" font-size="16" fill="white" font-weight="600" text-anchor="middle">16.4</text>
+<rect x="623.00" y="417.85" width="78.00" height="40.61" rx="0" fill="#3062ad"/>
+<rect x="623.00" y="375.22" width="78.00" height="42.63" rx="0" fill="#ab4a21"/>
+<text x="662.00" y="364.22" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">26.85</text>
+<text x="662.00" y="619.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="middle">2027</text>
+<text x="662.00" y="648.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">96 sites</text>
+<rect x="751.00" y="458.46" width="78.00" height="131.54" rx="0" fill="#007968"/>
+<text x="790.00" y="530.23" font-size="16" fill="white" font-weight="600" text-anchor="middle">16.4</text>
+<rect x="751.00" y="381.55" width="78.00" height="76.91" rx="0" fill="#3062ad"/>
+<text x="790.00" y="426.01" font-size="16" fill="white" font-weight="600" text-anchor="middle">9.6</text>
+<rect x="751.00" y="283.90" width="78.00" height="97.65" rx="0" fill="#ab4a21"/>
+<text x="790.00" y="338.73" font-size="16" fill="white" font-weight="600" text-anchor="middle">12.2</text>
+<text x="790.00" y="272.90" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">38.26</text>
+<text x="790.00" y="619.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="middle">2028</text>
+<text x="790.00" y="648.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">101 sites</text>
+<rect x="879.00" y="458.46" width="78.00" height="131.54" rx="0" fill="#007968"/>
+<text x="918.00" y="530.23" font-size="16" fill="white" font-weight="600" text-anchor="middle">16.4</text>
+<rect x="879.00" y="370.71" width="78.00" height="87.75" rx="0" fill="#3062ad"/>
+<text x="918.00" y="420.59" font-size="16" fill="white" font-weight="600" text-anchor="middle">11.0</text>
+<rect x="879.00" y="264.32" width="78.00" height="106.39" rx="0" fill="#ab4a21"/>
+<text x="918.00" y="323.51" font-size="16" fill="white" font-weight="600" text-anchor="middle">13.3</text>
+<text x="918.00" y="253.32" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">40.71</text>
+<text x="918.00" y="619.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="middle">2029</text>
+<text x="918.00" y="648.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">101 sites</text>
+<rect x="1007.00" y="458.46" width="78.00" height="131.54" rx="0" fill="#007968"/>
+<text x="1046.00" y="530.23" font-size="16" fill="white" font-weight="600" text-anchor="middle">16.4</text>
+<rect x="1007.00" y="363.94" width="78.00" height="94.52" rx="0" fill="#3062ad"/>
+<text x="1046.00" y="417.20" font-size="16" fill="white" font-weight="600" text-anchor="middle">11.8</text>
+<rect x="1007.00" y="257.55" width="78.00" height="106.39" rx="0" fill="#ab4a21"/>
+<text x="1046.00" y="316.75" font-size="16" fill="white" font-weight="600" text-anchor="middle">13.3</text>
+<text x="1046.00" y="246.55" font-size="17" fill="#102f43" font-weight="700" text-anchor="middle">41.56</text>
+<text x="1046.00" y="619.00" font-size="16" fill="#102f43" font-weight="600" text-anchor="middle">2030</text>
+<text x="1046.00" y="648.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="middle">101 sites</text>
+<rect x="46.00" y="696.00" width="1068.00" height="78.00" rx="6" fill="#e5f2ef"/>
+<rect x="46.00" y="696.00" width="5.00" height="78.00" rx="0" fill="#007968"/>
+<text x="64.00" y="726.00" font-size="19" fill="#102f43" font-weight="700" text-anchor="start">36 operating campuses add 11.82 GW. Another 20 sites add 13.30 GW from zero.</text>
+<text x="64.00" y="754.00" font-size="16" fill="#526a7a" font-weight="400" text-anchor="start">In this schedule the number of campuses at or above 1 GW rises from two to ten. No campus reaches 100 GW.</text>
+<line x1="46.00" x2="1114.00" y1="805.00" y2="805.00" stroke="#d6e2e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="46.00" y="831.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Year-end values except 14 Dec 2026. This fixed set omits future announcements, so the slowdown is partly a coverage effect.</text>
+<text x="46.00" y="856.00" font-size="15" fill="#526a7a" font-weight="400" text-anchor="start">Epoch AI  /  AI data centers  ·  14 Dec 2026 snapshot  ·  CC BY 4.0     |     Event Horizon Fund calculations</text>
+</svg></figure>
+<div class="links"><a href="tracked_capacity.png">PNG totals</a><a href="quarterly.csv">Quarterly data</a></div>
+<section id="sources"><h1>What counts as live?</h1>
+<p><a href="https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity">Epoch AI’s ranking</a> estimates IT capacity that could be used. Its <a href="https://epoch.ai/data/data-centers-documentation/methodology">methodology</a> combines imagery, equipment and public records. It includes selected construction projects. The list omits many smaller, older and unannounced sites. A zero means no capacity credited in the dataset.</p>
+<h2>Evidence of actual operations</h2>
+<ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm">SpaceX</a> describes bringing the first two clusters of Colossus II online. Epoch’s 1.246 GW covers more than those initial clusters.</li>
+<li><a href="https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster">AWS</a> confirms Anthropic workloads on Project Rainier. That covers a network of facilities and does not establish the exact load in New Carlisle.</li>
+<li><a href="https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/">Meta</a> describes training models on Prometheus. <a href="https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/">OpenAI</a> identifies Abilene as the training site for GPT-5.5.</li>
+<li><a href="https://news.microsoft.com/source/features/ai/from-wisconsin-to-atlanta-microsoft-connects-datacenters-to-build-its-first-ai-superfactory/">Microsoft</a> describes operations in Atlanta and <a href="https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/">the first facility in Wisconsin</a>. Later phases have separate dates.</li>
+</ul>
+<h2>What the planned line includes</h2>
+<p>The <a href="announcements.csv">selected announcements</a> trace full site targets. We use the <a href="https://www.yondrgroup.com/newsroom/press-release/yondr-group-powers-up-its-first-data-center-campus-in-malaysia-within-two-years-of-market-entry/">300 MW described by Yondr in 2024</a> for its 2023 power agreement. <a href="https://www.datacenterdynamics.com/en/news/meta-announces-4-million-sq-ft-louisiana-data-center-campus/">Meta’s initial Louisiana plan</a> supplies an approximate 2 GW in 2024 and 2025. Its <a href="https://datacenters.atmeta.com/2026/07/deepening-our-investment-in-richland-parish-louisiana/">5 GW expansion</a> was overtaken by the Ohio agreement in 2026. The early plans are approximate and the two samples have different coverage. These are selected leaders, so larger projects may be missing.</p>
+<h2>Where the forecast ends</h2>
+<p>The last dated Epoch phase is in March 2030. Thereafter we hold that set constant. The extra <a href="https://openai.com/index/openai-joins-ports-pike-project/">Ohio contract</a> is outside this dataset. <a href="https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm">SB Energy’s filing</a> puts the last ready-for-service targets for buildings 1–9 in 2031 and 10–17 in 2032. We assume one, three and six buildings cumulatively at year-end 2028, 2029 and 2030. Delays shift every future milestone, including Ohio, by the selected number of years. Power delivery, commissioning and use may differ from the contracts.</p>
+<p class="note">Adapted from Epoch AI, <a href="https://epoch.ai/data/ai-data-centers">AI data centers</a>, via <a href="https://epoch.ai/data/data_centers/data_centers.zip">the public archive</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Calculations, chart design and delay scenarios by Event Horizon Fund. <a href="README.md">Methods</a> · <a href="../training/AECI_training.html">Training power study</a></p>
+</section>
+</main>
+<script>
+const db={"now": "2026-12-14", "sites": [{"name": "Colossus 2", "place": "TN / MS", "history": [["2025-02-28", 0.0], ["2025-09-08", 0.0], ["2025-10-19", 239.0], ["2026-01-13", 239.0], ["2026-04-06", 490.0], ["2026-06-15", 946.0], ["2026-08-20", 946.0], ["2026-09-16", 1119.0], ["2026-10-06", 1119.0], ["2026-10-28", 1246.0], ["2027-02-05", 1511.0], ["2027-03-05", 1776.0]], "final": 1776.0, "online": 1246.0}, {"name": "Anthropic-Amazon New Carlisle", "place": "IN", "history": [["2024-02-09", 0.0], ["2024-06-10", 0.0], ["2025-05-10", 0.0], ["2025-06-23", 398.0], ["2025-09-26", 398.0], ["2025-10-17", 398.0], ["2025-12-23", 626.0], ["2026-02-09", 626.0], ["2026-03-23", 910.0], ["2026-06-03", 910.0], ["2026-10-19", 1037.0], ["2028-03-17", 1925.0]], "final": 1925.0, "online": 1037.0}, {"name": "Meta Prometheus", "place": "OH", "history": [["2022-04-14", 0.0], ["2025-06-01", 0.0], ["2025-07-01", 176.0], ["2025-09-20", 230.0], ["2025-10-14", 306.0], ["2026-01-18", 544.0], ["2026-03-12", 544.0], ["2026-05-18", 544.0], ["2026-08-31", 646.0], ["2026-11-30", 833.0], ["2027-01-15", 897.0], ["2027-02-28", 995.0], ["2027-04-15", 1059.0], ["2027-05-06", 1213.0], ["2027-07-14", 1277.0], ["2027-09-30", 1421.0], ["2028-07-01", 1421.0]], "final": 1421.0, "online": 833.0}, {"name": "OpenAI Stargate Abilene", "place": "TX", "history": [["2024-05-31", 0.0], ["2025-06-28", 0.0], ["2025-09-26", 103.0], ["2025-12-24", 206.0], ["2026-01-15", 206.0], ["2026-03-24", 206.0], ["2026-05-23", 412.0], ["2026-07-28", 412.0], ["2026-09-10", 618.0], ["2026-11-01", 824.0]], "final": 824.0, "online": 824.0}, {"name": "Microsoft Fairwater Atlanta", "place": "GA", "history": [["2023-04-09", 0.0], ["2025-10-14", 321.0], ["2026-02-13", 321.0], ["2026-05-15", 321.0], ["2026-06-14", 636.0]], "final": 636.0, "online": 636.0}, {"name": "DayOne Nusajaya", "place": "Malaysia", "history": [["2023-06-01", 0.0], ["2024-12-31", 50.0], ["2026-01-22", 240.0], ["2026-04-05", 240.0], ["2026-10-02", 473.0]], "final": 473.0, "online": 473.0}, {"name": "DayOne Kempas", "place": "Malaysia", "history": [["2023-11-11", 0.0], ["2025-09-15", 0.0], ["2026-01-22", 80.197707], ["2026-06-01", 223.248528], ["2026-08-10", 223.248528], ["2026-09-01", 322.470096], ["2026-10-01", 421.691664]], "final": 421.691664, "online": 421.691664}, {"name": "Microsoft Fairwater Wisconsin", "place": "WI", "history": [["2023-07-14", 0.0], ["2025-09-26", 0.0], ["2026-01-28", 0.0], ["2026-04-16", 369.0], ["2026-05-15", 369.0], ["2026-10-23", 369.0], ["2028-09-01", 737.0], ["2029-02-01", 1657.0], ["2030-03-30", 2347.0]], "final": 2347.0, "online": 369.0}, {"name": "Google Pryor (North)", "place": "OK", "history": [["2019-08-01", 0.0], ["2024-07-19", 53.0], ["2025-01-28", 53.0], ["2025-10-19", 53.0], ["2026-05-26", 53.0], ["2026-09-06", 368.0]], "final": 368.0, "online": 368.0}, {"name": "Colossus 1", "place": "TN", "history": [["2024-04-24", 0.0], ["2024-08-11", 35.0], ["2024-09-02", 139.0], ["2025-02-17", 278.0], ["2025-03-06", 278.0], ["2025-07-22", 340.0], ["2025-09-17", 268.0], ["2025-10-19", 268.0], ["2025-11-07", 340.0], ["2026-02-11", 340.0], ["2026-05-06", 340.0], ["2026-06-01", 340.0], ["2026-06-15", 340.0]], "final": 340.0, "online": 340.0}, {"name": "Google New Albany", "place": "United States", "history": [["2021-03-01", 0.0], ["2024-04-20", 67.0], ["2024-09-13", 144.0], ["2025-06-01", 222.0], ["2025-10-14", 333.0], ["2026-01-18", 333.0], ["2026-03-12", 333.0], ["2026-05-18", 333.0]], "final": 333.0, "online": 333.0}, {"name": "Google Columbus", "place": "United States", "history": [["2021-10-01", 0.0], ["2023-07-01", 0.0], ["2024-04-01", 65.0], ["2025-03-01", 130.0], ["2025-10-01", 216.0], ["2026-02-21", 216.0], ["2026-05-01", 303.0], ["2026-08-05", 303.0], ["2027-07-01", 386.0]], "final": 386.0, "online": 303.0}, {"name": "Amazon Madison Mega Site", "place": "United States", "history": [["2023-10-02", 0.0], ["2025-03-11", 0.0], ["2025-06-23", 284.0], ["2025-10-04", 284.0], ["2026-06-04", 284.0], ["2027-03-01", 284.0], ["2028-03-15", 683.0]], "final": 683.0, "online": 284.0}, {"name": "CoreWeave Denton TX", "place": "United States", "history": [["2024-11-01", 0.0], ["2025-05-31", 8.0], ["2025-12-31", 67.0], ["2026-02-23", 131.0], ["2026-03-02", 131.0], ["2026-07-03", 262.0], ["2026-09-01", 262.0], ["2027-05-31", 282.0]], "final": 282.0, "online": 262.0}, {"name": "Bridge Data Centres MY06", "place": "Malaysia", "history": [["2021-10-01", 0.0], ["2022-12-31", 19.0], ["2023-03-01", 19.0], ["2023-05-30", 61.0], ["2024-11-05", 114.0], ["2025-02-09", 114.0], ["2025-05-25", 243.0], ["2025-09-23", 243.0], ["2026-03-03", 243.0], ["2026-09-13", 243.0]], "final": 243.0, "online": 243.0}, {"name": "Google Bristow", "place": "United States", "history": [["2021-07-01", 0.0], ["2024-04-29", 87.0], ["2025-04-29", 174.0], ["2026-05-20", 238.0]], "final": 238.0, "online": 238.0}, {"name": "QTS Richmond 1", "place": "United States", "history": [["2023-09-01", 0.0], ["2023-11-02", 0.0], ["2024-01-29", 47.0], ["2024-06-23", 94.0], ["2025-02-04", 142.0], ["2025-06-03", 190.0], ["2025-11-19", 238.0], ["2025-12-31", 238.0], ["2026-02-13", 238.0]], "final": 238.0, "online": 238.0}, {"name": "Google Papillion", "place": "United States", "history": [["2020-03-04", 0.0], ["2022-10-16", 0.0], ["2023-01-23", 79.0], ["2024-02-15", 79.0], ["2024-08-03", 237.0], ["2025-11-03", 237.0], ["2026-05-04", 237.0]], "final": 237.0, "online": 237.0}, {"name": "Google Omaha", "place": "United States", "history": [["2021-11-25", 0.0], ["2024-04-08", 79.0], ["2024-07-29", 79.0], ["2024-11-19", 158.0], ["2025-03-16", 158.0], ["2025-04-21", 158.0], ["2025-10-21", 158.0], ["2026-05-15", 158.0], ["2026-06-30", 237.0], ["2028-01-23", 316.0], ["2028-07-23", 395.0]], "final": 395.0, "online": 237.0}, {"name": "Google Council Bluffs (East)", "place": "United States", "history": [["2022-09-06", 0.0], ["2024-11-19", 79.0], ["2025-06-15", 158.0], ["2025-07-19", 158.0], ["2026-01-11", 158.0], ["2026-07-07", 237.0]], "final": 237.0, "online": 237.0}, {"name": "Amazon Ridgeland", "place": "United States", "history": [["2024-02-24", 0.0], ["2025-10-04", 0.0], ["2026-05-15", 228.0], ["2027-02-09", 284.0], ["2028-09-29", 840.0]], "final": 840.0, "online": 228.0}, {"name": "VNET Bayin Ulanqab", "place": "China", "history": [["2024-03-25", 0.0], ["2025-02-05", 0.0], ["2025-07-01", 38.0], ["2025-08-01", 38.0], ["2025-11-01", 171.0], ["2025-12-01", 221.0], ["2026-03-05", 221.0], ["2026-05-06", 221.0], ["2027-09-01", 700.0]], "final": 700.0, "online": 221.0}, {"name": "AWS New Albany", "place": "United States", "history": [["2022-06-01", 0.0], ["2024-12-01", 113.0], ["2026-03-12", 213.0], ["2026-05-18", 213.0], ["2027-07-01", 338.0]], "final": 338.0, "online": 213.0}, {"name": "Anthropic Lake Mariner", "place": "United States", "history": [["2025-06-11", 0.0], ["2026-03-02", 0.0], ["2026-05-31", 42.0], ["2026-07-23", 42.0], ["2026-10-31", 210.0], ["2027-03-31", 378.0]], "final": 378.0, "online": 210.0}, {"name": "Microsoft Goodyear", "place": "United States", "history": [["2021-06-21", 0.0], ["2023-04-24", 40.0], ["2025-01-16", 81.0], ["2025-09-01", 202.0], ["2025-11-12", 202.0], ["2026-04-27", 202.0]], "final": 202.0, "online": 202.0}, {"name": "OpenAI Stargate UAE", "place": "UAE", "history": [["2025-06-09", 0.0], ["2025-11-16", 0.0], ["2026-12-01", 200.0], ["2028-01-01", 1000.0]], "final": 1000.0, "online": 200.0}, {"name": "Huawei Wuhu", "place": "China", "history": [["2022-12-01", 0.0], ["2025-01-01", 44.0], ["2025-03-01", 118.0], ["2025-11-01", 156.0], ["2026-01-24", 156.0], ["2026-06-01", 156.0], ["2026-08-06", 156.0], ["2026-11-01", 197.0], ["2026-12-31", 360.0], ["2027-12-01", 453.0]], "final": 453.0, "online": 197.0}, {"name": "Microsoft Project Osmium", "place": "United States", "history": [["2018-12-18", 0.0], ["2021-01-01", 48.0], ["2023-06-30", 95.0], ["2025-03-01", 190.0], ["2025-10-08", 190.0], ["2026-06-16", 190.0]], "final": 190.0, "online": 190.0}, {"name": "Google Mesa", "place": "United States", "history": [["2023-08-01", 0.0], ["2025-07-01", 90.0], ["2025-09-07", 90.0], ["2026-05-15", 90.0], ["2026-08-15", 183.0]], "final": 183.0, "online": 183.0}, {"name": "Meta-QTS Hillsboro 2", "place": "United States", "history": [["2021-04-01", 0.0], ["2023-04-29", 0.0], ["2023-08-02", 45.0], ["2024-11-08", 180.0], ["2025-04-14", 180.0], ["2026-04-17", 180.0]], "final": 180.0, "online": 180.0}, {"name": "QTS Richmond 2", "place": "United States", "history": [["2022-04-01", 0.0], ["2024-01-29", 0.0], ["2024-06-23", 0.0], ["2025-02-04", 72.0], ["2025-11-19", 72.0], ["2025-12-31", 144.0], ["2026-02-13", 144.0], ["2026-05-14", 180.0]], "final": 180.0, "online": 180.0}, {"name": "Meta Temple", "place": "United States", "history": [["2022-04-01", 0.0], ["2023-02-05", 0.0], ["2023-04-01", 0.0], ["2025-11-15", 0.0], ["2025-12-09", 152.0], ["2026-02-24", 152.0], ["2026-09-30", 178.0]], "final": 178.0, "online": 178.0}, {"name": "Meta Rosemount", "place": "United States", "history": [["2024-02-01", 0.0], ["2026-03-21", 0.0], ["2026-06-19", 178.0]], "final": 178.0, "online": 178.0}, {"name": "Meta Jeffersonville", "place": "United States", "history": [["2024-02-01", 0.0], ["2026-03-06", 0.0], ["2026-06-04", 178.0]], "final": 178.0, "online": 178.0}, {"name": "Google Fort Wayne", "place": "United States", "history": [["2024-03-01", 0.0], ["2024-09-13", 0.0], ["2025-06-10", 0.0], ["2025-10-01", 0.0], ["2026-03-01", 0.0], ["2026-08-19", 0.0], ["2026-12-01", 173.0], ["2027-03-31", 345.0], ["2027-08-28", 518.0], ["2028-01-25", 690.0], ["2028-06-23", 863.0]], "final": 863.0, "online": 173.0}, {"name": "Huawei Horinger", "place": "China", "history": [["2023-10-08", 0.0], ["2025-02-24", 0.0], ["2025-06-08", 0.0], ["2025-06-11", 42.4], ["2026-03-05", 42.4], ["2026-05-12", 86.8], ["2026-06-07", 86.8], ["2026-08-18", 169.9], ["2026-12-22", 216.4], ["2028-02-17", 351.1]], "final": 351.1, "online": 169.9}, {"name": "Alibaba Zhangbei", "place": "China", "history": [["2024-05-01", 0.0], ["2025-09-17", 85.0], ["2025-12-23", 85.0], ["2026-01-03", 169.0]], "final": 169.0, "online": 169.0}, {"name": "Google Storey County", "place": "United States", "history": [["2019-03-18", 0.0], ["2023-08-30", 81.0], ["2025-03-11", 81.0], ["2025-06-30", 161.0], ["2025-09-28", 161.0], ["2026-04-13", 161.0], ["2027-06-30", 300.0]], "final": 300.0, "online": 161.0}, {"name": "Google Red Oak", "place": "United States", "history": [["2023-03-01", 0.0], ["2025-08-25", 77.0], ["2026-02-06", 77.0], ["2026-12-01", 154.0]], "final": 154.0, "online": 154.0}, {"name": "Google The Dalles", "place": "United States", "history": [["2023-03-01", 0.0], ["2025-03-07", 77.0], ["2026-04-29", 154.0]], "final": 154.0, "online": 154.0}, {"name": "Meta Montgomery", "place": "United States", "history": [["2024-03-01", 0.0], ["2025-07-04", 0.0], ["2026-03-20", 0.0], ["2026-06-18", 153.0], ["2027-02-02", 204.0], ["2027-02-23", 358.0]], "final": 358.0, "online": 153.0}, {"name": "Meta Kuna", "place": "United States", "history": [["2022-07-01", 0.0], ["2026-03-15", 0.0], ["2026-06-01", 152.0]], "final": 152.0, "online": 152.0}, {"name": "Meta Cheyenne", "place": "United States", "history": [["2024-05-01", 0.0], ["2025-01-30", 0.0], ["2026-03-22", 0.0], ["2026-07-25", 152.0], ["2027-02-15", 207.0]], "final": 207.0, "online": 152.0}, {"name": "Meta Huntsville", "place": "United States", "history": [["2021-12-13", 0.0], ["2025-03-03", 0.0], ["2025-11-04", 0.0], ["2026-02-02", 0.0], ["2026-03-04", 78.0], ["2026-06-02", 146.0]], "final": 146.0, "online": 146.0}, {"name": "QTS Richmond 3", "place": "United States", "history": [["2024-04-01", 0.0], ["2025-02-04", 0.0], ["2025-11-19", 0.0], ["2025-12-31", 0.0], ["2026-02-13", 48.0], ["2026-05-14", 144.0], ["2027-02-13", 240.0]], "final": 240.0, "online": 144.0}, {"name": "Google Lincoln", "place": "United States", "history": [["2023-06-01", 0.0], ["2025-10-23", 0.0], ["2026-05-12", 141.0], ["2027-10-01", 283.0]], "final": 283.0, "online": 141.0}, {"name": "Google Lancaster", "place": "United States", "history": [["2021-10-01", 0.0], ["2024-01-01", 68.0], ["2025-09-11", 68.0], ["2025-10-31", 137.0], ["2026-03-12", 137.0]], "final": 137.0, "online": 137.0}, {"name": "Meta Eagle Mountain", "place": "United States", "history": [["2023-08-01", 0.0], ["2025-09-08", 0.0], ["2025-12-07", 133.0], ["2026-05-02", 133.0]], "final": 133.0, "online": 133.0}, {"name": "Coreweave Helios", "place": "United States", "history": [["2025-05-01", 0.0], ["2025-08-27", 0.0], ["2026-04-04", 0.0], ["2026-06-17", 0.0], ["2026-08-30", 132.0], ["2028-01-01", 396.0], ["2029-01-01", 528.0]], "final": 528.0, "online": 132.0}, {"name": "Meta Aiken", "place": "United States", "history": [["2024-03-01", 0.0], ["2026-04-08", 0.0], ["2026-08-07", 69.0], ["2026-11-05", 129.0]], "final": 129.0, "online": 129.0}, {"name": "Meta Los Lunas", "place": "United States", "history": [["2024-07-24", 0.0], ["2026-03-01", 87.0], ["2026-07-28", 87.0], ["2026-10-26", 118.0], ["2028-01-01", 218.0]], "final": 218.0, "online": 118.0}, {"name": "Envision Galaxy Ulanqab", "place": "China", "history": [["2025-08-01", 0.0], ["2026-05-11", 0.0], ["2026-08-06", 0.0], ["2026-09-05", 0.0], ["2026-11-01", 118.0], ["2027-07-01", 235.0], ["2027-12-01", 470.0]], "final": 470.0, "online": 118.0}, {"name": "YTL Johor", "place": "Malaysia", "history": [["2023-11-01", 0.0], ["2025-11-03", 20.0], ["2026-03-14", 100.0], ["2026-05-15", 113.0], ["2026-07-13", 113.0], ["2028-08-01", 284.0]], "final": 284.0, "online": 113.0}, {"name": "AWS Berwick", "place": "United States", "history": [["2021-07-01", 0.0], ["2023-01-17", 0.0], ["2024-03-04", 0.0], ["2024-06-01", 0.0], ["2025-09-09", 47.0], ["2026-01-07", 77.0], ["2026-03-12", 77.0], ["2026-05-05", 77.0], ["2026-08-01", 108.0], ["2027-08-01", 169.0]], "final": 169.0, "online": 108.0}, {"name": "China Unicom Hohhot", "place": "China", "history": [["2023-03-30", 0.0], ["2024-07-30", 0.0], ["2024-12-31", 4.0], ["2025-08-31", 20.0], ["2025-10-06", 21.0], ["2026-07-31", 105.0], ["2026-09-18", 105.0], ["2026-12-31", 147.0], ["2027-08-15", 413.0]], "final": 413.0, "online": 105.0}, {"name": "Google Kansas City East", "place": "United States", "history": [["2023-12-01", 0.0], ["2024-03-01", 0.0], ["2024-10-01", 0.0], ["2025-07-01", 0.0], ["2025-11-01", 0.0], ["2026-04-16", 0.0], ["2026-08-01", 105.0]], "final": 105.0, "online": 105.0}, {"name": "Google Midlothian", "place": "United States", "history": [["2023-11-28", 0.0], ["2024-10-01", 0.0], ["2026-04-19", 69.0], ["2026-07-01", 103.0]], "final": 103.0, "online": 103.0}, {"name": "Google Waltham Cross", "place": "United Kingdom", "history": [["2024-01-01", 0.0], ["2025-09-01", 88.0], ["2026-04-23", 88.0]], "final": 88.0, "online": 88.0}, {"name": "Meta Gallatin", "place": "United States", "history": [["2023-09-11", 0.0], ["2026-02-09", 0.0], ["2026-08-24", 87.0]], "final": 87.0, "online": 87.0}, {"name": "STACK Infrastructure NVA02", "place": "United States", "history": [["2019-10-19", 0.0], ["2024-10-01", 85.0], ["2026-02-14", 85.0], ["2028-01-01", 348.0]], "final": 348.0, "online": 85.0}, {"name": "CoreWeave Chester VA", "place": "United States", "history": [["2023-09-18", 0.0], ["2024-01-31", 18.0], ["2024-04-30", 27.0], ["2025-01-22", 27.0], ["2026-05-20", 82.0], ["2027-06-30", 113.0]], "final": 113.0, "online": 82.0}, {"name": "Meta Sarpy", "place": "United States", "history": [["2024-08-01", 0.0], ["2026-05-04", 0.0], ["2026-08-02", 80.0]], "final": 80.0, "online": 80.0}, {"name": "Google Arcola", "place": "United States", "history": [["2024-10-01", 0.0], ["2025-09-08", 0.0], ["2026-04-09", 0.0], ["2026-06-16", 77.0]], "final": 77.0, "online": 77.0}, {"name": "Microsoft SAT40", "place": "United States", "history": [["2018-12-28", 0.0], ["2024-05-24", 47.0], ["2025-12-01", 75.0], ["2026-02-04", 75.0]], "final": 75.0, "online": 75.0}, {"name": "Nebius Mantsala", "place": "Finland", "history": [["2024-10-08", 40.0], ["2025-11-14", 40.0], ["2026-03-31", 75.0], ["2026-06-29", 75.0], ["2027-12-31", 145.0]], "final": 145.0, "online": 75.0}, {"name": "Oracle Batam", "place": "Indonesia", "history": [["2022-07-01", 0.0], ["2025-05-15", 33.0], ["2025-06-13", 33.0], ["2025-10-01", 33.0], ["2026-03-19", 33.0], ["2026-04-17", 72.0], ["2026-05-06", 72.0]], "final": 72.0, "online": 72.0}, {"name": "China Mobile Horinger", "place": "China", "history": [["2023-03-01", 0.0], ["2024-08-19", 0.0], ["2025-02-24", 0.0], ["2025-06-11", 0.0], ["2025-08-01", 0.0], ["2026-03-05", 72.0], ["2026-06-07", 72.0], ["2026-08-18", 72.0], ["2027-01-01", 216.0], ["2027-04-01", 269.0], ["2027-07-01", 360.0], ["2028-01-01", 451.0], ["2029-07-01", 754.0]], "final": 754.0, "online": 72.0}, {"name": "CoreWeave Ellendale ND", "place": "United States", "history": [["2023-10-31", 0.0], ["2025-05-28", 0.0], ["2025-08-29", 0.0], ["2025-10-27", 50.0], ["2025-11-24", 68.0], ["2026-03-27", 68.0], ["2026-06-30", 68.0], ["2026-12-31", 88.0], ["2027-06-01", 400.0]], "final": 400.0, "online": 68.0}, {"name": "CoreWeave Marble NC", "place": "United States", "history": [["2024-06-25", 0.0], ["2026-03-13", 36.0], ["2026-04-17", 36.0], ["2026-05-06", 65.0]], "final": 65.0, "online": 65.0}, {"name": "Stream Phoenix", "place": "United States", "history": [["2023-08-01", 0.0], ["2026-01-31", 0.0], ["2026-05-01", 64.0], ["2030-01-01", 220.0]], "final": 220.0, "online": 64.0}, {"name": "Core42 Lake Mariner", "place": "United States", "history": [["2024-10-01", 0.0], ["2025-10-01", 16.0], ["2026-03-02", 16.0], ["2026-03-31", 58.0], ["2026-07-23", 58.0]], "final": 58.0, "online": 58.0}, {"name": "Microsoft-Nebius New Jersey", "place": "United States", "history": [["2024-05-31", 0.0], ["2025-12-15", 0.0], ["2026-04-15", 50.0], ["2026-07-12", 50.0]], "final": 50.0, "online": 50.0}, {"name": "Microsoft SAT14", "place": "United States", "history": [["2022-02-18", 0.0], ["2024-07-01", 19.0], ["2025-08-03", 19.0], ["2026-02-28", 19.0], ["2026-03-31", 47.0]], "final": 47.0, "online": 47.0}, {"name": "CoreWeave Norway", "place": "Norway", "history": [["2024-01-23", 0.0], ["2025-07-27", 42.0], ["2026-04-25", 42.0], ["2026-08-15", 42.0]], "final": 42.0, "online": 42.0}, {"name": "Southgate Melbourne", "place": "Australia", "history": [["2022-12-26", 0.0], ["2025-10-28", 0.0], ["2026-05-11", 0.0], ["2026-08-09", 41.0]], "final": 41.0, "online": 41.0}, {"name": "Start Campus Sines Data Campus", "place": "Portugal", "history": [["2022-01-01", 0.0], ["2024-10-31", 0.0], ["2026-04-03", 33.0], ["2026-08-16", 33.0], ["2027-09-30", 233.0]], "final": 233.0, "online": 33.0}, {"name": "Vantage TX1", "place": "United States", "history": [["2023-12-15", 0.0], ["2026-02-15", 32.0], ["2027-08-31", 128.0]], "final": 128.0, "online": 32.0}, {"name": "Mistral Bruyères-le-Châtel", "place": "France", "history": [["2023-04-05", 0.0], ["2026-06-30", 31.0], ["2026-07-04", 31.0]], "final": 31.0, "online": 31.0}, {"name": "CoreWeave Dalton 1 & 2", "place": "United States", "history": [["2024-06-03", 0.0], ["2025-05-01", 0.0], ["2025-08-29", 0.0], ["2026-02-20", 28.0]], "final": 28.0, "online": 28.0}, {"name": "xAI QTS Atlanta", "place": "United States", "history": [["2024-01-23", 0.0], ["2025-02-20", 17.32971], ["2025-08-21", 17.32971], ["2026-07-10", 17.32971]], "final": 17.32971, "online": 17.32971}, {"name": "Nscale Keflavik", "place": "Iceland", "history": [["2022-07-08", 0.0], ["2023-05-01", 0.0], ["2026-01-23", 0.0], ["2026-04-23", 5.11], ["2026-06-30", 5.11], ["2026-07-27", 5.11], ["2026-12-31", 10.21]], "final": 10.21, "online": 5.11}, {"name": "Microsoft Narvik Norway", "place": "Norway", "history": [["2023-07-01", 0.0], ["2025-06-27", 0.0], ["2025-08-01", 0.0], ["2026-05-31", 0.0], ["2026-07-05", 0.0], ["2026-12-31", 92.0]], "final": 92.0, "online": 0.0}, {"name": "QTS Eagle Mountain", "place": "United States", "history": [["2024-04-01", 0.0], ["2026-05-02", 0.0], ["2026-12-31", 203.0], ["2027-07-01", 304.0]], "final": 304.0, "online": 0.0}, {"name": "Google Cedar Rapids", "place": "United States", "history": [["2024-05-01", 0.0], ["2025-10-27", 0.0], ["2025-12-29", 0.0], ["2026-04-16", 0.0], ["2026-08-31", 0.0], ["2026-10-23", 0.0], ["2026-12-31", 145.0], ["2027-08-28", 291.0], ["2027-12-26", 436.0], ["2029-03-23", 582.0]], "final": 582.0, "online": 0.0}, {"name": "Meta Bowling Green", "place": "United States", "history": [["2024-11-01", 0.0], ["2026-02-14", 0.0], ["2026-07-30", 0.0], ["2027-02-01", 86.0], ["2027-04-01", 163.0], ["2028-01-01", 422.0]], "final": 422.0, "online": 0.0}, {"name": "CoreWeave Muskogee OK", "place": "United States", "history": [["2024-11-18", 0.0], ["2026-04-09", 0.0], ["2026-06-13", 0.0], ["2026-12-31", 70.0], ["2027-12-31", 153.0]], "final": 153.0, "online": 0.0}, {"name": "QTS Cedar Rapids", "place": "IA", "history": [["2024-12-01", 0.0], ["2025-10-27", 0.0], ["2026-04-16", 0.0], ["2026-05-07", 0.0], ["2026-10-23", 0.0], ["2026-12-31", 448.0], ["2027-11-15", 1133.0]], "final": 1133.0, "online": 0.0}, {"name": "Meta Hyperion", "place": "LA", "history": [["2024-12-20", 0.0], ["2025-10-19", 0.0], ["2026-04-19", 0.0], ["2026-09-19", 0.0], ["2028-12-31", 1117.0], ["2029-12-31", 2064.0]], "final": 2064.0, "online": 0.0}, {"name": "Goodnight", "place": "TX", "history": [["2025-05-19", 0.0], ["2025-10-16", 0.0], ["2025-12-23", 0.0], ["2026-04-16", 0.0], ["2026-09-20", 0.0], ["2027-03-15", 103.0], ["2027-05-15", 206.0], ["2027-10-01", 1006.0]], "final": 1006.0, "online": 0.0}, {"name": "CoreWeave Lancaster Greenfield site", "place": "United States", "history": [["2025-07-15", 0.0], ["2026-07-13", 0.0], ["2027-06-30", 92.0]], "final": 92.0, "online": 0.0}, {"name": "OpenAI Stargate Shackelford", "place": "TX", "history": [["2025-08-01", 0.0], ["2026-01-18", 0.0], ["2026-04-14", 0.0], ["2026-09-04", 0.0], ["2027-08-15", 140.0], ["2027-10-19", 280.0], ["2027-11-18", 420.0], ["2028-02-11", 560.0], ["2028-03-08", 700.0], ["2028-04-04", 840.0], ["2028-05-12", 980.0], ["2028-10-17", 1120.0], ["2028-10-18", 1260.0], ["2028-11-11", 1400.0]], "final": 1400.0, "online": 0.0}, {"name": "Anthropic River Bend", "place": "United States", "history": [["2025-09-01", 0.0], ["2026-04-01", 0.0], ["2026-10-09", 0.0], ["2027-09-30", 61.0], ["2027-12-31", 245.0]], "final": 245.0, "online": 0.0}, {"name": "EcoDataCenter 2", "place": "Sweden", "history": [["2025-09-01", 0.0], ["2026-05-09", 0.0], ["2026-08-17", 0.0], ["2027-06-30", 24.0], ["2028-06-30", 48.0]], "final": 48.0, "online": 0.0}, {"name": "Anthropic Barber Lake", "place": "United States", "history": [["2025-09-18", 0.0], ["2025-11-29", 0.0], ["2026-07-30", 0.0], ["2026-12-30", 168.0], ["2027-04-30", 207.0]], "final": 207.0, "online": 0.0}, {"name": "OpenAI Stargate Milam", "place": "United States", "history": [["2025-09-27", 0.0], ["2026-01-04", 0.0], ["2026-03-23", 0.0], ["2028-12-31", 857.0]], "final": 857.0, "online": 0.0}, {"name": "OpenAI Stargate New Mexico", "place": "NM", "history": [["2025-10-01", 0.0], ["2026-02-06", 0.0], ["2026-06-22", 0.0], ["2028-12-31", 1750.0]], "final": 1750.0, "online": 0.0}, {"name": "OpenAI Stargate Lordstown", "place": "United States", "history": [["2025-10-12", 0.0], ["2026-02-27", 0.0], ["2026-07-30", 0.0], ["2027-03-01", 214.0]], "final": 214.0, "online": 0.0}, {"name": "Crusoe Abilene Expansion", "place": "United States", "history": [["2025-11-02", 0.0], ["2026-01-15", 0.0], ["2027-09-17", 336.0], ["2027-11-11", 672.0]], "final": 672.0, "online": 0.0}, {"name": "Anthropic Abernathy", "place": "United States", "history": [["2025-12-01", 0.0], ["2026-03-01", 0.0], ["2026-05-13", 0.0], ["2026-12-31", 168.0]], "final": 168.0, "online": 0.0}, {"name": "OpenAI Stargate Michigan", "place": "MI", "history": [["2025-12-04", 0.0], ["2026-01-20", 0.0], ["2026-03-12", 0.0], ["2028-12-31", 988.0]], "final": 988.0, "online": 0.0}, {"name": "OpenAI Stargate Wisconsin", "place": "WI", "history": [["2026-01-02", 0.0], ["2026-02-14", 0.0], ["2026-07-24", 0.0], ["2028-12-31", 902.0]], "final": 902.0, "online": 0.0}], "ramp": {"2028": 1, "2029": 3, "2030": 6, "2031": 9, "2032": 17}, "ohio": "PORTS-Pike · Ohio", "comparison": [{"year": 2023, "as_of": "2023-12-31", "period": "history", "active_campus": "Microsoft Project Osmium", "active_IT_MW": 95.0, "planned_campus": "Yondr Johor", "planned_IT_MW": 300, "active_1yr_late_MW": 95.0, "active_2yr_late_MW": 95.0, "active_excluding_Ohio_MW": 95.0}, {"year": 2024, "as_of": "2024-12-31", "period": "history", "active_campus": "Google Papillion", "active_IT_MW": 237.0, "planned_campus": "Meta Hyperion", "planned_IT_MW": 2000, "active_1yr_late_MW": 237.0, "active_2yr_late_MW": 237.0, "active_excluding_Ohio_MW": 237.0}, {"year": 2025, "as_of": "2025-12-31", "period": "history", "active_campus": "Anthropic-Amazon New Carlisle", "active_IT_MW": 626.0, "planned_campus": "Meta Hyperion", "planned_IT_MW": 2000, "active_1yr_late_MW": 626.0, "active_2yr_late_MW": 626.0, "active_excluding_Ohio_MW": 626.0}, {"year": 2026, "as_of": "2026-12-14", "period": "history", "active_campus": "Colossus 2", "active_IT_MW": 1246.0, "planned_campus": "PORTS-Pike", "planned_IT_MW": 8024, "active_1yr_late_MW": 1246.0, "active_2yr_late_MW": 1246.0, "active_excluding_Ohio_MW": 1246.0}, {"year": 2027, "as_of": "2027-12-31", "period": "scenario", "active_campus": "Colossus 2", "active_IT_MW": 1776.0, "planned_campus": "Hypothetical future target", "planned_IT_MW": 9724, "active_1yr_late_MW": 1246.0, "active_2yr_late_MW": 1246.0, "active_excluding_Ohio_MW": 1776.0}, {"year": 2028, "as_of": "2028-12-31", "period": "scenario", "active_campus": "Anthropic-Amazon New Carlisle", "active_IT_MW": 1925.0, "planned_campus": "Hypothetical future target", "planned_IT_MW": 11424, "active_1yr_late_MW": 1776.0, "active_2yr_late_MW": 1246.0, "active_excluding_Ohio_MW": 1925.0}, {"year": 2029, "as_of": "2029-12-31", "period": "scenario", "active_campus": "Meta Hyperion", "active_IT_MW": 2064.0, "planned_campus": "Hypothetical future target", "planned_IT_MW": 13124, "active_1yr_late_MW": 1925.0, "active_2yr_late_MW": 1776.0, "active_excluding_Ohio_MW": 2064.0}, {"year": 2030, "as_of": "2030-12-31", "period": "scenario", "active_campus": "PORTS-Pike · Ohio", "active_IT_MW": 2832, "planned_campus": "Hypothetical future target", "planned_IT_MW": 14824, "active_1yr_late_MW": 2064.0, "active_2yr_late_MW": 1925.0, "active_excluding_Ohio_MW": 2347.0}, {"year": 2031, "as_of": "2031-12-31", "period": "scenario", "active_campus": "PORTS-Pike · Ohio", "active_IT_MW": 4248, "planned_campus": "Hypothetical future target", "planned_IT_MW": 16524, "active_1yr_late_MW": 2832, "active_2yr_late_MW": 2064.0, "active_excluding_Ohio_MW": 2347.0}, {"year": 2032, "as_of": "2032-12-31", "period": "scenario", "active_campus": "PORTS-Pike · Ohio", "active_IT_MW": 8024, "planned_campus": "Hypothetical future target", "planned_IT_MW": 18224, "active_1yr_late_MW": 4248, "active_2yr_late_MW": 2832, "active_excluding_Ohio_MW": 2347.0}], "step": 1700};
+const id=x=>document.getElementById(x);
+const put=(x,v)=>{id(x).textContent=v};
+const dates=[];
+for(let y=2023;y<=2032;y++){
+ for(const [i,q] of ['03-31','06-30','09-30','12-31'].entries()){
+  if(y===2026&&i===3)dates.push([db.now,'14 Dec 2026']);
+  dates.push([y+'-'+q,'Q'+(i+1)+' '+y]);
+ }
+}
+const fmt=x=>(x/1000).toFixed(3);
+const series=db.comparison;
+const forecastKeys=['active_IT_MW','active_1yr_late_MW','active_2yr_late_MW','active_excluding_Ohio_MW'];
+const descriptions=['the tracked schedule plus assumed Ohio phases','a one-year delay including Ohio','a two-year delay including Ohio','the tracked schedule without Ohio'];
+function updateComparison(){
+ const key=id('delivery').value, rate=Math.round(+id('pace').value*1000);
+ const choice=forecastKeys.indexOf(key), n=+id('atYear').value-2023;
+ const active=series.map(r=>r[key]);
+ const planned=series.map((r,i)=>i<4?r.planned_IT_MW:series[3].planned_IT_MW+(i-3)*rate);
+ const y=mw=>226+50*Math.log2(32000/mw);
+ const planText=rate?'adds '+(rate/1000).toFixed(1)+' GW per year':'holds at 8.024 GW';
+ put('rate',(rate/1000).toFixed(1)+' GW/yr');
+ put('yearDisplay',series[n].year);
+ put('compareAssumption','Active follows '+descriptions[choice]+'. Planned '+planText+'.');
+ for(const [type,values] of [['active',active],['planned',planned]]){
+  const coords=[];
+  for(let i=3;i<values.length;i++){
+   const point=id(type+'Point'+i), height=y(values[i]);
+   point.setAttribute('cy',height.toFixed(2));
+   point.querySelector('title').textContent=series[i].year+' · '+type+' · '+fmt(values[i])+' GW';
+   coords.push((125+102*i)+' '+height.toFixed(2));
+   if(i===7||i===9){
+    put(type+i,(values[i]/1000).toFixed(2)+' GW');
+    id(type+i).setAttribute('y',height+(type==='planned'?-15:(i===9?43:33)));
+   }
+  }
+  id(type+'Future').setAttribute('d','M'+coords.join(' L'));
+ }
+ const site=n<4||!choice?series[n].active_campus:'';
+ const target=n<4?series[n].planned_campus:rate?'hypothetical target':'no larger plan';
+ put('inspect',series[n].year+(n>3?' scenario':' estimate')+'   ·   '+fmt(active[n])+' GW active'+(site?' ('+site+')':'')+'   ·   '+fmt(planned[n])+' GW planned ('+target+').');
+}
+for(const k of ['delivery','pace','atYear']) id(k).addEventListener('input',updateComparison);
+id('flat').onclick=()=>{id('pace').value=0;updateComparison()};
+id('baseline').onclick=()=>{id('pace').value=db.step/1000;id('delivery').selectedIndex=0;id('atYear').value=2032;updateComparison()};
+id('saveChart').onclick=()=>{
+ const svg=new XMLSerializer().serializeToString(id('compare').querySelector('svg'));
+ const link=document.createElement('a');
+ link.download='active_vs_planned_scenario.svg';
+ link.href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+};
+updateComparison();
+function refresh(){
+ const [when,stamp]=dates[+id('asof').value],delay=+id('delay').value,include=id('scope').value==='ohio';
+ let limit=when;
+ if(when>db.now){const delayed=String(Number(when.slice(0,4))-delay)+when.slice(4);limit=delayed>db.now?delayed:db.now}
+ put('stamp',stamp);
+ let sites=db.sites.slice();
+ if(include)sites.push({name:db.ohio,place:'OH',history:Object.entries(db.ramp).map(([yr,n])=>[yr+'-12-31',472*n]),online:0,final:8024});
+ const rows=sites.map(site=>{
+  let view=0;
+  for(const [date,mw] of site.history)if(date<=limit)view=mw;
+  return {...site,view,additional:Math.max(0,site.final-view)}
+ });
+ const largest=rows.reduce((a,b)=>a.view>=b.view?a:b);
+ put('biggest',largest.name);
+ put('peak',fmt(largest.view)+' GW');
+ put('sum',fmt(rows.reduce((s,r)=>s+r.view,0))+' GW');
+ put('count',rows.filter(r=>r.view>=1000).length);
+ put('readout',(when<=db.now?'Historical estimate. ':('Scenario with '+(delay===0?'no delay. ':delay===1?'a one-year delay. ':'a two-year delay. ')))+rows.filter(r=>r.view>0).length+' of '+rows.length+' sites have positive IT capacity at this date.'+(include?' Ohio has '+fmt(rows.at(-1).view)+' GW in this scenario.':'')+(limit>'2030-03-30'?' Epoch sites are held at their final scheduled levels.':''));
+ const field=id('order').value,term=id('find').value.trim().toLowerCase();
+ const filtered=rows.filter(r=>({all:true,live:r.online>0,pending:!r.online,expansion:r.online>0&&r.final>r.online}[id('filter').value])&&(r.name+' '+r.place).toLowerCase().includes(term)).sort((a,b)=>b[field]-a[field]||b.final-a.final||a.name.localeCompare(b.name));
+ const scale=Math.max(...rows.map(r=>Math.max(r.final,r.view)));
+ const parent=id('rank');parent.replaceChildren();
+ const cell=(row,t)=>{let c=row.insertCell();c.textContent=t;return c};
+ for(const r of filtered){
+  const tr=parent.insertRow(),name=cell(tr,r.name);
+  const note=document.createElement('small');note.textContent=r.place;name.append(note);
+  const box=document.createElement('div');box.className='track';cell(tr,'').append(box);
+  const live=when<=db.now?r.view:Math.min(r.online,r.view);
+  for(const [v,color] of [[live,'#007968'],[r.view-live,'#3062ad'],[r.additional,'#c46b37']]){
+    const item=document.createElement('i');item.style.width=(v/scale*100)+'%';item.style.background=color;box.append(item)
+  }
+  for(const v of [r.view,r.final,r.additional])cell(tr,v?fmt(v):'—')
+ }
+ put('status',filtered.length+' of '+rows.length+' campuses shown. Filters affect only rows. The final column basis is the last tracked level, including expansions.');
+}
+function selectCase(i,scope,delay){
+ id('asof').value=i;id('scope').value=scope;id('delay').value=delay;id('find').value='';id('order').value='view';id('filter').value='all';refresh()
+}
+id('reset').onclick=()=>selectCase(15,'base',0);
+id('end').onclick=()=>selectCase(32,'base',0);
+id('full').onclick=()=>selectCase(40,'ohio',0);
+id('late').onclick=()=>selectCase(40,'ohio',1);
+document.querySelectorAll('#explore input,#explore select').forEach(n=>n.addEventListener('input',refresh));refresh();
+</script>
+</body></html>

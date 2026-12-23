@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" font-family="Segoe UI, Arial, sans-serif">
+<rect width="960" height="290" rx="12" fill="#edf4f4"/>
+<text x="24" y="30" fill="#13334b" font-weight="700" text-anchor="start" font-size="22">One 1 GW campus</text>
+<text x="935" y="29" fill="#13334b" font-weight="500" text-anchor="end" font-size="16">Concept only   /   10 separately isolatable 100 MW halls</text>
+<rect x="20" y="48" width="175" height="126" rx="4" fill="#163b52"/>
+<text x="107" y="78" fill="#fff" font-weight="700" text-anchor="middle" font-size="19">Electricity</text>
+<text x="107" y="106" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">1.20 GW peak</text>
+<text x="107" y="130" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Dual feeds</text>
+<text x="107" y="154" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Local ride-through</text>
+<rect x="764" y="48" width="175" height="126" rx="4" fill="#163b52"/>
+<text x="851" y="78" fill="#fff" font-weight="700" text-anchor="middle" font-size="19">Cooling</text>
+<text x="851" y="106" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Dry coolers</text>
+<text x="851" y="130" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Trim chillers</text>
+<text x="851" y="154" fill="#d1f3ec" font-weight="500" text-anchor="middle" font-size="16">Closed loops</text>
+<rect x="195" y="79" width="39" height="5" rx="4" fill="#7096a0"/>
+<rect x="195" y="137" width="39" height="5" rx="4" fill="#7096a0"/>
+<rect x="725" y="79" width="39" height="5" rx="4" fill="#7096a0"/>
+<rect x="725" y="137" width="39" height="5" rx="4" fill="#7096a0"/>
+<rect x="234" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="279" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 01</text>
+<text x="279" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="334" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="379" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 02</text>
+<text x="379" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="434" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="479" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 03</text>
+<text x="479" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="534" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="579" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 04</text>
+<text x="579" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="634" y="48" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="679" y="71" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 05</text>
+<text x="679" y="92" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="234" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="279" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 06</text>
+<text x="279" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="334" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="379" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 07</text>
+<text x="379" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="434" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="479" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 08</text>
+<text x="479" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="534" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="579" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 09</text>
+<text x="579" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="634" y="116" width="91" height="58" rx="4" fill="#096e66"/>
+<text x="679" y="139" fill="#fff" font-weight="700" text-anchor="middle" font-size="15">HALL 10</text>
+<text x="679" y="160" fill="#d6f6ee" font-weight="500" text-anchor="middle" font-size="15">100 MW</text>
+<rect x="24" y="190" width="912" height="2" rx="4" fill="#bcced2"/>
+<text x="24" y="223" fill="#13334b" font-weight="700" text-anchor="start" font-size="20">100 GW across 20 groups</text>
+<text x="24" y="251" fill="#13334b" font-weight="500" text-anchor="start" font-size="15">Each square represents 5 × 1 GW campuses.</text>
+<text x="371" y="219" fill="#13334b" font-weight="700" text-anchor="start" font-size="16">ERCOT   30 GW</text>
+<rect x="371" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="392" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="413" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="434" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="455" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<rect x="476" y="231" width="17" height="23" rx="2" fill="#08695e"/>
+<text x="517" y="219" fill="#13334b" font-weight="700" text-anchor="start" font-size="16">SPP   20 GW</text>
+<rect x="517" y="231" width="17" height="23" rx="2" fill="#357b9c"/>
+<rect x="538" y="231" width="17" height="23" rx="2" fill="#357b9c"/>
+<rect x="559" y="231" width="17" height="23" rx="2" fill="#357b9c"/>
+<rect x="580" y="231" width="17" height="23" rx="2" fill="#357b9c"/>
+<text x="663" y="219" fill="#13334b" font-weight="700" text-anchor="start" font-size="16">MISO   25 GW</text>
+<rect x="663" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<rect x="684" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<rect x="705" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<rect x="726" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<rect x="747" y="231" width="17" height="23" rx="2" fill="#b46534"/>
+<text x="809" y="219" fill="#13334b" font-weight="700" text-anchor="start" font-size="16">PJM   25 GW</text>
+<rect x="809" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<rect x="830" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<rect x="851" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<rect x="872" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<rect x="893" y="231" width="17" height="23" rx="2" fill="#504783"/>
+<text x="24" y="278" fill="#476274" font-weight="500" text-anchor="start" font-size="14">Illustrative regional mix. Sites must secure their own generation, fiber, grid access and approvals.</text>
+</svg>

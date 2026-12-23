@@ -1,0 +1,37 @@
+AECI,reference,path,quarter,direct_peak_site_GW,compute_peak_site_GW,projected_training_FLOP,extra_above_300
+195,AGI,combined,Q1 2027,0.2959520843,0.3190902534,2.239158874e+27,no
+195,AGI,moderate,Q1 2027,0.2959520843,0.3190902534,2.239158874e+27,no
+195,AGI,linear,Q1 2027,0.2959520843,0.3190902534,2.239158874e+27,no
+211.3,Average tech company (US),combined,Q2 2027,0.3540149002,0.4141278622,3.257710688e+27,no
+211.3,Average tech company (US),moderate,Q2 2027,0.3540149002,0.4141278622,3.257710688e+27,no
+211.3,Average tech company (US),linear,Q3 2027,0.4234690553,0.5374714034,4.739582819e+27,no
+220,Strong AGI,combined,Q3 2027,0.4234690553,0.5374714034,4.739582819e+27,no
+220,Strong AGI,moderate,Q3 2027,0.4234690553,0.5374714034,4.739582819e+27,no
+220,Strong AGI,linear,Q4 2027,0.5065494156,0.6975514952,6.89553108e+27,no
+250,ASI,combined,Q4 2027,0.5065494156,0.6975514952,6.89553108e+27,no
+250,ASI,moderate,Q2 2028,0.7248065275,1.174946515,1.459563277e+28,no
+250,ASI,linear,Q4 2028,1.037104152,1.979064373,3.089428406e+28,no
+270.7,Top tech company,combined,Q1 2028,0.6059293052,0.905309725,1.003218019e+28,no
+270.7,Top tech company,moderate,Q3 2028,0.8670062625,1.52489173,2.123491523e+28,no
+270.7,Top tech company,linear,Q3 2029,1.775099856,4.326360013,9.513951799e+28,no
+297.9,All U.S. tech companies,combined,Q2 2028,0.7248065275,1.174946515,1.459563277e+28,no
+297.9,All U.S. tech companies,moderate,Q1 2029,1.240573533,2.568507466,4.494752051e+28,no
+297.9,All U.S. tech companies,linear,Q2 2030,3.038247887,9.457696886,2.929839016e+29,no
+300,Extreme ASI,combined,Q2 2028,0.7248065275,1.174946515,1.459563277e+28,no
+300,Extreme ASI,moderate,Q1 2029,1.240573533,2.568507466,4.494752051e+28,no
+300,Extreme ASI,linear,Q2 2030,3.038247887,9.457696886,2.929839016e+29,no
+323,Entire U.S. workforce,combined,Q3 2028,0.8670062625,1.52489173,2.123491523e+28,yes
+323,Entire U.S. workforce,moderate,Q3 2029,1.775099856,4.326360013,9.513951799e+28,yes
+323,Entire U.S. workforce,linear,Not by 2030,,,,yes
+345,Entire global workforce,combined,Q4 2028,1.037104152,1.979064373,3.089428406e+28,yes
+345,Entire global workforce,moderate,Q4 2029,2.123356556,5.614919931,1.38416719e+29,yes
+345,Entire global workforce,linear,Not by 2030,,,,yes
+375,Civilization-scale intelligence,combined,Q4 2028,1.037104152,1.979064373,3.089428406e+28,yes
+375,Civilization-scale intelligence,moderate,Q2 2030,3.038247887,9.457696886,2.929839016e+29,yes
+375,Civilization-scale intelligence,linear,Not by 2030,,,,yes
+400,Post-human intelligence,combined,Q1 2029,1.240573533,2.568507466,4.494752051e+28,yes
+400,Post-human intelligence,moderate,Q4 2030,4.347338744,15.93041958,6.201531667e+29,yes
+400,Post-human intelligence,linear,Not by 2030,,,,yes
+450,Beyond human comprehension,combined,Q3 2029,1.775099856,4.326360013,9.513951799e+28,yes
+450,Beyond human comprehension,moderate,Not by 2030,,,,yes
+450,Beyond human comprehension,linear,Not by 2030,,,,yes

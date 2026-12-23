@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 397" width="900" height="397" role="img" aria-labelledby="caption" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#163648">
+<title id="caption">Constant-rate sensitivity only. AECI at 100 GW under three fixed rates.</title>
+<rect x="368.94117647058823" y="53" width="397.05882352941177" height="288" fill="#fdf5e9"/>
+<text x="91.00" y="31.00" text-anchor="start" fill="#153649" font-weight="700">Constant-rate test  ·  IT power on a log scale</text>
+<text x="766.00" y="31.00" text-anchor="end" fill="#96511d" font-weight="600">Extrapolation above 300</text>
+<line x1="91.00" x2="91.00" y1="53.00" y2="341.00" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="91.00" y="364.00" text-anchor="middle" fill="#345769" font-weight="400">195</text>
+<line x1="236.59" x2="236.59" y1="53.00" y2="341.00" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="236.59" y="364.00" text-anchor="middle" fill="#345769" font-weight="400">250</text>
+<line x1="368.94" x2="368.94" y1="53.00" y2="341.00" stroke="#b87332" stroke-width="1" stroke-dasharray="none"/>
+<text x="368.94" y="364.00" text-anchor="middle" fill="#345769" font-weight="400">300</text>
+<line x1="488.06" x2="488.06" y1="53.00" y2="341.00" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="488.06" y="364.00" text-anchor="middle" fill="#345769" font-weight="400">345</text>
+<line x1="567.47" x2="567.47" y1="53.00" y2="341.00" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="567.47" y="364.00" text-anchor="middle" fill="#345769" font-weight="400">375</text>
+<line x1="633.65" x2="633.65" y1="53.00" y2="341.00" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="633.65" y="364.00" text-anchor="middle" fill="#345769" font-weight="400">400</text>
+<line x1="766.00" x2="766.00" y1="53.00" y2="341.00" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="766.00" y="364.00" text-anchor="middle" fill="#345769" font-weight="400">450</text>
+<text x="428.50" y="390.00" text-anchor="middle" fill="#153649" font-weight="600">AECI at first crossing</text>
+<line x1="91.00" x2="766.00" y1="331.07" y2="331.07" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="81.00" y="336.07" text-anchor="end" fill="#153649" font-weight="400">100 MW</text>
+<line x1="91.00" x2="766.00" y1="291.34" y2="291.34" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="81.00" y="296.34" text-anchor="end" fill="#153649" font-weight="400">1 GW</text>
+<line x1="91.00" x2="766.00" y1="251.62" y2="251.62" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="81.00" y="256.62" text-anchor="end" fill="#153649" font-weight="400">10 GW</text>
+<line x1="91.00" x2="766.00" y1="211.90" y2="211.90" stroke="#18394b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="81.00" y="216.90" text-anchor="end" fill="#153649" font-weight="700">100 GW</text>
+<line x1="91.00" x2="766.00" y1="172.17" y2="172.17" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="81.00" y="177.17" text-anchor="end" fill="#153649" font-weight="400">1 TW</text>
+<line x1="91.00" x2="766.00" y1="132.45" y2="132.45" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="81.00" y="137.45" text-anchor="end" fill="#153649" font-weight="400">10 TW</text>
+<line x1="91.00" x2="766.00" y1="92.72" y2="92.72" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="81.00" y="97.72" text-anchor="end" fill="#153649" font-weight="400">100 TW</text>
+<line x1="91.00" x2="766.00" y1="53.00" y2="53.00" stroke="#d3dfe2" stroke-width="1" stroke-dasharray="none"/>
+<text x="81.00" y="58.00" text-anchor="end" fill="#153649" font-weight="400">1,000 TW</text>
+<line x1="91.00" x2="766.00" y1="333.59" y2="184.27" stroke="#076d61" stroke-width="3.5" stroke-dasharray="none"/>
+<circle cx="641.11" cy="211.90" r="5" fill="#076d61" stroke="white" stroke-width="1.5"/>
+<text x="649.11" y="233.90" text-anchor="start" fill="#076d61" font-weight="700">403</text>
+<text x="776.00" y="189.27" text-anchor="start" fill="#076d61" font-weight="700">32 pts/yr</text>
+<line x1="91.00" x2="766.00" y1="332.53" y2="152.16" stroke="#2e5fba" stroke-width="3.5" stroke-dasharray="none"/>
+<circle cx="542.45" cy="211.90" r="5" fill="#2e5fba" stroke="white" stroke-width="1.5"/>
+<text x="534.45" y="233.90" text-anchor="end" fill="#2e5fba" font-weight="700">366</text>
+<text x="776.00" y="157.16" text-anchor="start" fill="#2e5fba" font-weight="700">26.5 pts/yr</text>
+<line x1="91.00" x2="766.00" y1="329.85" y2="70.78" stroke="#ac4a1d" stroke-width="3.5" stroke-dasharray="none"/>
+<circle cx="398.32" cy="211.90" r="5" fill="#ac4a1d" stroke="white" stroke-width="1.5"/>
+<text x="406.32" y="233.90" text-anchor="start" fill="#ac4a1d" font-weight="700">311</text>
+<text x="776.00" y="75.78" text-anchor="start" fill="#ac4a1d" font-weight="700">18.4 pts/yr</text>
+</svg>

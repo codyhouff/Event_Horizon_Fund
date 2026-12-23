@@ -1,0 +1,11 @@
+﻿year,as_of,period,active_campus,active_IT_MW,planned_campus,planned_IT_MW,active_1yr_late_MW,active_2yr_late_MW,active_excluding_Ohio_MW
+2023,2023-12-31,history,Microsoft Project Osmium,95.0,Yondr Johor,300,95.0,95.0,95.0
+2024,2024-12-31,history,Google Papillion,237.0,Meta Hyperion,2000,237.0,237.0,237.0
+2025,2025-12-31,history,Anthropic-Amazon New Carlisle,626.0,Meta Hyperion,2000,626.0,626.0,626.0
+2026,2026-12-14,history,Colossus 2,1246.0,PORTS-Pike,8024,1246.0,1246.0,1246.0
+2027,2027-12-31,scenario,Colossus 2,1776.0,Hypothetical future target,9724,1246.0,1246.0,1776.0
+2028,2028-12-31,scenario,Anthropic-Amazon New Carlisle,1925.0,Hypothetical future target,11424,1776.0,1246.0,1925.0
+2029,2029-12-31,scenario,Meta Hyperion,2064.0,Hypothetical future target,13124,1925.0,1776.0,2064.0
+2030,2030-12-31,scenario,PORTS-Pike · Ohio,2832,Hypothetical future target,14824,2064.0,1925.0,2347.0
+2031,2031-12-31,scenario,PORTS-Pike · Ohio,4248,Hypothetical future target,16524,2832,2064.0,2347.0
+2032,2032-12-31,scenario,PORTS-Pike · Ohio,8024,Hypothetical future target,18224,4248,2832,2347.0

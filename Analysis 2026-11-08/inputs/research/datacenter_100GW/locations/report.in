@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Land, sea or space for 100 GW? | Event Horizon Fund</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e8eff0;color:#153649;font:16px/1.43 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+article{background:white;max-width:920px;margin:24px auto;padding:36px 46px;border-top:6px solid #10384b}
+header{color:#036d64;font-weight:700;text-transform:uppercase;font-size:.74em;letter-spacing:.105em}
+header span{float:right;color:#496477}
+h1,h2,p{margin:0}
+h1{font-size:2.08em;letter-spacing:-.038em;line-height:1.12;margin:.45em 0}
+h2{font-size:1.21em;line-height:1.24;letter-spacing:-.02em;margin:1em 0 .32em}
+p+p{margin-top:.65em}
+a{color:#00665d;text-underline-offset:2px}
+.intro{font-size:1.065em}
+.note,footer{font-size:.855em;color:#415c6e}
+.callout{background:#e5f4ee;color:#104d48;border-left:4px solid #087565;margin:.9em 0;padding:.78em 1em}
+footer{border-top:1px solid #b7c7ce;padding-top:.7em;margin-top:1em}
+.scroll{overflow:auto}
+table{width:100%;font-size:.89em;line-height:1.25;border-collapse:collapse;margin:.7em 0}
+td,th{text-align:right;border-bottom:1px solid #cfdbdd;padding:.5em .62em}
+th{background:#12394c;color:white;font-weight:600}
+th:first-child,td:first-child,.data td:nth-child(2),.data th:nth-child(2){text-align:left}
+.compare td:nth-child(2),.matrix td:last-child{background:#e4f3ee;color:#07685c;font-weight:bold}
+.compare td:first-child{font-weight:600}
+.compare td,.compare th,.matrix td,.matrix th{white-space:nowrap}
+.segment{height:1.35em;display:flex;margin:1em 0 .45em}
+.segment i{height:100%}
+.key{display:flex;justify-content:space-between;font-size:.95em;font-weight:700;margin:0 0 1.05em}
+.matrix td:nth-child(1){text-align:left}
+.costs td:first-child{font-weight:600}
+.costs td:nth-child(2),.costs th:nth-child(2){text-align:left}
+.costs td:nth-child(3){font-weight:bold;color:#096a5e}
+.costs td:nth-child(4){white-space:nowrap}
+.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:1em;background:#eef4f5;padding:1em}
+label{display:block;font-weight:600;font-size:.85em}
+input,select,button{font:inherit}input[type=number]{padding:.5em .7em;border:1px solid #a8bfc5;border-radius:4px;color:#153649}
+input,select{width:100%;margin:.5em 0 0;accent-color:#087566}
+select,button{background:white;color:#153649;border:1px solid #a8bfc5;padding:.5em .7em;border-radius:4px}
+button{font-size:.84em;cursor:pointer}
+button:hover{background:#e7f5f1}
+output{float:right;color:#03685f}
+.metrics{display:flex;flex-wrap:wrap;background:#12394c;color:white;margin:.65em 0}
+.metrics div{width:33.33%;padding:.82em 1em}
+.metrics small{color:#cae7e7}
+.metrics strong{font-size:1.45em;font-weight:600;display:block}
+.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:.8em 0}
+@media screen and (max-width:720px){
+article{padding:20px 16px;margin:0 0 12px}
+header span{float:none;display:block}
+h1{font-size:1.73em}.controls{grid-template-columns:1fr 1fr}
+table{min-width:535px}.controls{grid-template-columns:1fr}
+.metrics div{width:50%;padding:.6em}.metrics strong{font-size:1.15em}
+}
+@page{size:Letter;margin:.56in .59in .53in}
+@media print{
+body{background:white;font-size:10.35pt;line-height:1.36;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+article{margin:0;max-width:none;padding:12pt 0 0;break-before:page;border-width:4pt}
+article:first-child{break-before:auto;font-size:9.9pt;line-height:1.28}article:first-child h2{margin-top:.67em}article:nth-child(2){font-size:10pt}article:nth-child(-n+2) td{padding:.32em .55em}
+.scroll{overflow:visible}
+.screen{display:none}
+}
+</style>
+</head>
+<body>
+<article>
+<header><span>01 / 02 &nbsp; · &nbsp; 21 December 2026</span>Event Horizon Fund &nbsp; / &nbsp; Infrastructure</header>
+<h1>Where would 100 GW of AI compute go?</h1>
+<p class="intro"><b>Start on land, near firm power and fiber.</b> I would bid an inland campus against a cold-water port where technicians can still walk up to the racks. The biggest advantage of land is the ability to repeat construction and replace chips without mobilizing a ship or launching a spacecraft.</p>
+<div class="buttons screen"><a href="#lab">Test the costs</a> &nbsp; <a href="100GW_locations.pdf">Two-page PDF</a> &nbsp; <a href="locations.csv">Cost cases</a> &nbsp; <a href="../100GW_study.pdf">Engineering study</a></div>
+<div class="segment" aria-hidden="true"><i style="width:96%;background:#13796c"></i><i style="width:3.5%;background:#2d719f"></i><i style="width:.5%;background:#bd5d19"></i></div>
+<div class="key"><span style="color:#07685c">Land &nbsp; 96</span><span style="color:#235d85">Sea &nbsp; 3.5</span><span style="color:#a64a0b">Space &nbsp; 0.5</span></div>
+<p class="note">These 100 planning points express my judgment for a US-led fleet around 2030–32. More points mean greater expected importance based on operating evidence, power access, maintenance and cost. The weights do not predict exact shares or a completion date.</p>
+<h2>How much extra would each design cost?</h2>
+<div class="scroll"><table class="compare"><thead><tr><th>Server location</th><th>Points</th><th>Initial cost</th><th>Extra cost</th><th>Premium</th><th>Difficulty¹</th></tr></thead><tbody>@table@</tbody></table></div>
+<p class="note">Each row estimates the cost of putting all 100 GW of rated IT in that setting, with the same $2.50T IT package in 2026 dollars. The first three rows count as land. The next three count as sea. Orbital systems supply their own power.</p>
+<h2>How much harder would it be?</h2>
+<div class="scroll"><table class="matrix"><thead><tr><th>Location</th><th>Build</th><th>Power &amp; fiber</th><th>Heat</th><th>Repairs</th><th>Approvals</th><th>Sum</th></tr></thead><tbody>@rating@</tbody></table></div>
+<p class="note">¹ Each column measures added difficulty versus a conventional site. Zero means the same challenge, 1 a familiar adaptation, 2 specialist work, 3 limited precedent at scale and 4 an unresolved fleet-scale problem. The sum runs from 0 to 20. A baseline 100 GW is already an immense project. A ten-point gap cannot predict a time or labor multiplier.</p>
+<div class="callout"><b>The key bid threshold is $48M per 100 MW.</b> Dropping facility energy overhead from 15% to 8% saves about $4.9B a year across 100 GW. Discounted at 8% over 20 years, that supports $48.1B upfront. Our $50B coastal premium is close enough for a good site to win. </div>
+<footer>Electricity at $88.72/MWh and 90% average IT load. Gross savings assume all electricity costs fall with consumption. Earlier power access could change the ranking.</footer>
+</article>
+<article>
+<header><span>02 / 02 &nbsp; · &nbsp; Basis of comparison</span>Event Horizon Fund &nbsp; / &nbsp; Infrastructure</header>
+<h1>What would change the ranking?</h1>
+<p><a href="@jll@">JLL’s 2026 outlook</a> puts typical construction at $11.3M per MW and AI fit-out as high as $25M per MW. The 100 GW study uses those figures plus $543.6B in dedicated generation. The central cost is $4.1736T before separate land purchases, extraordinary offsite connections, financing, taxes, operations or replacement equipment.</p>
+<h2>Site cost assumptions</h2>
+<p class="note">These are engineering allowances for comparison. No supplier has priced this fleet. On Earth we keep the same firm generation plant and change the facilities budget. The lower and upper cases vary only location costs. They are sensitivity tests, with no assigned likelihood.</p>
+<div class="scroll"><table class="costs"><thead><tr><th>Design</th><th>Central additions and savings, $M per MW</th><th>Net</th><th>Fleet range</th></tr></thead>
+<tbody>
+<tr><td>Conventional</td><td>Reference design for all comparisons</td><td>0</td><td>$4.17T fixed</td></tr>
+<tr><td>Coastal</td><td>0.8 seawater works + 0.4 flood protection − 0.7 cooling</td><td>+0.5</td><td>$4.12–4.37T</td></tr>
+<tr><td>Mine</td><td>2.5 rock works + 1 access and safety − 1.5 building</td><td>+2</td><td>$4.07–4.77T</td></tr>
+<tr><td>Port</td><td>4 hull + 1.5 berth and cables − 2.5 building and cooling</td><td>+3</td><td>$3.97–4.97T</td></tr>
+<tr><td>Submerged</td><td>6 vessel + 4 wet links and installation − 2 building</td><td>+8</td><td>$4.07–5.97T</td></tr>
+<tr><td>Offshore</td><td>8 platform + 5 mooring and connections − 2 building</td><td>+11</td><td>$4.37–6.67T</td></tr>
+<tr><td>Orbit</td><td>Launch + platform replace the campus and generation</td><td>+63.26</td><td>$5.30–20.50T</td></tr>
+</tbody></table></div>
+<h2>Where there is operating evidence</h2>
+<p><b>Land.</b> <a href="@oracle@">Oracle’s Abilene site</a> has eight buildings. <a href="@sh@">Google Hamina</a> uses seawater ashore. <a href="@mine@">Lefdal</a> reports a power usage effectiveness of 1.08–1.15 with fjord cooling. An existing industrial site with permits, heat exchangers and cheap power could beat the inland case. New rock excavation and limited egress make mines harder to replicate.</p>
+<p><b>Sea.</b> A <a href="@barge@">6.5 MW Stockton barge</a> would take more than 15,000 copies to match 100 GW at face value. Larger units could change that. A <a href="@samsung@">100 MW floating proposal</a> has a reported development estimate of $935M, close to our favorable port case. Its scope is unverified. <a href="@water@">Shanghai</a> reports a subsea demonstration inside a 24 MW plan. <a href="@natick@">Microsoft’s Natick</a> illustrates the recovery work. <a href="@off@">Open-sea designs</a> must also withstand waves and obtain reliable power during calm periods.</p>
+<h2>What the orbital price assumes</h2>
+<p>At <a href="@heat@">40 kg per IT kW</a>, the fleet weighs 4 million tonnes. Moving 200 tonnes at a time takes 20,000 launches. Our central illustration adds $4T for launch and $4T for solar generation, radiators, spacecraft systems and integration to the common $2.5T IT package. The combined allowances are $700, $2,000 and $4,500 per deployed kg. Initial parity requires about <b>$418/kg combined</b>, before ground stations, servicing or deorbit.</p>
+<p class="note">The launch assumptions span <a href="@launch@">Google’s future $200/kg scenario</a> to <a href="@bcg@">BCG’s $1,500/kg reference</a>. We assume $500, $1,000 and $3,000 per kg for non-IT systems. The middle uses <a href="@sat@">a broadband satellite analogy</a>. The thermal and radiation requirements are different. Identical useful computation is an optimistic assumption in orbit.</p>
+<footer>Early <a href="@sun@">orbital TPU operations</a> are encouraging for processing data gathered in space. I would revisit the ranking once operators demonstrate routine replacement, sustained networking and comparable cost per completed job across several hardware generations.</footer>
+</article>
+<article id="lab" class="screen">
+<header>Cost calculator &nbsp; / &nbsp; 100 GW of installed IT</header>
+<h1>Could another site beat inland construction?</h1>
+<p>Change the assumptions below. The tables above retain the original ranking. The cost cases change construction allowances and orbital costs, while every design receives the same IT budget.</p>
+<div class="controls">
+<label>Location costs<select id="scenario"><option>Favorable</option><option selected>Central</option><option>Adverse</option></select></label>
+<label>IT cost per MW <output id="itV" for="it"></output><input type="range" min="15" max="40" id="it" value="25"></label>
+<label>Launch cost, $/kg <output id="launchV" for="launch"></output><input id="launch" type="range" min="50" max="3500" step="50" value="1000"></label>
+<label>Platform, $/kg <output id="busV" for="bus"></output><input id="bus" type="range" min="100" max="5000" step="50" value="1000"></label>
+<label>Mass, kg/kW <output id="massV" for="mass"></output><input type="range" id="mass" min="20" max="60" step="1" value="40"></label>
+<label>Seawater PUE <output id="pueV" for="pue"></output><input type="range" id="pue" min="1.03" max="1.20" step=".01" value="1.08"></label>
+</div>
+<div class="buttons"><button id="reset">Restore central case</button></div>
+<div class="scroll"><table id="costs"><thead><tr><th>Location</th><th>Initial cost</th><th>vs. conventional</th><th>Change</th></tr></thead><tbody id="out"></tbody></table></div>
+<p id="best" class="callout" aria-live="polite"></p>
+<p id="cool"></p>
+<p id="space"></p>
+<footer>The PUE slider affects the cooling calculation only. Generation capacity for Earth locations remains fixed. Location cost changes do not automatically alter the judgment weights. <a href="locations.csv">Download the 21 fixed cases</a> or <a href="../100GW_lab.html">test the original generation mix</a>.</footer>
+</article>
+<script>
+const inputs=@inputs@;
+const el=id=>document.getElementById(id);
+const read=id=>Number(el(id).value);
+const printCost=x=>'$'+(x/1000).toFixed(2)+'T';
+function calculate(){
+ const price=read('it')*100, launch=read('launch'), platform=read('bus'), mass=read('mass'), ref=price+1673.6;
+ const i=el('scenario').selectedIndex;
+ for(const key of ['mass','bus','launch','pue','it']) el(key+'V').textContent=(key==='it'?'$':'')+read(key)+(key==='it'?'M':'');
+ let minCost=Infinity, leader='';
+ el('out').replaceChildren();
+ for(const [name,pts,lo,mid,hi] of inputs){
+  const cost=price+(name==='Low Earth orbit' ? .1*mass*(launch+platform):[lo,mid,hi][i]);
+  const row=el('out').insertRow(), add=cost-ref, sign=add<0?'−':'+';
+  for(const v of [name,printCost(cost),add===0?'Base':sign+'$'+Math.abs(add).toLocaleString('en-US',{maximumFractionDigits:1})+'B',add===0?'—':sign+Math.abs(100*add/ref).toFixed(1)+'%'])row.insertCell().textContent=v;
+  if(cost<minCost){minCost=cost;leader=name}
+ }
+ el('best').textContent=leader+' has the lowest first-installation cost in this case at '+printCost(minCost)+'. This comparison assumes equal useful capacity and excludes differences in delivery time and recurring costs.';
+ const saving=(1.15-read('pue'))*788.4*88.72/1000, pv=saving*(1-1.08**-20)/.08;
+ el('cool').textContent='At the selected PUE, the seawater site '+(saving>=0?'saves ':'spends an extra ')+'$'+Math.abs(saving).toFixed(2)+'B per year on electricity. Its 20-year cooling benefit at 8% is '+(pv<0?'−':'')+'$'+Math.abs(pv).toFixed(1)+'B. The selected coastal construction premium is '+(i===0?'−':'')+'$'+[50,50,200][i]+'B.';
+ el('space').textContent='At '+mass+' kg/kW, the combined launch and platform allowance for initial parity is $'+(1673.6/(.1*mass)).toFixed(0)+'/kg. The selected case costs $'+(launch+platform)+'/kg and needs '+(mass*500).toLocaleString('en-US')+' launches of 200 tonnes each.';
+}
+function choose(){
+ const i=el('scenario').selectedIndex;
+ el('launch').value=[200,1000,1500][i];el('bus').value=[500,1000,3000][i];el('mass').value=40;calculate();
+}
+el('scenario').addEventListener('change',choose);
+for(const input of document.querySelectorAll('input'))input.addEventListener('input',calculate);
+el('reset').onclick=()=>{el('scenario').selectedIndex=1;el('pue').value='1.08';el('it').value='25';choose()};
+calculate();
+</script>
+</body>
+</html>

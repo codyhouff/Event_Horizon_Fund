@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI campuses · Chips in use and on order</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ecf2f5;color:#102f43;font:16px/1.47 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;margin:auto}nav,.links{display:flex;gap:8px 22px;flex-wrap:wrap;align-items:center;padding:18px 4px}
+nav strong{margin-right:auto;color:#007669}a{color:#00665a;text-underline-offset:3px}a:hover{color:#a24620}
+figure{overflow:auto;background:white;margin:0}svg{width:100%;display:block;height:auto;min-width:825px}
+section{padding:28px clamp(15px,4vw,46px);background:white;margin-bottom:24px;border-top:4px solid #007669}
+h1,h2{margin:0 0 12px;line-height:1.25;letter-spacing:-.02em}h1{font-size:1.85rem}h2{font-size:1.5rem}
+p{margin:0 0 14px}.note,small{color:#4b6274;font-size:.91rem}.links{justify-content:flex-end;font-size:.94rem}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+.trio div{background:#eef5f7;padding:16px}.trio b{display:block;color:#00675b;font-size:1.1em;margin-bottom:5px}
+table{border-collapse:collapse;width:100%;font-size:.93em;text-align:left}th{background:#123449;color:white;font-weight:600;position:sticky;top:0}
+td,th{padding:11px 9px;vertical-align:top;border-bottom:1px solid #dbe5e9}
+td:first-child{font-weight:600}td small{display:block;font-size:.9em;margin-top:3px}
+td a{font-weight:600}.n{text-align:right;white-space:nowrap}.scroll{overflow:auto;max-height:610px;margin:14px 0}
+.scroll table{min-width:845px}#contracts{min-width:745px}#contracts td:nth-child(1){width:22%}#contracts td:nth-child(2){width:21%}
+#records td:nth-child(2){width:23%}#records td:nth-child(4){width:23%}#records td:nth-child(5){width:32%}
+form{display:flex;flex-wrap:wrap;align-items:end;gap:12px;background:#eff5f7;padding:15px}
+label{flex:1;min-width:150px;font-size:.9em;font-weight:600}input,button,select{font:inherit;padding:7px 6px;background:white;color:inherit;border:1px solid #9bb4bf;border-radius:4px;width:100%;margin-top:5px}
+button{cursor:pointer;width:auto;font-size:.9em}button:hover{background:#ddf2ec}
+#matches{padding:13px 2px 0;margin-bottom:0;font-weight:600;color:#00685d}
+details{margin-top:15px}summary{cursor:pointer;color:#00685d;font-weight:600}summary+p{margin-top:10px}
+@media(max-width:750px){main{width:100%}nav,.links{padding:14px;font-size:.92rem;justify-content:flex-start}.trio{grid-template-columns:1fr}h1{font-size:1.55rem}section{padding-top:20px}nav strong{width:100%}label{min-width:135px}}
+@media print{nav,.links,form{display:none}.scroll{max-height:none;overflow:visible}.scroll table{min-width:0;font-size:9pt}body{background:white}section{padding:10px}svg{min-width:0}figure{break-after:page}tr{break-inside:avoid}}
+</style></head>
+<body><main>
+<nav><strong>EVENT HORIZON FUND</strong><a href="#sites">All campuses</a><a href="#agreements">Customer deals</a><a href="#method">Method</a><a href="campuses.html">Capacity forecast</a></nav>
+<figure>@GRAPH@</figure>
+<div class="links"><a href="campus_chips.png">Chart PNG</a><a href="campus_chips.csv">Campus evidence CSV</a><a href="accelerator_deals.csv">Deal sources CSV</a></div>
+<section id="sites"><h1>What the records show</h1>
+<div class="trio"><div><b>81 operating sites</b>48 list NVIDIA alone, 26 list other designers alone, two have a mix and five have no chip entry. The labels include estimates.</div><div><b>56 future buildouts</b>21 list NVIDIA, 12 list alternatives and 23 have no dated chip entry. The missing entries cover 10.96 GW of the 25.11 GW of additions.</div><div><b>One lab, multiple suppliers</b>OpenAI names NVIDIA exclusively at PORTS-Pike while its <a href="#agreements">TensorWave agreement</a> specifies AMD GPUs at other US sites.</div></div>
+<p>Search a site or chip family. A campus can appear in both periods. The remaining column counts capacity above the December snapshot. The planned chip may apply to just one phase.</p>
+<form id="filters">
+<label>Capacity<select id="period"><option>Online</option><option>Remaining</option></select></label>
+<label>Chip designer<select id="maker"><option value="">All designers</option><option>Non-NVIDIA present</option><option>NVIDIA</option><option>Amazon</option><option>Google</option><option>Huawei</option><option>Mixed</option><option>Unassigned</option></select></label>
+<label>Epoch evidence<select id="proof"><option value="">All sources</option><option value="disclosed">Any disclosure</option><option>Estimate</option><option>No dated chip</option></select></label>
+<label>Site, country or chip<input type="search" id="find" placeholder="Try Amazon"></label><button type="reset">Reset</button>
+</form>
+<p id="matches" aria-live="polite"></p>
+<div class="scroll" tabindex="0" aria-label="Filtered campuses"><table id="records">
+<thead><tr><th>Rank</th><th>Campus</th><th class="n">IT MW</th><th>Dated chips · Epoch</th><th>Independent checks and data links</th></tr></thead>
+<tbody>@ROWS@</tbody></table></div>
+<p class="note">Ranks stay fixed within each period. MW totals refer to the sites in the selection. They cannot tell us what fraction of spending, power or chip sales went to a supplier. The disclosure filter uses only Epoch's classification. A later operator check can provide stronger evidence.</p>
+</section>
+<section id="agreements">
+<h2>Who has ordered alternatives?</h2>
+<p>Named campuses, operating networks and customer agreements have different boundaries. Several deals could cover the same systems. Do not add these figures to each other or to the chart.</p>
+<div class="scroll" tabindex="0" aria-label="Operator agreements"><table id="contracts"><thead><tr><th>Buyer or project</th><th>Hardware</th><th>Scope and status · 22 December 2026</th></tr></thead><tbody>@DEALS@</tbody></table></div>
+<p class="note">For the NVIDIA thesis, the most informative next evidence would be recurring orders from several labs, hardware accepted into service and fewer new NVIDIA orders on comparable projects. Growth in alternatives can also reflect demand that existing suppliers could not meet.</p>
+</section>
+<section id="method"><h2>How to read the comparison</h2>
+<p><a href="https://epoch.ai/data/ai-data-centers">Epoch AI</a> tracks selected AI campuses. We used the <a href="epoch_data_centers.zip">archived data</a> through 14 December 2026, supplemented by public sources checked on 22 December. <a href="https://epoch.ai/data/data-centers-documentation/methodology">Epoch sometimes infers the chip mix from purchasing patterns.</a> Even an operator-confirmed deployment can coexist with other hardware.</p>
+<p>We ranked operating campuses by estimated online IT capacity, then ranked additions by the last scheduled IT capacity minus the online amount. The last date is March 2030. This excludes <a href="https://openai.com/index/openai-joins-ports-pike-project/">Ohio’s PORTS-Pike</a>, which is outside the archive. Its capacity is modeled separately in the <a href="campuses.html#pike">Ohio scenario</a>.</p>
+<details><summary>Evidence rules and reproducibility</summary>
+<p>Each dated chip row goes into the online period or the remaining period according to its date. We match chip types to their designers. We keep a unique list for each campus and period. We never add successive chip quantities or carry an existing supplier into a future phase. In particular, the cumulative inventories can span multiple buildings. The matching rule does not identify units ordered.</p>
+<p>Disclosure means Epoch marks the chip type as company-disclosed. An estimate may use industry evidence or extrapolation. Supplementary sources are shown separately. B200 and B300 identify NVIDIA GPUs, while GB200 and GB300 are system names. R200 is Epoch’s Rubin-family label. Trainium, TPUs, Maia and Ascend are specialized accelerators. CPU and networking vendors are outside the rankings.</p>
+<p>Derived from Epoch AI under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Event Horizon Fund calculations and evidence review. Rebuild with <code>python -B -X utf8 accelerators.py</code> in the campuses folder. <a href="accelerators.py">Source</a> · <a href="README.md">Research notes</a></p>
+</details></section></main>
+<script>
+const get=k=>document.getElementById(k),rows=[...get('records').tBodies[0].rows];
+function refresh(){
+ const view=get('period').value,maker=get('maker').value,proof=get('proof').value,search=get('find').value.trim().toLowerCase();
+ let visible=0,total=0;
+ for(const tr of rows){
+  const {period,group,makers,source,mw}=tr.dataset;
+  const types=makers.split(', ').filter(Boolean);
+  const ok=(!maker||(maker==='Non-NVIDIA present'?types.some(t=>t!=='NVIDIA'):group===maker||types.includes(maker)));
+  const rated=!proof||(proof==='disclosed'?source.startsWith('Disclosure'):proof===source);
+  tr.hidden=!(view===period&&ok&&rated&&tr.textContent.toLowerCase().includes(search));
+  if(!tr.hidden){visible++;total+=+mw}
+ }
+ get('matches').textContent=visible+' sites  ·  '+(total/1000).toFixed(3)+' GW '+(view==='Online'?'online':'of additions')+' across selected sites';
+ get('records').parentElement.scrollTop=0;
+}
+get('filters').addEventListener('input',refresh);
+get('filters').addEventListener('reset',()=>setTimeout(refresh,0));
+get('filters').onsubmit=e=>e.preventDefault();refresh();
+</script></body></html>

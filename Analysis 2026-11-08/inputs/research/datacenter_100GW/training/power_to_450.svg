@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 482" width="900" height="482" role="img" aria-labelledby="forecast-title" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#163648">
+<title id="forecast-title">When each fund forecast reaches 300 AECI and the IT power budget for a single 120-day run in that quarter</title>
+<rect width="900" height="482" fill="white"/>
+<text x="94.00" y="22.00" text-anchor="start" fill="#36596c" font-weight="700">AECI forecast by quarter</text>
+<text x="782.00" y="22.00" text-anchor="end" fill="#36596c" font-weight="400">First quarter at or above 300 marked on each path</text>
+<text x="94.00" y="292.00" text-anchor="start" fill="#36596c" font-weight="700">Installed IT power for one run  ·  log scale</text>
+<line x1="94.00" x2="94.00" y1="35.00" y2="203.00" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<line x1="94.00" x2="94.00" y1="310.00" y2="436.00" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="180.00" y="461.00" text-anchor="middle" fill="#36596c" font-weight="700">2027</text>
+<line x1="266.00" x2="266.00" y1="35.00" y2="203.00" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<line x1="266.00" x2="266.00" y1="310.00" y2="436.00" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="352.00" y="461.00" text-anchor="middle" fill="#36596c" font-weight="700">2028</text>
+<line x1="438.00" x2="438.00" y1="35.00" y2="203.00" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<line x1="438.00" x2="438.00" y1="310.00" y2="436.00" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="524.00" y="461.00" text-anchor="middle" fill="#36596c" font-weight="700">2029</text>
+<line x1="610.00" x2="610.00" y1="35.00" y2="203.00" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<line x1="610.00" x2="610.00" y1="310.00" y2="436.00" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="696.00" y="461.00" text-anchor="middle" fill="#36596c" font-weight="700">2030</text>
+<line x1="94.00" x2="782.00" y1="186.20" y2="186.20" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="82.00" y="191.20" text-anchor="end" fill="#36596c" font-weight="400">200</text>
+<line x1="94.00" x2="782.00" y1="152.60" y2="152.60" stroke="#18394b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="82.00" y="157.60" text-anchor="end" fill="#36596c" font-weight="700">300</text>
+<line x1="94.00" x2="782.00" y1="102.20" y2="102.20" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="82.00" y="107.20" text-anchor="end" fill="#36596c" font-weight="400">450</text>
+<line x1="94.00" x2="782.00" y1="51.80" y2="51.80" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="82.00" y="56.80" text-anchor="end" fill="#36596c" font-weight="400">600</text>
+<line x1="94.00" x2="782.00" y1="429.61" y2="429.61" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="82.00" y="434.61" text-anchor="end" fill="#36596c" font-weight="400">0.1 GW</text>
+<line x1="94.00" x2="782.00" y1="398.13" y2="398.13" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="82.00" y="403.13" text-anchor="end" fill="#36596c" font-weight="400">0.3 GW</text>
+<line x1="94.00" x2="782.00" y1="363.63" y2="363.63" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="82.00" y="368.63" text-anchor="end" fill="#36596c" font-weight="400">1 GW</text>
+<line x1="94.00" x2="782.00" y1="332.15" y2="332.15" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="82.00" y="337.15" text-anchor="end" fill="#36596c" font-weight="400">3 GW</text>
+<line x1="94.00" x2="782.00" y1="312.29" y2="312.29" stroke="#d5e0e4" stroke-width="1" stroke-dasharray="none"/>
+<text x="82.00" y="317.29" text-anchor="end" fill="#36596c" font-weight="400">6 GW</text>
+<polyline points="137.00,430.03 180.00,422.25 223.00,414.47 266.00,406.69 309.00,398.91 352.00,391.13 395.00,383.35 438.00,375.57 481.00,367.78 524.00,360.00 567.00,352.22 610.00,344.44 653.00,336.66 696.00,328.88 739.00,321.10 782.00,313.32" stroke="#153649" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="137.00" cy="430.03" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="180.00" cy="422.25" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="223.00" cy="414.47" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="266.00" cy="406.69" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="309.00" cy="398.91" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="352.00" cy="391.13" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="395.00" cy="383.35" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="438.00" cy="375.57" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="481.00" cy="367.78" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="524.00" cy="360.00" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="567.00" cy="352.22" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="610.00" cy="344.44" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="653.00" cy="336.66" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="696.00" cy="328.88" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="739.00" cy="321.10" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<circle cx="782.00" cy="313.32" r="3.6" fill="#153649" stroke="white" stroke-width="1.5"/>
+<text x="792.00" y="318.32" text-anchor="start" fill="#36596c" font-weight="700">5.79 GW</text>
+<polyline points="137.00,185.19 180.00,180.82 223.00,175.45 266.00,169.06 309.00,161.67 352.00,152.60 395.00,142.52 438.00,127.40 481.00,116.98 524.00,106.57 567.00,96.15 610.00,85.74 653.00,75.32 696.00,64.90 739.00,54.49 782.00,44.07" stroke="#006c5b" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="137.00" cy="185.19" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="180.00" cy="180.82" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="223.00" cy="175.45" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="266.00" cy="169.06" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="309.00" cy="161.67" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="352.00" cy="152.60" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="395.00" cy="142.52" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="438.00" cy="127.40" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="481.00" cy="116.98" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="524.00" cy="106.57" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="567.00" cy="96.15" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="610.00" cy="85.74" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="653.00" cy="75.32" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="696.00" cy="64.90" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="739.00" cy="54.49" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="782.00" cy="44.07" r="3.6" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<text x="792.00" y="49.07" text-anchor="start" fill="#006c5b" font-weight="700">Combined</text>
+<line x1="352.00" x2="352.00" y1="152.60" y2="213.00" stroke="#006c5b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="352.00" x2="352.00" y1="302.00" y2="391.13" stroke="#006c5b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="352.00" cy="152.60" r="6.5" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<circle cx="352.00" cy="391.13" r="6.5" fill="#006c5b" stroke="white" stroke-width="1.5"/>
+<text x="352.00" y="229.00" text-anchor="middle" fill="#006c5b" font-weight="700">Combined</text>
+<text x="352.00" y="248.00" text-anchor="middle" fill="#006c5b" font-weight="500">Q2 2028</text>
+<text x="352.00" y="267.00" text-anchor="middle" fill="#006c5b" font-weight="700">383 MW</text>
+<polyline points="137.00,185.86 180.00,182.17 223.00,178.47 266.00,174.10 309.00,169.74 352.00,165.03 395.00,160.33 438.00,155.29 481.00,150.58 524.00,145.88 567.00,141.18 610.00,136.47 653.00,131.77 696.00,127.06 739.00,122.36 782.00,117.66" stroke="#a54714" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="137.00" cy="185.86" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="180.00" cy="182.17" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="223.00" cy="178.47" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="266.00" cy="174.10" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="309.00" cy="169.74" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="352.00" cy="165.03" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="395.00" cy="160.33" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="438.00" cy="155.29" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="481.00" cy="150.58" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="524.00" cy="145.88" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="567.00" cy="141.18" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="610.00" cy="136.47" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="653.00" cy="131.77" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="696.00" cy="127.06" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="739.00" cy="122.36" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="782.00" cy="117.66" r="3.6" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<text x="792.00" y="122.66" text-anchor="start" fill="#a54714" font-weight="700">Moderate</text>
+<line x1="481.00" x2="481.00" y1="150.58" y2="213.00" stroke="#a54714" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="481.00" x2="481.00" y1="302.00" y2="367.78" stroke="#a54714" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="481.00" cy="150.58" r="6.5" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<circle cx="481.00" cy="367.78" r="6.5" fill="#a54714" stroke="white" stroke-width="1.5"/>
+<text x="481.00" y="229.00" text-anchor="middle" fill="#a54714" font-weight="700">Moderate</text>
+<text x="481.00" y="248.00" text-anchor="middle" fill="#a54714" font-weight="500">Q1 2029</text>
+<text x="481.00" y="267.00" text-anchor="middle" fill="#a54714" font-weight="700">865 MW</text>
+<polyline points="137.00,186.87 180.00,184.18 223.00,181.50 266.00,178.81 309.00,176.12 352.00,173.43 395.00,170.74 438.00,168.06 481.00,165.37 524.00,162.68 567.00,159.99 610.00,157.30 653.00,154.62 696.00,151.93 739.00,149.24 782.00,146.55" stroke="#275bb0" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="137.00" cy="186.87" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="180.00" cy="184.18" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="223.00" cy="181.50" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="266.00" cy="178.81" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="309.00" cy="176.12" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="352.00" cy="173.43" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="395.00" cy="170.74" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="438.00" cy="168.06" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="481.00" cy="165.37" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="524.00" cy="162.68" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="567.00" cy="159.99" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="610.00" cy="157.30" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="653.00" cy="154.62" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="696.00" cy="151.93" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="739.00" cy="149.24" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="782.00" cy="146.55" r="3.6" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<text x="792.00" y="151.55" text-anchor="start" fill="#275bb0" font-weight="700">Linear</text>
+<line x1="696.00" x2="696.00" y1="151.93" y2="213.00" stroke="#275bb0" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="696.00" x2="696.00" y1="302.00" y2="328.88" stroke="#275bb0" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="696.00" cy="151.93" r="6.5" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<circle cx="696.00" cy="328.88" r="6.5" fill="#275bb0" stroke="white" stroke-width="1.5"/>
+<text x="696.00" y="229.00" text-anchor="middle" fill="#275bb0" font-weight="700">Linear</text>
+<text x="696.00" y="248.00" text-anchor="middle" fill="#275bb0" font-weight="500">Q2 2030</text>
+<text x="696.00" y="267.00" text-anchor="middle" fill="#275bb0" font-weight="700">3.36 GW</text>
+</svg>

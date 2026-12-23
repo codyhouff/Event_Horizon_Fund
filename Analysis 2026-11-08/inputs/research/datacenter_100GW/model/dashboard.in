@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 GW · Where to build</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#18394a;background:#f1f5f4;font:16px/1.48 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{color:white;background:#103348;border-bottom:4px solid #53c5a6}.wrap,main{max-width:1150px;margin:auto;padding:28px clamp(16px,4vw,36px)}
+.top,nav,.row,.barlabel{display:flex;align-items:center;flex-wrap:wrap;gap:8px 15px;justify-content:space-between}
+nav{margin-top:17px;justify-content:flex-start;font-size:14px}
+a{color:#00665c;text-underline-offset:3px}header a{color:#fff}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(32px,5vw,48px);line-height:1.14;margin-top:20px;letter-spacing:-1.4px}
+h2{font-size:clamp(22px,3.5vw,29px);line-height:1.16;letter-spacing:-.55px}h3{font-size:17px;margin-top:15px}
+header p{max-width:810px;color:#dbebed}
+button,select{border:1px solid #96b4b5;font:inherit;color:#16394f;background:white;border-radius:6px;font-size:14px;padding:7px 12px;cursor:pointer;max-width:100%}
+button{background:transparent;color:white}
+button:hover{background:#06685f}
+section{padding:clamp(16px,3vw,28px);background:white;border-radius:12px;margin-bottom:22px;border:1px solid #d7e3e3;scroll-margin-top:10px}
+.tag{color:#087463;letter-spacing:1.6px;font-weight:bold;text-transform:uppercase;font-size:12px;margin-bottom:9px}
+header .tag{color:#9bdec9;margin:0}
+.two{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.3fr);gap:clamp(20px,3vw,40px);margin-top:20px}
+.panel{border-radius:8px;padding:20px;background:#eff6f5;min-width:0;align-self:start}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:14px;border-bottom:1px solid #c6d9d6}
+small,footer,.note{font-size:14px;color:#4e6979}
+.metric{font-size:13px;font-weight:600;color:#486070}
+.metric b{display:block;color:#00685c;font-size:clamp(22px,3vw,30px);line-height:1.12;letter-spacing:-.7px;margin-top:4px}
+label{display:block;font-size:14.5px;font-weight:600}
+label+label{margin-top:12px}
+input[type=range]{cursor:pointer;accent-color:#007b68;width:100%;height:20px;margin:4px 0 0}
+select{display:block;width:100%;margin-top:6px}
+output{color:#006d62}
+.track{height:13px;background:#d7e6e4;border-radius:4px;overflow:hidden;margin:4px 0 8px}
+.band{height:100%;background:#0b806e}.barlabel{font-size:14px}
+.note{margin:12px 0 0}
+details{margin-top:16px;border-top:1px solid #dce6e6;padding-top:10px}
+summary{font-weight:600;color:#006858;cursor:pointer}
+details p{margin-top:9px;font-size:14px}
+.visual{overflow:auto;margin-top:18px}.visual svg{display:block;width:100%;height:auto;min-width:630px}
+.scroll{overflow:auto}.scroll table{white-space:nowrap;width:100%;font-size:14px;border-collapse:collapse}
+td,th{text-align:right;padding:9px 12px;border-bottom:1px solid #d9e3e6}th{color:white;background:#163b53}td:first-child,th:first-child{text-align:left}
+td:last-child{color:#8f3c22}tr:nth-child(even){background:#eff6f5}
+.alert{border-left:3px solid #b65932;padding:8px 12px;background:#fff6ed;color:#76331d}
+@media(max-width:720px){.two{grid-template-columns:minmax(0,1fr)}.wrap,main{padding:18px 12px}.panel{padding:14px}section{margin-bottom:14px}.stats{gap:14px}.metric b{font-size:22px}.barlabel{gap:5px}nav{gap:8px 14px}}
+</style></head><body>
+<header id="top"><div class="wrap">
+<div class="top"><div class="tag">Event Horizon Fund &nbsp; / &nbsp; 21 Dec 2026</div><button id="reset">Reset assumptions</button></div>
+<h1>Where to build 100 GW</h1>
+<p>Start with a fleet of land-based campuses. Test the power bill, the cost of faster equipment replacement, and the price at which moving equipment offshore or into orbit could pay.</p>
+<nav><a href="#scale">Campus costs</a><a href="#power">Power mix</a><a href="#ocean">Ocean and orbit</a><a href="100GW_study.pdf">Study PDF ↗</a><a href="model/README.md">Methods</a></nav>
+</div></header>
+<main>
+<noscript>Enable JavaScript for scenarios, or read the study PDF for the default results.</noscript>
+<section id="scale">
+<div class="tag">01 &nbsp; / &nbsp; Size and cost</div>
+<h2>How much infrastructure would it take?</h2>
+<p>Here the power rating can describe either the computer equipment or the utility connection. Costs scale in proportion to IT size. Change the delivered price to test a power bid.</p>
+<div class="two"><div id="first">
+<label>Definition of capacity<select id="basis"><option value="it">Rated computing equipment (IT)</option><option value="meter">Total facility at the selected PUE</option></select></label>
+</div><div class="panel" id="site" aria-live="polite"></div></div>
+<details><summary>See the 100 GW reference layout and cost boundary</summary>
+<div class="visual" tabindex="0"><!--DESIGN--></div>
+<p>The site owner buys power at the selected delivered price. The separate first installation estimate adds the study’s $543.6B generating portfolio at 100 GW IT, scaled in proportion to IT capacity only. It is a fixed reference for the initial investment. The annual cost includes delivered power once, 2% campus operating costs, IT hardware and 20-year facility capital recovery at 8%. No land, unusual connections, financing during construction or software expenses. Changing the electricity price here does not alter the dispatch study below.</p></details>
+</section>
+<section id="power">
+<div class="tag">02 &nbsp; / &nbsp; 676 generation portfolios</div>
+<h2>What is the lowest-cost power mix for your goals?</h2>
+<p>Fixed 100 GW of IT, 90% load and 1.15 PUE. Each design has 150 GW of gas capacity and no bulk battery. Wind and solar range from 0 to 250 GW each. Slide the emissions targets to see the cheapest passing design.</p>
+<div class="two"><div id="second"></div><div id="mix" class="panel" aria-live="polite"></div></div>
+<p class="note">Both emissions tests compare with all gas. The weak-wind test cuts each hour’s wind output by 20%. Prices include $12/MWh for delivery. Gas and carbon inputs apply only to this search. Results use four regional profiles and a single historical year.</p>
+<details><summary>Compare all nine reference cases and the worst week in the Texas simulation</summary>
+<p>Fixed comparison at $4 per million Btu and zero carbon price. A price per MWh served does not cover the cost of outages. All rows below are independent of the sliders.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Power design</th><th>Capital</th><th>$/MWh served</th><th>CO₂ per year</th><th>Unserved</th></tr></thead><tbody id="paths"></tbody></table></div>
+<div class="visual" tabindex="0"><!--WEEK--></div><p><a href="model/stress_week.csv">Hourly stress test</a> · <a href="model/power_cases.csv">Sensitivity cases</a> · <a href="model/sweep.csv">Full search</a></p>
+</details></section>
+<section id="ocean">
+<div class="tag">03 &nbsp; / &nbsp; Alternative locations</div><h2>What could we afford to pay for seawater or orbit?</h2>
+<p>These estimates use the site size, PUE and power price selected in section 01. The marine case holds computing output fixed. The orbital budget assumes identical IT economics and output.</p>
+<div class="two"><div id="third"></div><div id="compare" class="panel" aria-live="polite"></div></div>
+<p class="note">Marine savings assume 20 years at 8%. Subtract additional operating costs and downtime. The orbital ceiling uses the selected service life at 8% and all avoided non-IT site costs. It must cover launch, space platforms, communications and other incremental expenses. Radiator and solar areas scale linearly from the 1 MW spacecraft example in the report.</p></section>
+<footer>All calculations work offline. Changes reset on reload. Scroll wide diagrams on small screens. <a href="#top">Back to top</a></footer></main>
+<script>
+"use strict";
+const cases=/*SCENARIOS*/null;
+const search=/*SEARCH*/null;
+
+const el=id=>document.getElementById(id),v=id=>+el(id).value;
+const fmt=(x,d=1)=>Number(x).toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});
+const money=b=>b>=1000?"$"+fmt(b/1000,2)+"T":b>=1?"$"+fmt(b,2)+"B":"$"+fmt(b*1000,1)+"M";
+const cr=n=>.08/(1-1.08**(-n));
+const rows=[
+["first","size","Nameplate power",1,150,1,100," GW",0],
+["first","load","Electrical load factor",50,100,1,90,"%",0],
+["first","pue","Facility energy ÷ IT energy",1.03,1.40,.01,1.15,"",2],
+["first","rate","Delivered price ($/MWh)",30,200,.01,88.72,"",2],
+["first","shell","Facility cost ($M/IT MW)",5,25,.1,11.3,"",1],
+["first","it","IT cost ($M/IT MW)",5,60,.5,25,"",1],
+["first","life","IT replacement cycle",2,8,1,4," years",0],
+["second","gas","Gas ($/million Btu)",1,14,.25,4,"",2],
+["second","co2","Carbon price ($/tonne)",0,250,5,0,"",0],
+["second","cut","Minimum direct CO₂ reduction",0,90,5,60,"%",0],
+["second","weak","Minimum cut with weaker wind",0,90,5,50,"%",0],
+["third","wet","Marine facility PUE",1.01,1.30,.01,1.08,"",2],
+["third","mass","Orbital system mass",10,100,1,40," kg/kW",0],
+["third","launch","Launch price ($/kg)",10,1500,10,200,"",0],
+["third","duration","Orbital platform life",2,15,1,5," years",0]
+];
+for(const [group,id,title,min,max,step,init] of rows){
+ const label=document.createElement("label");
+ label.htmlFor=id;
+ label.innerHTML='<span class="row"><span>'+title+'</span><output id="'+id+'val" for="'+id+'"></output></span><input id="'+id+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+init+'">';
+ el(group).appendChild(label);
+ el(id).addEventListener('input',update);
+}
+const metrics=pairs=>'<div class="stats">'+pairs.map(([title,val])=>'<div class="metric">'+title+'<b>'+val+'</b></div>').join('')+'</div>';
+const bar=(name,text,ratio,color)=>'<div class="barlabel"><span>'+name+'</span><b>'+text+'</b></div><div class="track"><div class="band" style="width:'+100*ratio+'%;background:'+color+'"></div></div>';
+el("paths").innerHTML=cases.map(r=>'<tr><td>'+r.case+'</td><td>'+money(+r.generation_capex_bn)+'</td><td>'+fmt(r.usd_mwh_served,2)+'</td><td>'+fmt(r.direct_co2_mt)+' Mt</td><td>'+fmt(r.missing_twh,2)+' TWh</td></tr>').join("");
+function update(){
+ for(const [,id,,,,,init,suffix,d] of rows){
+  el(id+"val").value=fmt(v(id),d)+suffix;
+  el(id).setAttribute("aria-valuetext",fmt(v(id),d)+suffix);
+ }
+ const gw=v("size")/(el("basis").value==="it"?1:v("pue"));
+ const avg=gw*v("load")/100, mwh=avg*8.76,energy=mwh*v("pue");
+ const bill=energy*v("rate")/1000;
+ const cap=gw*v("shell"),tech=gw*v("it"),other=cap*(cr(20)+.02),device=tech*cr(v("life"));
+ const all=bill+other+device;
+ el("site").innerHTML=metrics([["Installed IT",fmt(gw,2)+" GW"],["Annual electricity",fmt(energy,2)+" TWh"],["First build with reference supply",money(cap+tech+gw*5.436)],["Annual equivalent",money(all)]])+
+ '<h3>Annual cost by category</h3>'+bar('IT equipment',money(device),device/all,'#00695e')+bar('Campus and operations',money(other),other/all,'#3e748c')+bar('Purchased power',money(bill),bill/all,'#b66031')+
+ '<p class="note">The site requires '+fmt(avg*v("pue"),2)+' GW on average. Without owned generation, the first installation is '+money(cap+tech)+'. At a constant 200 kW per rack this is '+fmt(gw*5000,0)+' rack equivalents.</p>';
+ const eligible=search.filter(a=>a[3]>=v("cut")&&a[4]>=v("weak")).map(a=>[...a,a[5]+a[2]/906.66*((v("gas")-4)*7+v("co2")*7*52.91/1000)]).sort((a,b)=>a[6]-b[6]);
+ if(!eligible.length){el("mix").innerHTML='<p class="alert">None of the 676 designs meets both goals. Try a lower target or investigate storage and additional low-carbon firm power.</p>'}
+ else{
+  const [w,s,g,c,l,base,cost]=eligible[0];
+  el("mix").innerHTML=metrics([["Wind",w+" GW"],["Solar",s+" GW"],["Delivered price","$"+fmt(cost,2)+"/MWh"],["Generation investment",money(240+w*1.712+s*1.484)]])+
+    '<h3>Reduction in direct emissions</h3>'+bar("Base year",fmt(c,2)+"%",c/100,"#00695e")+bar("Wind 20% lower",fmt(l,2)+"%",l/100,"#3e748c")+
+    '<p class="note">'+eligible.length+' designs pass. The lowest-cost design uses '+fmt(g)+' TWh of gas generation and emits '+fmt(g*7*52.91/1000)+' Mt of direct CO₂ a year.</p>';
+ }
+ const savings=mwh*(v("pue")-v("wet"))*v("rate")/1000;
+ const kg=gw*v("mass")*1e6,ceiling=(bill+other)*1e9/cr(v("duration"))/kg,launch=v("launch")*kg/1e9;
+ el("compare").innerHTML=metrics([["Marine savings per year",savings>=0?money(savings):"−"+money(-savings)],["Extra marine investment justified",money(Math.max(0,savings)/cr(20))],["Orbital launch alone",money(launch)],["Total orbital allowance","$"+fmt(ceiling,0)+"/kg"]])+
+ '<h3>Orbit at this scale</h3><p>'+fmt(kg/1e6,0)+' thousand tonnes would take about '+fmt(Math.ceil(kg/200000),0)+' launches carrying 200 tonnes each. The example scales to '+fmt(gw*5.64)+' km² of solar arrays and '+fmt(gw*2.50)+' km² of radiators.</p><p class="note">'+(ceiling>v("launch")?'After launch, about $'+fmt(ceiling-v("launch"),1)+'/kg remains for everything else.':'Launch alone meets or exceeds the available budget.')+'</p>';
+}
+el('basis').addEventListener('change',update);
+el('reset').addEventListener('click',()=>{for(const [,id,,,,,init] of rows)el(id).value=init;el('basis').value='it';update()});
+update();
+</script></body></html>
