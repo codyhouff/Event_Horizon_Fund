@@ -1,0 +1,11 @@
+rank,title,points,citation_reach,job_market_signal,feasibility,field,first_dataset,main_constraint
+1,The Discovery Backlog,19,9,8,2,Innovation economics,Forecasting tournament with a blind audit of shelved candidates,External validity of a digital tournament
+2,The Cost of Getting the Job Done,17,10,4,3,Measurement and labor,A fixed basket of tasks with failures and paid review,Maintaining quality and updating the basket
+3,Who Trains the Next Expert?,13,5,6,2,Labor and education,Training cohorts with randomized practice and follow-up,Delayed assessment and attrition
+4,Who Pays for Compute That Never Arrives?,11,4,5,2,Energy and regulation,Campus vintages matched to utility dockets and rate orders,True contractual exposure and few realized defaults
+5,What Does an AECI Point Buy?,10,4,2,4,Forecasting and measurement,Frozen model releases linked to unseen tasks,Sparse comparable releases and revised indices
+6,Does AI Research Compound?,9,4,4,1,Productivity and growth,Two rounds of research with randomized reuse,Disentangling transferable methods from extra resources
+7,After the Idea Boom,8,4,2,2,Macroeconomics and growth,Project histories from design through repeated use,Estimating how fast the economy adds validation capacity
+8,The Cost of Thinking Alike,6,2,2,2,Economics of science,Matched research portfolios with independently scored outcomes,Measuring shared errors without rewarding noise
+9,When Cheaper AI Uses More Compute,4,2,1,1,Industrial organization and energy,Randomized prices and efficiency with metered workloads,Observing off-platform substitution and power
+10,Who Gets to Build the Discovery?,3,1,1,1,Industrial organization and innovation,Invention disclosures including deals that failed,Partner access and selection into licensing

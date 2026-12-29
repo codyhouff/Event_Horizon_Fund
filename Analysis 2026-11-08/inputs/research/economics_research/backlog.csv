@@ -1,0 +1,26 @@
+scenario,year,eligible,capacity,expiry_rate,obsolete,tests,waiting,workload_years_at_current_rate
+Fixed tests,1,500,100,0,0,100,400,4.0
+Fixed tests,2,500,100,0,0,100,800,8.0
+Fixed tests,3,500,100,0,0,100,1200,12.0
+Fixed tests,4,500,100,0,0,100,1600,16.0
+Fixed tests,5,500,100,0,0,100,2000,20.0
+Twice the tests,1,500,200,0,0,200,300,1.5
+Twice the tests,2,500,200,0,0,200,600,3.0
+Twice the tests,3,500,200,0,0,200,900,4.5
+Twice the tests,4,500,200,0,0,200,1200,6.0
+Twice the tests,5,500,200,0,0,200,1500,7.5
+Fewer eligible,1,150,100,0,0,100,50,0.5
+Fewer eligible,2,150,100,0,0,100,100,1.0
+Fewer eligible,3,150,100,0,0,100,150,1.5
+Fewer eligible,4,150,100,0,0,100,200,2.0
+Fewer eligible,5,150,100,0,0,100,250,2.5
+Tests keep up,1,500,500,0,0,500,0,0.0
+Tests keep up,2,500,500,0,0,500,0,0.0
+Tests keep up,3,500,500,0,0,500,0,0.0
+Tests keep up,4,500,500,0,0,500,0,0.0
+Tests keep up,5,500,500,0,0,500,0,0.0
+Old projects expire,1,500,100,0.2,0.0,100,400.0,4.0
+Old projects expire,2,500,100,0.2,80.0,100,720.0,7.2
+Old projects expire,3,500,100,0.2,144.0,100,976.0,9.76
+Old projects expire,4,500,100,0.2,195.2,100,1180.8,11.808
+Old projects expire,5,500,100,0.2,236.16,100,1344.64,13.4464

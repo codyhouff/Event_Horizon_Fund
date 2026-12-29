@@ -1,0 +1,1060 @@
+{
+  "sources": {
+    "A1": {
+      "label": "Anthropic final prospectus · MD&A, quarterly results and expense note",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+    },
+    "A2": {
+      "label": "Anthropic · How AI is changing AI research, Figs. 1–12, Appendix E",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    "A3": {
+      "label": "Anthropic · Evidence from scaling agents",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    "A4": {
+      "label": "Anthropic · Internal measurement and compute audit",
+      "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+    },
+    "A5": {
+      "label": "Anthropic · How employment is changing",
+      "url": "https://www.anthropic.com/research/employment-at-anthropic"
+    },
+    "A6": {
+      "label": "Anthropic · December waiting-period pilot",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    "A7": {
+      "label": "Anthropic · Engineering survey",
+      "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic"
+    },
+    "A8": {
+      "label": "Anthropic · Frontier Academy",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy"
+    },
+    "A9": {
+      "label": "Anthropic · Amazon capacity agreement",
+      "url": "https://www.anthropic.com/news/anthropic-amazon-compute"
+    },
+    "A10": {
+      "label": "Anthropic · Google and Broadcom deal",
+      "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute"
+    },
+    "A11": {
+      "label": "Anthropic · Finance products",
+      "url": "https://www.anthropic.com/news/finance-agents"
+    },
+    "O1": {
+      "label": "OpenAI · Research acceleration, December 23 revision and embedded data",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+    },
+    "O2": {
+      "label": "OpenAI · September research acceleration and task chart",
+      "url": "https://openai.com/index/research-acceleration-view-inside-openai/"
+    },
+    "O3": {
+      "label": "OpenAI · Research oversight",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/"
+    },
+    "O4": {
+      "label": "OpenAI · Monitoring compute",
+      "url": "https://openai.com/index/pacing-model-development-cyber-capabilities/"
+    },
+    "O5": {
+      "label": "OpenAI · Strategic plan",
+      "url": "https://openai.com/index/built-to-benefit-everyone-our-plan/"
+    },
+    "O6": {
+      "label": "OpenAI · Frontier",
+      "url": "https://openai.com/index/introducing-openai-frontier/"
+    },
+    "O7": {
+      "label": "OpenAI · Enterprise usage",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/"
+    },
+    "O8": {
+      "label": "OpenAI · Stargate progress",
+      "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/"
+    },
+    "O9": {
+      "label": "OpenAI · Broadcom processor",
+      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/"
+    },
+    "O10": {
+      "label": "OpenAI · Amazon partnership",
+      "url": "https://openai.com/index/amazon-partnership/"
+    },
+    "O11": {
+      "label": "OpenAI · Microsoft amendment",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    "O12": {
+      "label": "OpenAI · Infrastructure mix and enterprise share",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    "O13": {
+      "label": "OpenAI · AWS Marketplace distribution",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    "E1": {
+      "label": "Epoch AI · Compute spending history",
+      "url": "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth"
+    },
+    "E2": {
+      "label": "Epoch AI · Scaling for Performance, p. 17 note 10",
+      "url": "https://epoch.ai/files/Scaling_for_Performance.pdf#page=17"
+    },
+    "E3": {
+      "label": "Epoch AI · Final training runs",
+      "url": "https://epoch.ai/gradient-updates/r-and-d-vs-training-compute"
+    },
+    "E4": {
+      "label": "METR · October assessment",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    "E5": {
+      "label": "METR · Detailed assessment",
+      "url": "https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=2"
+    },
+    "F1": {
+      "label": "The Information · OpenAI cost forecasts",
+      "url": "https://www.theinformation.com/articles/openai-boost-revenue-forecasts-predicts-112-billion-cash-burn-2030/"
+    },
+    "F2": {
+      "label": "The Information · OpenAI Q3 results",
+      "url": "https://www.theinformation.com/articles/openai-revenue-jumps-10-billion-third-quarter/"
+    },
+    "F3": {
+      "label": "Reuters via Investing.com · Brockman forecast",
+      "url": "https://www.investing.com/news/stock-market-news/openai-projects-50-billion-spending-on-computing-power-this-year-brockman-says-4660756"
+    },
+    "O14": {
+      "label": "OpenAI · Ohio project",
+      "url": "https://openai.com/index/openai-joins-ports-pike-project/"
+    },
+    "A12": {
+      "label": "Anthropic · Microsoft and NVIDIA",
+      "url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships"
+    },
+    "O15": {
+      "label": "OpenAI · GPT-5.3-Codex development",
+      "url": "https://openai.com/index/introducing-gpt-5-3-codex/"
+    },
+    "O16": {
+      "label": "OpenAI · GPT-5.6 production inference",
+      "url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency/"
+    },
+    "O17": {
+      "label": "OpenAI · Voyager, GPT-Ada throughput and JavaScript engine",
+      "url": "https://openai.com/index/voyager/"
+    },
+    "O18": {
+      "label": "OpenAI · Jalapeño engineering and performance results",
+      "url": "https://openai.com/index/jalapeno-first-results/"
+    },
+    "O19": {
+      "label": "OpenAI · Chip design with OpenAI models and AMD",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models/"
+    },
+    "O20": {
+      "label": "OpenAI · Physical engineering, hardware and manufacturing",
+      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/"
+    },
+    "O21": {
+      "label": "OpenAI · Internal data agent",
+      "url": "https://openai.com/index/inside-our-in-house-data-agent/"
+    },
+    "O22": {
+      "label": "OpenAI · Navier–Stokes project resources and methods",
+      "url": "https://openai.com/index/navier-stokes-solution/"
+    },
+    "A13": {
+      "label": "Anthropic · Scion and the source control migration",
+      "url": "https://www.anthropic.com/research/redesigning-source-control"
+    },
+    "A14": {
+      "label": "Anthropic · Internal code review and approvals",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+    },
+    "A15": {
+      "label": "Anthropic · Claude application performance sprint",
+      "url": "https://claude.dev/blog/how-we-made-claude-ai-faster/"
+    },
+    "A16": {
+      "label": "Anthropic · Claude Docs launch testing and cost",
+      "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+    },
+    "A17": {
+      "label": "Anthropic · Automated alignment experiments",
+      "url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
+    },
+    "A18": {
+      "label": "Anthropic · Fermat proof replication with 1,000 agents",
+      "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/"
+    }
+  },
+  "expenses": {
+    "quarter": [
+      "25 Q1",
+      "25 Q2",
+      "25 Q3",
+      "25 Q4",
+      "26 Q1",
+      "26 Q2",
+      "26 Q3"
+    ],
+    "revenue": [
+      376,
+      787,
+      1382,
+      2040,
+      4731,
+      11555,
+      16956
+    ],
+    "compute": [
+      944,
+      1390,
+      2047,
+      2945,
+      3387,
+      5558,
+      9863
+    ],
+    "personnel": [
+      218,
+      320,
+      489,
+      812,
+      1295,
+      1857,
+      1711
+    ],
+    "settlement": [
+      0,
+      0,
+      1500,
+      0,
+      0,
+      0,
+      0
+    ],
+    "commercial": [
+      24,
+      96,
+      202,
+      246,
+      1033,
+      2135,
+      2361
+    ],
+    "administration": [
+      125,
+      181,
+      233,
+      873,
+      683,
+      1031,
+      3588
+    ],
+    "total": [
+      1311,
+      1987,
+      4471,
+      4876,
+      6398,
+      10581,
+      17523
+    ]
+  },
+  "functional": {
+    "2025 FY": [
+      2773,
+      6338,
+      911,
+      1500,
+      1123
+    ],
+    "2025 9M": [
+      1796,
+      3594,
+      530,
+      1500,
+      349
+    ],
+    "2026 9M": [
+      4812,
+      19240,
+      6619,
+      0,
+      3831
+    ]
+  },
+  "o_compute": {
+    "2024 plan": [
+      4,
+      1.8
+    ],
+    "2025 estimate": [
+      8.3,
+      8
+    ],
+    "2026 plan": [
+      32,
+      14
+    ],
+    "2027 plan": [
+      65,
+      26
+    ]
+  },
+  "a_time": {
+    "areas": [
+      "Core training",
+      "Research tools",
+      "Training infrastructure",
+      "Model safety and evaluation",
+      "Agent monitoring",
+      "Misuse safeguards",
+      "Security",
+      "Societal preparedness"
+    ],
+    "Jan–Feb": [
+      130,
+      30,
+      116,
+      30,
+      14,
+      42,
+      39,
+      8
+    ],
+    "Sep–Oct": [
+      185,
+      34,
+      160,
+      61,
+      55,
+      80,
+      155,
+      28
+    ]
+  },
+  "o_time": {
+    "areas": [
+      "Post-training",
+      "Scaling and infrastructure",
+      "Safety and alignment",
+      "Pretraining",
+      "Other"
+    ],
+    "Jan 26": [
+      32.8,
+      29,
+      16.3,
+      16,
+      5.7
+    ],
+    "Mar 9": [
+      33.3,
+      29.8,
+      17.6,
+      16.3,
+      6.4
+    ],
+    "Apr 20": [
+      32.4,
+      27.3,
+      16.4,
+      15.9,
+      8.8
+    ],
+    "Jun 1": [
+      35.1,
+      30.4,
+      19,
+      18.4,
+      8.6
+    ],
+    "Jul 20": [
+      38.4,
+      32.4,
+      22.3,
+      19,
+      10.4
+    ],
+    "Aug 31": [
+      38,
+      35.5,
+      27.1,
+      21.5,
+      13
+    ],
+    "Sep 21": [
+      37.5,
+      35.7,
+      29,
+      22.4,
+      13.4
+    ]
+  },
+  "tasks": {
+    "areas": [
+      "Decide",
+      "Design",
+      "Build",
+      "Run",
+      "Analyze",
+      "Communicate"
+    ],
+    "counts": [
+      3,
+      2,
+      2,
+      3,
+      4,
+      4
+    ],
+    "labels": [
+      "Choose work",
+      "Continue or stop",
+      "Staff and compute",
+      "Plan experiments",
+      "Technical specifications",
+      "Research and infrastructure code",
+      "Training and evaluation data",
+      "Run experiments and troubleshoot",
+      "Cluster operations",
+      "Live serving reliability",
+      "Interpret experiments",
+      "Characterize models",
+      "Production usage analysis",
+      "External literature",
+      "Write-ups and documentation",
+      "Technical help and review",
+      "Status and work logs",
+      "Communicate decisions"
+    ],
+    "output_tokens": {
+      "2026-01-20": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7101.38,
+        0,
+        0,
+        350,
+        0,
+        0,
+        37.52,
+        0,
+        0,
+        540.17,
+        3185.46,
+        0,
+        0
+      ],
+      "2026-03-31": [
+        400.19,
+        0,
+        4.28,
+        75.98,
+        2080.29,
+        65143.22,
+        5190.37,
+        17240.13,
+        3758.42,
+        896.24,
+        3952.83,
+        1423.08,
+        625.09,
+        0,
+        5745.77,
+        19607.73,
+        3768.77,
+        42.78
+      ],
+      "2026-06-30": [
+        1459.66,
+        1.26,
+        436.57,
+        1035.07,
+        5715.4,
+        92069.88,
+        4992.74,
+        40619.82,
+        15792.19,
+        5626.33,
+        12006.42,
+        5234.6,
+        2226.25,
+        27.42,
+        15251.05,
+        62969.05,
+        4272.49,
+        27.28
+      ],
+      "2026-08-15": [
+        2541.56,
+        191.98,
+        1554.56,
+        5328.37,
+        10841.22,
+        233303.21,
+        14978.09,
+        139563.64,
+        39343.84,
+        13255.79,
+        43204.93,
+        12285.25,
+        3244.28,
+        765.91,
+        20527.27,
+        173640.01,
+        8226.79,
+        36.52
+      ]
+    },
+    "tasks_per_day": {
+      "2026-03-31": [
+        0,
+        0,
+        0,
+        0,
+        0.1,
+        2.5,
+        0,
+        0.3,
+        0.2,
+        0,
+        0.1,
+        0,
+        0,
+        0,
+        0.3,
+        2.3,
+        0.1,
+        0
+      ],
+      "2026-06-30": [
+        0,
+        0,
+        0,
+        0.1,
+        0.2,
+        3.5,
+        0.2,
+        1.1,
+        0.6,
+        0.1,
+        0.2,
+        0.1,
+        0,
+        0,
+        0.8,
+        4.7,
+        0.3,
+        0
+      ],
+      "2026-09-30": [
+        0,
+        0,
+        0,
+        0.1,
+        0.4,
+        5.4,
+        0.4,
+        1.9,
+        2.2,
+        0.3,
+        0.5,
+        0.3,
+        0.1,
+        0,
+        1.9,
+        9.4,
+        0.4,
+        0
+      ],
+      "2026-10-18": [
+        0.1,
+        0,
+        0.1,
+        0.1,
+        0.4,
+        5.4,
+        0.3,
+        2.1,
+        2.5,
+        0.3,
+        0.7,
+        0.3,
+        0.1,
+        0,
+        1.7,
+        10.2,
+        0.7,
+        0.1
+      ],
+      "2026-11-24": [
+        0.1,
+        0,
+        0,
+        0.3,
+        0.4,
+        5.2,
+        0.3,
+        2.2,
+        2.2,
+        0.2,
+        0.7,
+        0.4,
+        0.1,
+        0,
+        1.5,
+        9.6,
+        0.6,
+        0.1
+      ]
+    },
+    "al4": [
+      14,
+      32,
+      74,
+      64,
+      78,
+      70
+    ],
+    "success": [
+      61,
+      49.9,
+      43.9,
+      48.9,
+      54.3,
+      68.4
+    ]
+  },
+  "duration": {
+    "under 15m": [
+      82.8,
+      15
+    ],
+    "15–30m": [
+      73.3,
+      12.5
+    ],
+    "30–60m": [
+      64.9,
+      22.6
+    ],
+    "1–2h": [
+      52.3,
+      15.9
+    ],
+    "2–4h": [
+      45.2,
+      15.1
+    ],
+    "4–8h": [
+      34.2,
+      13.1
+    ],
+    "8h+": [
+      27.7,
+      5.8
+    ]
+  },
+  "days": {
+    "2026-06-30": [
+      1.4,
+      1.9,
+      1.6,
+      1.4,
+      0.6
+    ],
+    "2026-09-30": [
+      5.2,
+      7.3,
+      7.1,
+      3.9,
+      2.8
+    ],
+    "2026-10-18": [
+      5.8,
+      8.4,
+      7.9,
+      4.3,
+      2.8
+    ],
+    "2026-11-24": [
+      6.9,
+      9.8,
+      9.7,
+      5.1,
+      2
+    ]
+  },
+  "agent_usage": [
+    [
+      "2026-03-31",
+      26.07,
+      166.51,
+      5.7,
+      31.9
+    ],
+    [
+      "2026-06-30",
+      251,
+      1184.28,
+      28.28,
+      135.05
+    ],
+    [
+      "2026-09-30",
+      1489.32,
+      11385.59,
+      97.95,
+      535.2
+    ],
+    [
+      "2026-10-18",
+      2453.39,
+      23266.25,
+      126.8,
+      733.19
+    ],
+    [
+      "2026-11-24",
+      1364.88,
+      16750.52,
+      131.1,
+      892.13
+    ]
+  ],
+  "teams": [
+    "Overall",
+    "Pretraining",
+    "Post-training",
+    "Scaling and infrastructure",
+    "Other"
+  ],
+  "pay_multiple": {
+    "September": [
+      2,
+      2.3,
+      3.1,
+      1.9,
+      0.7
+    ],
+    "November": [
+      2.6,
+      3.7,
+      3.9,
+      1.6,
+      0.4
+    ]
+  },
+  "scenarios": [
+    [
+      "Efficiency wins",
+      4,
+      1,
+      6,
+      1.1,
+      0.8,
+      0.8
+    ],
+    [
+      "Broader adoption",
+      10,
+      1.5,
+      5,
+      1.1,
+      0.7,
+      0.75
+    ],
+    [
+      "Research race",
+      25,
+      2,
+      4,
+      1,
+      0.6,
+      0.7
+    ]
+  ],
+  "selected_signals": [
+    [
+      "Anthropic",
+      "Jul 13–20",
+      "Safety share of AI R&D compute",
+      6,
+      "%",
+      "Conservative workload classification",
+      "A4"
+    ],
+    [
+      "Anthropic",
+      "Jul 13–20",
+      "Safety share of AI-driven R&D compute",
+      12,
+      "%",
+      "Narrower denominator than total research compute",
+      "A4"
+    ],
+    [
+      "Anthropic",
+      "Aug",
+      "Agent-led share of AI R&D",
+      26,
+      "%",
+      "Automation Index at AL4+",
+      "A4"
+    ],
+    [
+      "Anthropic",
+      "Late Nov",
+      "Agent-led share of AI R&D",
+      51,
+      "%",
+      "Automation Index across 542 workstreams",
+      "A2"
+    ],
+    [
+      "Anthropic",
+      "Nov 30",
+      "Merged changes authored by agents",
+      96.4,
+      "%",
+      "Daily point, different coverage from AI R&D",
+      "A2"
+    ],
+    [
+      "Anthropic",
+      "Oct",
+      "Units without human intervention",
+      14,
+      "%",
+      "Different sample and definition from AL4",
+      "A2"
+    ],
+    [
+      "Anthropic",
+      "Oct",
+      "High-stakes units with all six automation conditions",
+      0.4,
+      "%",
+      "Share of all sampled units",
+      "A2"
+    ],
+    [
+      "Anthropic",
+      "Oct",
+      "Typical concurrent agents",
+      43000,
+      "agents",
+      "Most used internal platform",
+      "A3"
+    ],
+    [
+      "Anthropic",
+      "Oct",
+      "Agents working in teams of at least 10",
+      72,
+      "%",
+      "Agent count",
+      "A3"
+    ],
+    [
+      "Anthropic",
+      "Oct",
+      "Output tied to work estimated at one human week or longer",
+      70,
+      "%",
+      "Output tokens classified by estimated task length",
+      "A3"
+    ],
+    [
+      "Anthropic",
+      "Nov 22",
+      "API-equivalent daily usage median",
+      23000,
+      "USD",
+      "Includes shared agents and prices for close public models",
+      "A2"
+    ],
+    [
+      "Anthropic",
+      "Nov 22",
+      "API-equivalent daily usage p90",
+      252000,
+      "USD",
+      "Same 28-day average",
+      "A2"
+    ],
+    [
+      "Anthropic",
+      "Oct",
+      "Completed work per person vs January",
+      9,
+      "multiple",
+      "Median workstream, trace-based estimate",
+      "A2"
+    ],
+    [
+      "Anthropic",
+      "Oct assessment",
+      "AECI slope ratio",
+      1.9,
+      "multiple",
+      "METR fit, interval 1.5 to 2.8",
+      "E4"
+    ],
+    [
+      "Anthropic",
+      "Prospectus",
+      "Committed spend",
+      900.9,
+      "USD bn",
+      "Including future leases and post-quarter agreements",
+      "A1"
+    ],
+    [
+      "Anthropic",
+      "Prospectus",
+      "Expected before end of 2030",
+      451.6,
+      "USD bn",
+      "Subset of broad commitments",
+      "A1"
+    ],
+    [
+      "Anthropic",
+      "Prospectus",
+      "Due in 12 months after Sep 30",
+      70.7,
+      "USD bn",
+      "Overlaps the previous two totals",
+      "A1"
+    ],
+    [
+      "Anthropic",
+      "Third-party scenario",
+      "Internal inference within total compute",
+      16,
+      "%",
+      "Unverified price-based estimate cited by Epoch",
+      "E2"
+    ],
+    [
+      "OpenAI",
+      "May 5",
+      "2026 compute forecast",
+      50,
+      "USD bn",
+      "Testimony via Reuters. Separate from $46bn component plan",
+      "F3"
+    ],
+    [
+      "OpenAI",
+      "Q3",
+      "Reported revenue",
+      10,
+      "USD bn",
+      "Approximate. Media report",
+      "F2"
+    ],
+    [
+      "OpenAI",
+      "Q3",
+      "Reported operating loss",
+      10.9,
+      "USD bn",
+      "Press basis, may exclude items",
+      "F2"
+    ],
+    [
+      "OpenAI",
+      "Aug",
+      "Monitoring overhead",
+      20,
+      "%",
+      "Only inference being monitored",
+      "O4"
+    ],
+    [
+      "OpenAI",
+      "September discussion",
+      "Internal deployment share",
+      2,
+      "%",
+      "Total research compute, Codex plus ChatGPT and API",
+      "O1"
+    ],
+    [
+      "OpenAI",
+      "Nov 22",
+      "Experiments per active experimenter",
+      2.83,
+      "multiple",
+      "Four weeks vs 2025 baseline",
+      "O1"
+    ],
+    [
+      "OpenAI",
+      "Nov",
+      "Output tokens from agent products",
+      76,
+      "%",
+      "External enterprise product sample",
+      "O7"
+    ],
+    [
+      "OpenAI",
+      "Apr–Nov",
+      "Research conversations with an agent design decision",
+      20,
+      "%",
+      "Research staff, classifier estimate",
+      "O3"
+    ],
+    [
+      "OpenAI",
+      "Aug–Nov 24",
+      "Monitor a run",
+      75.4,
+      "%",
+      "Estimated success without intervention among delegated tasks",
+      "O1"
+    ],
+    [
+      "OpenAI",
+      "Aug–Nov 24",
+      "Launch a run",
+      32.7,
+      "%",
+      "Same updated task chart",
+      "O1"
+    ],
+    [
+      "OpenAI",
+      "Aug–Nov 24",
+      "Review code",
+      66,
+      "%",
+      "Same updated task chart",
+      "O1"
+    ],
+    [
+      "OpenAI",
+      "Aug–Nov 24",
+      "Write inference code",
+      36.2,
+      "%",
+      "Same updated task chart",
+      "O1"
+    ]
+  ]
+}

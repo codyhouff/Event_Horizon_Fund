@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="324" viewBox="0 0 880 324" role="img" aria-label="A worse fallback can turn a licensing fee into sponsorship">
+<rect width="880" height="324" fill="white"/>
+<text x="10" y="24" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">MODEL    /    ILLUSTRATIVE POINTS</text>
+<text x="10" y="60" font-size="25" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">A worse fallback can turn a licensing fee into sponsorship</text>
+<text x="11" y="93" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">Lab’s own report</text>
+<text x="334" y="93" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="end">Lab pays</text>
+<text x="438" y="93" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">Partner pays</text>
+<text x="864" y="93" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">Deal rate</text>
+<line x1="386" y1="106" x2="386" y2="275" stroke="#12304b" stroke-width="1.5"/>
+<text x="11" y="133" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Early  ·  available tester</text>
+<text x="864" y="133" font-size="18" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="end">22.5%</text>
+<rect x="386" y="118" width="56.25" height="18" fill="#00776f"/>
+<text x="452.25" y="133" font-size="17" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">+0.75</text>
+<rect x="586" y="118" width="180" height="18" fill="#e8eff1"/>
+<rect x="586" y="118" width="101.25" height="18" fill="#12304b"/>
+<text x="11" y="175" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Late  ·  available tester</text>
+<text x="864" y="175" font-size="18" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="end">37.5%</text>
+<rect x="329.75" y="160" width="56.25" height="18" fill="#b54d23"/>
+<text x="319.75" y="175" font-size="17" font-weight="700" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="end">−0.75</text>
+<rect x="586" y="160" width="180" height="18" fill="#e8eff1"/>
+<rect x="586" y="160" width="168.75" height="18" fill="#12304b"/>
+<text x="11" y="217" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Early  ·  busy tester</text>
+<text x="864" y="217" font-size="18" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="end">15.0%</text>
+<circle cx="386" cy="211" r="5" fill="#476276" stroke="white" stroke-width="1.4"/>
+<text x="402" y="216" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">Free</text>
+<rect x="586" y="202" width="180" height="18" fill="#e8eff1"/>
+<rect x="586" y="202" width="67.5" height="18" fill="#12304b"/>
+<text x="11" y="259" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Late  ·  busy tester</text>
+<text x="864" y="259" font-size="18" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="end">30.0%</text>
+<rect x="273.5" y="244" width="112.5" height="18" fill="#b54d23"/>
+<text x="263.5" y="259" font-size="17" font-weight="700" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="end">−1.50</text>
+<rect x="586" y="244" width="180" height="18" fill="#e8eff1"/>
+<rect x="586" y="244" width="135.0" height="18" fill="#12304b"/>
+<line x1="10" y1="190" x2="864" y2="190" stroke="#d7e3e7" stroke-width="1"/>
+<text x="10" y="306" font-size="16" font-weight="400" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">Fixed-value benchmark only. Actual choices and delivery rates remain unobserved.</text>
+</svg>

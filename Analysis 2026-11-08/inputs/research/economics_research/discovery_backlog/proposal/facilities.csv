@@ -1,0 +1,6 @@
+facility,period,requested,allocated,submitted_proposals,awarded_proposals,source,scope_note
+Diamond,2021/22,12635,6983,1116,719,https://www.diamond.ac.uk/dam/jcr%3A282b7044-b51b-45f5-bd56-24279531bae8/DiamondAnnualReview2022_concise.pdf#page=6,Peer reviewed routes incl microscopes. Pandemic affected capacity.
+Diamond,2022/23,24252,16478,1906,1420,https://www.diamond.ac.uk/dam/jcr%3A0e186532-e38c-4fef-bfc7-0c7d5bf74d23/DiamondAnnualReview2023_concise.pdf#page=8,Peer reviewed routes incl microscopes.
+Diamond,2023/24,26211,15972,2034,1312,https://www.diamond.ac.uk/docroot/flippingbooks/DiamondAnnualReview2024/8/,Peer reviewed routes incl microscopes.
+ESRF,2017,34268,14752,2409,1022,https://www.esrf.fr/home/news/general/content-news/general/esrf-2017-beamtime-allocation-sets-new-record-high.html,Annual results as reported.
+ALS,2027-1,6442,2005,,,https://als.lbl.gov/general-user-proposal-score-statistics/,General users Jan-Jun allocation. Snapshot read 2026-12-28. See ../als_2027_1.csv.

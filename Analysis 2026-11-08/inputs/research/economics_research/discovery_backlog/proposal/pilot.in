@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who pays to prove an idea? • Practice market</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f3;color:#142f47;font:16px/1.48 'Segoe UI',sans-serif}
+main{max-width:920px;margin:auto;padding:2rem 1rem}
+header{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;color:#08756b;font-weight:700;letter-spacing:.1em;font-size:.8rem}
+a{color:#006b64}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:-.03em}h1{font-size:clamp(2rem,5vw,3rem);margin:.7em 0 .35em}h2{font-size:1.72rem;margin:0 0 .5em}
+section{background:white;border-top:4px solid #00796f;border-radius:6px;padding:clamp(1rem,4vw,2rem);margin:1.3rem 0;box-shadow:0 .3rem 1rem #1b39490a}
+p{margin:.6em 0 1em}.sub,small{color:#4c687d;font-size:.92em}b{font-weight:650}
+label{display:block;font-weight:600}select,button{background:white;color:#134e51;font:600 .97rem 'Segoe UI',sans-serif;border:1px solid #a8c6c7;border-radius:6px;padding:.62em .9em;cursor:pointer}
+select{width:100%;margin:.45em 0 1em}button.primary{background:#076e66;color:#fff;border-color:#076e66}button:hover{box-shadow:0 0 0 2px #72bfab}
+.banner{padding:.9rem 1rem;background:#e8f5f1;color:#165d55;border-radius:5px;margin:1rem 0}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.act{display:flex;flex-wrap:wrap;gap:.8em;align-items:center}
+table{width:100%;border-collapse:collapse;font-size:.97em;font-variant-numeric:tabular-nums}
+td,th{padding:.55em;text-align:right;border-bottom:1px solid #d8e2e4}td:first-child,th:first-child{text-align:left}th{background:#183a54;color:white}tr:nth-child(even){background:#f2f7f7}
+input{accent-color:#00796d;width:100%;margin:1rem 0}.scroll{overflow:auto;margin:.9em 0}output{color:#a6451d;font-weight:700}
+details{margin:1.2em 0}summary{cursor:pointer;font-weight:650}.tag{color:#006f68;font-size:.87em;font-weight:700;letter-spacing:.06em;margin-bottom:.7em}
+@media(max-width:630px){.row{grid-template-columns:1fr;gap:0}table{font-size:.89rem}td,th{padding:.45em}main{padding:1rem .75rem}}
+</style></head><body><main>
+<header><span>THE DISCOVERY BACKLOG &nbsp; / &nbsp; PRACTICE MARKET</span><a href="Research_plan.pdf">RESEARCH PLAN ↗</a></header>
+<h1>Who pays to prove an idea?</h1>
+<p>Choose a forecast for wind and solar generation. A second opinion could improve your decision. Would you pay for it, ask the evaluator to pay you for reuse rights, or rely on your own evidence?</p>
+<section id="stage" aria-live="polite"></section>
+<details id="guide"><summary>Rules and scoring</summary>
+<p>Each method predicts an hour's generation from the average at the same hour over a different number of prior days. Lower weekly forecast error is better. A is your initial screen, B is the test and C is the hidden outcome.</p>
+<p>Posting costs 0.1 points even if rejected. The tester values reuse rights at 3 and draws an independent cost uniformly from 0 to 10. It accepts if that cost is at most 3 minus its alternative payoff minus the fee you charge. Paying the tester raises acceptance. The default fee is zero. Skipping is a distinct choice.</p>
+<p>An accepted offer reveals all six B scores. Otherwise an early internal review reveals B for the two best rules on A. A late internal review arrives after you choose. You can always pick any rule.</p>
+<p>Each round pays 5 points plus 0–12 for accuracy, plus an accepted fee or minus your payment, less the posting cost. Accuracy is 12 × (worst C error − your C error) / (worst C error − best C error). All tied gives six points. Displayed scores are rounded. Outcome feedback comes after eight decisions.</p></details>
+<small>Local demonstration with 2025 EIA observations. No money changes hands. No data are sent anywhere. The file includes the answers, so use fresh cases and a secure server for a real study. Closing, resetting or reloading discards unexported choices.</small></main>
+<script>
+const bank=__BANK__,panel=document.getElementById('stage'),el=k=>document.getElementById(k);
+let records=[],tasks=[],early,alt,round,decision;
+const fixed=v=>v.toFixed(2),labelFee=f=>f===0?'Free contract':f>0?'Tester pays you '+fixed(f):'You pay the tester '+fixed(-f);
+function home(){
+ panel.innerHTML='<h2>Try eight decisions</h2><p>Choose a setting to rehearse, or use random assignment. It stays fixed throughout the run. All rounds draw from the same historical task bank.</p>'+
+ '<div class="row"><label>Internal report<select id="time"><option value="random">Random</option><option value="early">Early · Two test results</option><option value="late">Late · No results before choice</option></select></label>'+
+ '<label>Outside evaluator<select id="alt"><option value="random">Random</option><option value="0">Available · 0 alternative payoff</option><option value="1.5">Busy · 1.5 alternative payoff</option></select></label></div>'+
+ '<button class="primary" onclick="begin()">Start practice</button>';
+}
+function begin(){
+ let t=el('time').value,l=el('alt').value;
+ early=t==='random'?Math.random()<.5:t==='early';alt=l==='random'?(Math.random()<.5?0:1.5):Number(l);
+ tasks=bank.slice();
+ for(let i=tasks.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[tasks[i],tasks[j]]=[tasks[j],tasks[i]]}
+ tasks=tasks.slice(0,8);round=0;records=[];showMarket();
+}
+function settle(f,c,l){
+ const sent=f!==null,accepted=sent&&c<=3-l-f;
+ return {offered:Number(sent),fee:sent?f:'',cost:c,delivered:Number(accepted),
+  sponsored:Number(accepted&&f<0),transfer:accepted?f:0,posting_cost:sent?.1:0};
+}
+function quality(xs,i){
+ const hi=Math.max(...xs),lo=Math.min(...xs);
+ return hi===lo?6:12*(hi-xs[i])/(hi-lo);
+}
+function table(show){
+ const rows=tasks[round].scores;
+ return '<div class="scroll"><table><thead><tr><th>Rule</th><th>A · Error</th><th>B · Error</th>'+(show?'<th>Lock choice</th>':'')+'</tr></thead><tbody>'+
+ rows.map(([days,a,b],i)=>'<tr><td>'+days+' day'+(days>1?'s':'')+'</td><td>'+fixed(a)+'%</td><td>'+
+ (show&&(decision.delivered||(early&&i<2))?fixed(b)+'%':'—')+'</td>'+(show?'<td><button onclick="choose('+i+')">Choose</button></td>':'')+'</tr>').join('')+'</tbody></table></div>';
+}
+function topbar(){
+ const task=tasks[round];return '<div class="tag">ROUND '+(round+1)+' OF 8 &nbsp; / &nbsp; '+task.area+' · CASE '+task.block+'</div>';
+}
+function showMarket(){
+ panel.innerHTML=topbar()+'<h2>Make an offer or skip</h2><div class="banner">'+(early?'Your team can show B for the top two methods.':'Your team cannot show B before the decision.')+' The evaluator can show all six. Alternative payoff '+alt+'.</div>'+
+ table(false)+'<label for="fee">Contract terms &nbsp; <output id="terms"></output></label><input type="range" id="fee" min="-4" max="3" step=".25" value="0" oninput="price()">'+
+ '<div class="act"><button class="primary" onclick="post(true)">Post offer · costs 0.1</button><button onclick="post(false)">Skip offer</button></div>'+
+ '<p class="sub">Lower error is better. A positive fee goes to you. A negative fee goes to the tester. See the rules below.</p>';
+ price();
+}
+function price(){const f=Number(el('fee').value);el('terms').textContent=labelFee(f)+' · '+(Math.max(0,3-alt-f)*10).toFixed(1)+'% chance of acceptance'}
+function post(sent){
+ const f=sent?Number(el('fee').value):null;
+ decision=settle(f,10*Math.random(),alt);
+ panel.innerHTML=topbar()+'<h2>Choose a method for week C</h2><div class="banner">'+
+ (!sent?'Offer skipped.':(decision.delivered?'Accepted. ':'Rejected. ')+labelFee(f)+'.')+
+ ' Results shown below reflect your access. Lower is better.</div>'+table(true)+'<small>Choosing locks this round. All C scores remain hidden until the end.</small>';
+}
+function choose(i){
+ const task=tasks[round],s=task.scores,qs=quality(s.map(x=>x[3]),i);
+ records.push({round:round+1,area:task.area,block:task.block,internal:early?'early':'late',alternative:alt,
+  ...decision,chosen_days:s[i][0],audit_error:s[i][3],quality:qs,
+  payoff:5+qs+decision.transfer-decision.posting_cost});
+ round++; if(round===8)finish();else showMarket();
+}
+function finish(){
+ const sum=k=>records.reduce((s,r)=>s+r[k],0);
+ panel.innerHTML='<h2>Eight decisions completed</h2><p class="banner">'+sum('delivered')+' full reports · '+sum('sponsored')+' paid for by you · '+fixed(sum('payoff')/8)+' mean points per decision</p>'+
+ '<div class="scroll"><table><thead><tr><th>Case</th><th>Cash to you</th><th>Rule</th><th>C error</th><th>Best C</th><th>Points</th></tr></thead><tbody>'+
+ records.map((r,i)=>'<tr><td>'+r.area+' '+r.block+'</td><td>'+fixed(r.transfer)+'</td><td>'+r.chosen_days+'d</td><td>'+fixed(r.audit_error)+'%</td><td>'+fixed(Math.min(...tasks[i].scores.map(x=>x[3])))+'%</td><td>'+fixed(r.payoff)+'</td></tr>').join('')+
+ '</tbody></table></div><div class="act"><button class="primary" onclick="download()">Export choices (CSV)</button><button onclick="records=[];home()">Reset</button></div><p class="sub">Cash excludes posting costs. Export before restarting. One practice run cannot estimate a treatment effect.</p>';
+}
+function download(){
+ const csv=[Object.keys(records[0]),...records.map(r=>Object.values(r))].map(r=>r.join(',')).join('\n');
+ const url=URL.createObjectURL(new Blob([csv],{type:'text/csv'})),a=document.createElement('a');
+ a.href=url;a.download='practice_choices.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+}
+home();
+</script></body></html>

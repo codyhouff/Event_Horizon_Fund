@@ -1,0 +1,61 @@
+year,rule,eligible,new_highs,selections,expected_hits
+2006,Uniform,19,5,3,0.7894737
+2006,Previous gain,19,5,3,0.7894737
+2006,Recent frequency,19,5,3,2.5
+2007,Uniform,19,6,3,0.9473684
+2007,Previous gain,19,6,3,0.5714286
+2007,Recent frequency,19,6,3,2.0
+2008,Uniform,19,4,3,0.6315789
+2008,Previous gain,19,4,3,1.0
+2008,Recent frequency,19,4,3,2.3333333
+2009,Uniform,20,5,3,0.75
+2009,Previous gain,20,5,3,2.0
+2009,Recent frequency,20,5,3,1.6666667
+2010,Uniform,21,8,3,1.1428571
+2010,Previous gain,21,8,3,2.0
+2010,Recent frequency,21,8,3,2.0
+2011,Uniform,22,9,3,1.2272727
+2011,Previous gain,22,9,3,3.0
+2011,Recent frequency,22,9,3,3.0
+2012,Uniform,22,11,3,1.5
+2012,Previous gain,22,11,3,3.0
+2012,Recent frequency,22,11,3,3.0
+2013,Uniform,22,8,3,1.0909091
+2013,Previous gain,22,8,3,2.0
+2013,Recent frequency,22,8,3,1.2
+2014,Uniform,23,9,3,1.173913
+2014,Previous gain,23,9,3,2.0
+2014,Recent frequency,23,9,3,2.25
+2015,Uniform,23,6,3,0.7826087
+2015,Previous gain,23,6,3,0.0
+2015,Recent frequency,23,6,3,1.2
+2016,Uniform,23,7,3,0.9130435
+2016,Previous gain,23,7,3,2.0
+2016,Recent frequency,23,7,3,1.1666667
+2017,Uniform,24,9,3,1.125
+2017,Previous gain,24,9,3,2.0
+2017,Recent frequency,24,9,3,2.6
+2018,Uniform,24,9,3,1.125
+2018,Previous gain,24,9,3,2.0
+2018,Recent frequency,24,9,3,1.3333333
+2019,Uniform,25,8,3,0.96
+2019,Previous gain,25,8,3,0.75
+2019,Recent frequency,25,8,3,1.1428571
+2020,Uniform,26,9,3,1.0384615
+2020,Previous gain,26,9,3,1.5
+2020,Recent frequency,26,9,3,2.6
+2021,Uniform,26,5,3,0.5769231
+2021,Previous gain,26,5,3,0.0
+2021,Recent frequency,26,5,3,1.0
+2022,Uniform,27,7,3,0.7777778
+2022,Previous gain,27,7,3,1.0
+2022,Recent frequency,27,7,3,2.1666667
+2023,Uniform,27,9,3,1.0
+2023,Previous gain,27,9,3,2.0
+2023,Recent frequency,27,9,3,2.0
+2024,Uniform,27,6,3,0.6666667
+2024,Previous gain,27,6,3,1.0
+2024,Recent frequency,27,6,3,2.5
+2025,Uniform,27,7,3,0.7777778
+2025,Previous gain,27,7,3,0.0
+2025,Recent frequency,27,7,3,2.5

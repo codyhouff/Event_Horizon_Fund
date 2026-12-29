@@ -1,0 +1,31 @@
+﻿lab,period_2026,metric,value,unit,scope,source
+Anthropic,Jul 13–20,Safety share of AI R&D compute,6,%,Conservative workload classification,A4
+Anthropic,Jul 13–20,Safety share of AI-driven R&D compute,12,%,Narrower denominator than total research compute,A4
+Anthropic,Aug,Agent-led share of AI R&D,26,%,Automation Index at AL4+,A4
+Anthropic,Late Nov,Agent-led share of AI R&D,51,%,Automation Index across 542 workstreams,A2
+Anthropic,Nov 30,Merged changes authored by agents,96.4,%,"Daily point, different coverage from AI R&D",A2
+Anthropic,Oct,Units without human intervention,14,%,Different sample and definition from AL4,A2
+Anthropic,Oct,High-stakes units with all six automation conditions,0.4,%,Share of all sampled units,A2
+Anthropic,Oct,Typical concurrent agents,43000,agents,Most used internal platform,A3
+Anthropic,Oct,Agents working in teams of at least 10,72,%,Agent count,A3
+Anthropic,Oct,Output tied to work estimated at one human week or longer,70,%,Output tokens classified by estimated task length,A3
+Anthropic,Nov 22,API-equivalent daily usage median,23000,USD,Includes shared agents and prices for close public models,A2
+Anthropic,Nov 22,API-equivalent daily usage p90,252000,USD,Same 28-day average,A2
+Anthropic,Oct,Completed work per person vs January,9,multiple,"Median workstream, trace-based estimate",A2
+Anthropic,Oct assessment,AECI slope ratio,1.9,multiple,"METR fit, interval 1.5 to 2.8",E4
+Anthropic,Prospectus,Committed spend,900.9,USD bn,Including future leases and post-quarter agreements,A1
+Anthropic,Prospectus,Expected before end of 2030,451.6,USD bn,Subset of broad commitments,A1
+Anthropic,Prospectus,Due in 12 months after Sep 30,70.7,USD bn,Overlaps the previous two totals,A1
+Anthropic,Third-party scenario,Internal inference within total compute,16,%,Unverified price-based estimate cited by Epoch,E2
+OpenAI,May 5,2026 compute forecast,50,USD bn,Testimony via Reuters. Separate from $46bn component plan,F3
+OpenAI,Q3,Reported revenue,10,USD bn,Approximate. Media report,F2
+OpenAI,Q3,Reported operating loss,10.9,USD bn,"Press basis, may exclude items",F2
+OpenAI,Aug,Monitoring overhead,20,%,Only inference being monitored,O4
+OpenAI,September discussion,Internal deployment share,2,%,"Total research compute, Codex plus ChatGPT and API",O1
+OpenAI,Nov 22,Experiments per active experimenter,2.83,multiple,Four weeks vs 2025 baseline,O1
+OpenAI,Nov,Output tokens from agent products,76,%,External enterprise product sample,O7
+OpenAI,Apr–Nov,Research conversations with an agent design decision,20,%,"Research staff, classifier estimate",O3
+OpenAI,Aug–Nov 24,Monitor a run,75.4,%,Estimated success without intervention among delegated tasks,O1
+OpenAI,Aug–Nov 24,Launch a run,32.7,%,Same updated task chart,O1
+OpenAI,Aug–Nov 24,Review code,66,%,Same updated task chart,O1
+OpenAI,Aug–Nov 24,Write inference code,36.2,%,Same updated task chart,O1

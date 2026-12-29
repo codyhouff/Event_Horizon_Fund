@@ -1,0 +1,49 @@
+﻿source,description,link
+A1,"Anthropic final prospectus · MD&A, quarterly results and expense note",https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+A2,"Anthropic · How AI is changing AI research, Figs. 1–12, Appendix E",https://www.anthropic.com/research/ai-changing-ai-research
+A3,Anthropic · Evidence from scaling agents,https://www.anthropic.com/institute/scaling-agents
+A4,Anthropic · Internal measurement and compute audit,https://www.anthropic.com/institute/measuring-pace-of-ai-development
+A5,Anthropic · How employment is changing,https://www.anthropic.com/research/employment-at-anthropic
+A6,Anthropic · December waiting-period pilot,https://www.anthropic.com/news/piloting-a-speed-limit
+A7,Anthropic · Engineering survey,https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic
+A8,Anthropic · Frontier Academy,https://www.anthropic.com/news/claude-frontier-academy
+A9,Anthropic · Amazon capacity agreement,https://www.anthropic.com/news/anthropic-amazon-compute
+A10,Anthropic · Google and Broadcom deal,https://www.anthropic.com/news/google-broadcom-partnership-compute
+A11,Anthropic · Finance products,https://www.anthropic.com/news/finance-agents
+O1,"OpenAI · Research acceleration, December 23 revision and embedded data",https://openai.com/index/research-acceleration-jagged-frontier/
+O2,OpenAI · September research acceleration and task chart,https://openai.com/index/research-acceleration-view-inside-openai/
+O3,OpenAI · Research oversight,https://openai.com/index/human-oversight-of-ai-research/
+O4,OpenAI · Monitoring compute,https://openai.com/index/pacing-model-development-cyber-capabilities/
+O5,OpenAI · Strategic plan,https://openai.com/index/built-to-benefit-everyone-our-plan/
+O6,OpenAI · Frontier,https://openai.com/index/introducing-openai-frontier/
+O7,OpenAI · Enterprise usage,https://openai.com/index/enterprise-ai-in-2027/
+O8,OpenAI · Stargate progress,https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/
+O9,OpenAI · Broadcom processor,https://openai.com/index/openai-broadcom-jalapeno-inference-chip/
+O10,OpenAI · Amazon partnership,https://openai.com/index/amazon-partnership/
+O11,OpenAI · Microsoft amendment,https://openai.com/index/next-phase-of-microsoft-partnership/
+O12,OpenAI · Infrastructure mix and enterprise share,https://openai.com/index/accelerating-the-next-phase-ai/
+O13,OpenAI · AWS Marketplace distribution,https://openai.com/index/openai-aws-reinvent-2026/
+E1,Epoch AI · Compute spending history,https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth
+E2,"Epoch AI · Scaling for Performance, p. 17 note 10",https://epoch.ai/files/Scaling_for_Performance.pdf#page=17
+E3,Epoch AI · Final training runs,https://epoch.ai/gradient-updates/r-and-d-vs-training-compute
+E4,METR · October assessment,https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/
+E5,METR · Detailed assessment,https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=2
+F1,The Information · OpenAI cost forecasts,https://www.theinformation.com/articles/openai-boost-revenue-forecasts-predicts-112-billion-cash-burn-2030/
+F2,The Information · OpenAI Q3 results,https://www.theinformation.com/articles/openai-revenue-jumps-10-billion-third-quarter/
+F3,Reuters via Investing.com · Brockman forecast,https://www.investing.com/news/stock-market-news/openai-projects-50-billion-spending-on-computing-power-this-year-brockman-says-4660756
+O14,OpenAI · Ohio project,https://openai.com/index/openai-joins-ports-pike-project/
+A12,Anthropic · Microsoft and NVIDIA,https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships
+O15,OpenAI · GPT-5.3-Codex development,https://openai.com/index/introducing-gpt-5-3-codex/
+O16,OpenAI · GPT-5.6 production inference,https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency/
+O17,"OpenAI · Voyager, GPT-Ada throughput and JavaScript engine",https://openai.com/index/voyager/
+O18,OpenAI · Jalapeño engineering and performance results,https://openai.com/index/jalapeno-first-results/
+O19,OpenAI · Chip design with OpenAI models and AMD,https://openai.com/index/advancing-chip-design-with-our-models/
+O20,"OpenAI · Physical engineering, hardware and manufacturing",https://openai.com/index/accelerating-engineering-for-the-physical-world/
+O21,OpenAI · Internal data agent,https://openai.com/index/inside-our-in-house-data-agent/
+O22,OpenAI · Navier–Stokes project resources and methods,https://openai.com/index/navier-stokes-solution/
+A13,Anthropic · Scion and the source control migration,https://www.anthropic.com/research/redesigning-source-control
+A14,Anthropic · Internal code review and approvals,https://claude.dev/blog/our-prs-doubled-every-45-days/
+A15,Anthropic · Claude application performance sprint,https://claude.dev/blog/how-we-made-claude-ai-faster/
+A16,Anthropic · Claude Docs launch testing and cost,https://claude.dev/blog/chaos-loop-claude-docs-launch/
+A17,Anthropic · Automated alignment experiments,https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures
+A18,"Anthropic · Fermat proof replication with 1,000 agents",https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/

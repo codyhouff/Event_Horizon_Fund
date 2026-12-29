@@ -1,0 +1,221 @@
+<div id="rd-bench-echo">
+  <style>
+    #rd-bench-echo{--paper:var(--background);--side:color-mix(in srgb,var(--foreground) 7%,var(--background));--edge:color-mix(in srgb,var(--foreground) 57%,var(--background));--rule:color-mix(in srgb,var(--foreground) 24%,var(--background));--mach:var(--viz-series-2);--water:var(--viz-series-1);--wash:color-mix(in srgb,var(--water) 10%,var(--background));--copper:color-mix(in srgb,var(--mach) 26%,var(--background));display:grid;gap:14px}
+    #rd-bench-echo .rd-lane{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1fr);align-items:start}
+    #rd-bench-echo .rd-art{width:100%;height:128px;display:block}
+    #rd-bench-echo .rd-machine{min-width:0;text-align:center;display:grid;gap:3px;align-items:center}
+    #rd-bench-echo .rd-name{font-weight:500}
+    #rd-bench-echo .rd-link{width:100%;height:128px;display:block;color:var(--edge)}
+    #rd-bench-echo .rd-down{display:none}
+    #rd-bench-echo .rd-art *{stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+    #rd-bench-echo .rd-main{display:grid;gap:2px}
+    #rd-bench-echo .rd-stamp{color:var(--foreground);font-variant-numeric:tabular-nums;font-weight:500}
+    #rd-bench-echo .rd-phase{color:var(--muted-foreground)}
+    #rd-bench-echo .rd-summary{display:grid;gap:6px;border-block:1px solid var(--border);padding:10px 0}
+    #rd-bench-echo .rd-run{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;justify-content:space-between}
+    #rd-bench-echo .rd-strip{display:flex;gap:2px;height:9px;border-radius:3px;overflow:hidden}
+    #rd-bench-echo .rd-key{display:inline-block;width:10px;height:10px;margin-inline-end:5px;border-radius:2px}
+    #rd-bench-echo .rd-a{background:var(--mach)}
+    #rd-bench-echo .rd-b{background:var(--water)}
+    #rd-bench-echo .rd-total{font-size:1.32em;line-height:1.3;font-weight:500}
+    #rd-bench-echo .rd-inputs{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+    #rd-bench-echo .rd-time{display:flex;gap:5px;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+    @media(max-width:560px){
+      #rd-bench-echo .rd-lane{display:flex;flex-direction:column}
+      #rd-bench-echo .rd-machine{width:100%;grid-template-columns:44% minmax(0,1fr);text-align:left;gap:12px}
+      #rd-bench-echo .rd-art{height:94px}
+      #rd-bench-echo .rd-link{width:44%;height:24px}
+      #rd-bench-echo .rd-right{display:none}
+      #rd-bench-echo .rd-down{display:inline}
+    }
+    @media(max-width:490px){#rd-bench-echo .rd-inputs{grid-template-columns:1fr}}
+  </style>
+  <div class="rd-main">
+    <h3>Bay 02 · 10,000 cooling designs</h3>
+    <span class="text-small text-muted">Illustrative batch · interchangeable channel inserts · continuous operation</span>
+  </div>
+  <div class="viz-row" role="group" aria-label="Number of distinct physical designs to build and screen">
+    <span>Physical variants</span>
+    <button type="button" class="btn" aria-pressed="true" value="200">200</button>
+    <button type="button" class="btn" aria-pressed="false" value="1000">1,000</button>
+    <button type="button" class="btn" aria-pressed="false" value="10000">10,000</button>
+  </div>
+  <div class="rd-lane">
+    <div class="rd-machine">
+      <svg class="rd-art" aria-hidden="true" stroke="var(--edge)" fill="var(--paper)" stroke-width="1.05">
+        <defs>
+          <marker id="rd-head-end" orient="auto" markerUnits="userSpaceOnUse" refX="8" refY="5" markerWidth="10" markerHeight="10"><path d="M1 1L8 5 1 9" fill="none" stroke="var(--edge)" stroke-width="1.4"/></marker>
+          <g id="rd-insert" stroke="var(--mach)" stroke-width="1.1">
+            <path d="M0 43h69l2 5H2Z M69 0l2 5v43l-2-5Z" fill="var(--side)"/>
+            <rect width="69" height="43" rx="2" fill="var(--copper)"/>
+            <path d="M9 9h49q6 0 6 4t-6 4H11q-6 0-6 4t6 4h47q6 0 6 4t-6 4H10" fill="none" stroke-width="2.2"/>
+            <circle cx="8" cy="9" r="3" fill="var(--paper)"/><circle cx="8" cy="33" r="3" fill="var(--paper)"/>
+            <path d="M3 3h1m61 0h1M3 40h1m61 0h1" stroke-width="1.5"/>
+          </g>
+        </defs>
+        <g class="rd-scene">
+          <path d="M10 78L58 44l115 25-47 37Z" fill="var(--side)"/>
+          <path d="M10 78l116 28v9L10 87Z M126 106l47-37v10l-47 36Z" fill="var(--paper)"/>
+          <path d="M26 81l45-32m-26 37l44-32m-26 37l44-33m-26 37l44-33m-25 38l44-34m-26 38l45-34" stroke="var(--rule)"/>
+          <path d="M124 65V13l18-7 16 4v53l-18 7Z" fill="var(--side)"/>
+          <path d="M124 13l16 4v53m0-53l18-7M146 18v43m6-46v43" fill="none"/>
+          <use href="#rd-insert" transform="matrix(1 .24 -.72 .55 70 57)"/>
+          <path d="M32 17l20-10 91 20-20 10Z M123 37l20-10v15l-20 10Z" fill="var(--side)"/>
+          <path d="M32 17v14l91 21V37Z"/><path d="M37 23l80 19m-80-15l80 19" stroke="var(--rule)"/>
+          <path d="M22 31l13-8 15 4v43l-13 9-15-4Z" fill="var(--side)"/>
+          <path d="M22 31l15 4v44l-15-4Z M37 35l13-8v43l-13 9Z"/>
+          <path d="M27 39v30m5-29v30" stroke="var(--rule)"/>
+          <path d="M72 21l15-6 24 5v29l-15 7-24-5Z" fill="var(--side)"/>
+          <path d="M72 21l24 5v30l-24-5ZM96 26l15-6v29l-15 7Z"/>
+          <path d="M78 53v6l4 6 7 1 3-5v-5Z" fill="var(--side)"/>
+          <path d="M86 66v8" stroke="var(--foreground)" stroke-width="2.1"/>
+          <circle cx="84" cy="34" r="3" fill="var(--mach)" stroke="none"/>
+          <path d="M78 41l12 3m-12 0l12 3" stroke="var(--rule)"/>
+        </g>
+      </svg>
+      <div class="rd-main"><span class="rd-name">Machine the inserts</span><span class="text-small rd-phase">30 min per part</span><span class="rd-stamp" id="rd-made"></span></div>
+    </div>
+    <svg class="rd-link" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><line class="rd-right" x1="1" y1="50%" x2="95%" y2="50%" marker-end="url(#rd-head-end)"/><line class="rd-down" x1="50%" y1="0" x2="50%" y2="96%" marker-end="url(#rd-head-end)"/></svg>
+    <div class="rd-machine">
+      <svg class="rd-art" aria-hidden="true" stroke="var(--edge)" fill="var(--paper)" stroke-width="1.05">
+        <g class="rd-scene">
+          <path d="M7 78l46-32 121 29-46 34Z" fill="var(--side)"/>
+          <path d="M7 78v6l121 31v-6Z M128 109v6l46-34v-6Z"/>
+          <path d="M120 64V37h12v27l14 5-12 8-28-6 8-7Z" fill="var(--side)"/>
+          <path d="M83 8l5-3 82 17v43l-5 3-82-17Z" fill="var(--side)"/>
+          <path d="M83 8l82 17v43L83 51Z"/>
+          <g transform="matrix(1 .21 0 1 88 14)">
+            <rect width="72" height="32" fill="var(--wash)" stroke="var(--rule)"/>
+            <path d="M0 11h72M0 22h72M18 0v32M36 0v32M54 0v32" stroke="var(--rule)"/>
+            <path d="M3 27C14 24 18 6 29 7S47 9 67 7" fill="none" stroke="var(--mach)" stroke-width="1.8"/>
+            <path d="M3 10L12 10 17 19 29 17 33 24 45 20 62 24 68 22" fill="none" stroke="var(--water)" stroke-width="1.7"/>
+          </g>
+          <path d="M14 68V33q0-10 14-10t14 10v35q0 8-14 8t-14-8Z" fill="var(--wash)"/>
+          <ellipse cx="28" cy="30" rx="14" ry="6"/>
+          <path d="M18 49q10 6 20 0v18q-10 6-20 0Z" fill="var(--water)" stroke="none"/>
+          <use href="#rd-insert" transform="matrix(1 .24 -.72 .55 81 59)"/>
+          <path d="M82 65V48C82 32 28 51 28 31 M65 79C37 80 65 59 41 60" stroke="var(--water)" stroke-width="3.1" fill="none"/>
+          <path d="M56 45V27" stroke-width="2"/>
+          <circle cx="56" cy="26" r="10"/><path d="M49 27a7 7 0 1 1 14 0" stroke="var(--rule)"/><path d="M56 27l4-5" stroke="var(--foreground)" stroke-width="1.5"/>
+        </g>
+      </svg>
+      <div class="rd-main"><span class="rd-name">Heat &amp; flow screen</span><span class="text-small rd-phase">1 hour per variant</span><span class="rd-stamp" id="rd-screen"></span></div>
+    </div>
+    <svg class="rd-link" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><line class="rd-right" x1="1" y1="50%" x2="95%" y2="50%" marker-end="url(#rd-head-end)"/><line class="rd-down" x1="50%" y1="0" x2="50%" y2="96%" marker-end="url(#rd-head-end)"/></svg>
+    <div class="rd-machine">
+      <svg class="rd-art" aria-hidden="true" stroke="var(--edge)" fill="var(--paper)" stroke-width="1.05">
+        <g class="rd-scene">
+          <path d="M85 19l27-14 60 11v79l-27 16-60-14Z" fill="var(--side)"/>
+          <path d="M85 19l60 12v80L85 97Z M145 31l27-15 M150 79l17-10m-17 16l17-10m-17 16l17-10"/>
+          <g transform="matrix(1 .21 0 1 90 26)">
+            <rect width="49" height="58" rx="3" fill="var(--wash)"/>
+            <path d="M4 7h41v45H4Z" fill="var(--paper)"/>
+            <path d="M8 15h33M8 32h33M8 48h33" stroke="var(--rule)"/>
+            <path d="M7 19h33v5H7ZM7 36h33v5H7Z" fill="var(--copper)" stroke="var(--mach)"/>
+            <path d="M11 8v11m25-11v11M11 24v12m25-12v12" stroke="var(--water)" stroke-width="1.6"/>
+            <path d="M5 65h20" stroke-width="4" stroke="var(--edge)"/>
+            <circle cx="42" cy="65" r="2.5" fill="var(--water)" stroke="none"/>
+          </g>
+          <use href="#rd-insert" transform="matrix(.94 .21 -.63 .47 30 76)"/>
+          <use href="#rd-insert" transform="matrix(.94 .21 -.63 .47 30 41)"/>
+          <path d="M40 33v-8h23" fill="none" stroke="var(--rule)"/>
+          <circle cx="69" cy="24" r="12" fill="var(--wash)" stroke="var(--water)"/>
+          <path d="M69 16v8l5 3" fill="none" stroke="var(--water)" stroke-width="2.1"/>
+        </g>
+      </svg>
+      <div class="rd-main"><span class="rd-name">Independent retest</span><span class="text-small rd-phase">20 designs · 2 new copies each</span><span class="rd-stamp" id="rd-fresh"></span></div>
+    </div>
+  </div>
+  <div class="rd-summary" aria-live="polite" aria-atomic="true">
+    <div class="rd-run"><span>Time through retesting</span><strong id="rd-elapsed" class="rd-total tabular-nums"></strong></div>
+    <div class="rd-strip" aria-hidden="true"><span id="rd-first" class="rd-a"></span><span id="rd-second" class="rd-b"></span></div>
+    <div class="rd-run text-small tabular-nums">
+      <span><i class="rd-key rd-a"></i>Build &amp; screen <b id="rd-duration"></b></span>
+      <span><i class="rd-key rd-b"></i>Rebuild &amp; retest <b id="rd-duration2"></b></span>
+    </div>
+  </div>
+  <div class="rd-inputs">
+    <label class="form-label"><span class="rd-time">Robotic machining cells <strong id="rd-cells-n" class="tabular-nums"></strong></span><input class="form-range" type="range" id="rd-cells" min="1" max="40" value="10"></label>
+    <label class="form-label"><span class="rd-time">Screening benches <strong id="rd-benches-n" class="tabular-nums"></strong></span><input class="form-range" type="range" id="rd-benches" min="1" max="80" value="20"></label>
+    <label class="form-label"><span class="rd-time">Retest stations <strong id="rd-stations-n" class="tabular-nums"></strong></span><input class="form-range" type="range" id="rd-stations" min="1" max="40" value="10"></label>
+    <label class="form-label"><span class="rd-time">Retest per copy <strong id="rd-hours-n" class="tabular-nums"></strong></span><input class="form-range" type="range" id="rd-hours" min="6" step="6" max="168" value="24"></label>
+  </div>
+</div>
+<script>
+(()=>{
+  const root=document.getElementById('rd-bench-echo')
+  const el=id=>root.querySelector('#rd-'+id)
+  const choices=[...root.querySelectorAll('button')]
+  const keys=['cells','benches','stations','hours']
+  const initial={cells:10,benches:20,stations:10,hours:24,variants:200}
+  let variants=200
+  function fit(){
+    root.querySelectorAll('.rd-art').forEach(svg=>{
+      const w=svg.clientWidth,h=svg.clientHeight
+      if(!w||!h)return
+      const scale=Math.min((w-4)/180,(h-4)/120)
+      svg.setAttribute('viewBox','0 0 '+w+' '+h)
+      svg.querySelector('.rd-scene').setAttribute('transform','translate('+((w-180*scale)/2)+' '+((h-120*scale)/2)+') scale('+scale+')')
+    })
+  }
+  function span(hours){
+    const days=Math.floor(hours/24),rest=hours%24
+    return [days?days+' d':'',rest?rest+' h':''].filter(Boolean).join(' ')
+  }
+  function stage(q,makers,bays,dwell){
+    const ready=Array(bays).fill(0)
+    let end=0
+    for(let i=0;i<q;i++){
+      const timeMade=(Math.floor(i/makers)+1)*0.5
+      const bay=i%bays
+      ready[bay]=Math.max(timeMade,ready[bay])+dwell
+      end=Math.max(end,ready[bay])
+    }
+    return end
+  }
+  function draw(save){
+    const values={variants}
+    for(const k of keys){
+      values[k]=el(k).valueAsNumber
+      el(k+'-n').textContent=values[k]+(k==='hours'?' h':'')
+    }
+    choices.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.value)===variants)))
+    const {cells,benches,stations,hours}=values
+    const a=stage(variants,cells,benches,1)
+    const b=stage(40,cells,stations,hours)
+    el('made').textContent=(cells*2)+'/h capacity'
+    el('screen').textContent=benches+'/h capacity'
+    el('fresh').textContent=hours+' h per copy'
+    el('elapsed').textContent=span(a+b)
+    el('duration').textContent=span(a)
+    el('duration2').textContent=span(b)
+    el('first').style.flex=String(a)
+    el('second').style.flex=String(b)
+    if(save)window.openai?.setWidgetState?.({modelContent:values,privateContent:null}).catch(()=>{})
+  }
+  function restore(data){
+    const source=data?.modelContent||{}
+    variants=choices.some(b=>Number(b.value)===source.variants)?source.variants:initial.variants
+    for(const key of keys){
+      const inp=el(key)
+      const value=source[key]
+      const ok=Number.isInteger(value)&&value>=Number(inp.min)&&value<=Number(inp.max)&&(value-Number(inp.min))%Number(inp.step||1)===0
+      const next=ok?value:initial[key]
+      if(inp.valueAsNumber!==next)inp.value=next
+    }
+    draw(false)
+  }
+  for(const b of choices)b.addEventListener('click',()=>{variants=Number(b.value);draw(true)})
+  for(const k of keys){
+    el(k).addEventListener('input',()=>draw(false))
+    el(k).addEventListener('change',()=>draw(true))
+  }
+  window.addEventListener('openai:set_globals',e=>{
+    const globals=e.detail?.globals
+    if(globals&&'widgetState' in globals)restore(globals.widgetState)
+  })
+  new ResizeObserver(fit).observe(root)
+  fit()
+  restore(window.openai?.widgetState)
+})()
+</script>

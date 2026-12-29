@@ -1,0 +1,156 @@
+row,year,group,technology,organization,efficiency_pct,value_column,multiplier,step,prior_pct,delta_pp
+376,2014,Crystalline Si Cells,Multicrystalline,Trina Solar,20.8,M,1,1,20.4,0.4
+396,2015,Crystalline Si Cells,Multicrystalline,Trina Solar,21.25,M,1,2,20.8,0.45
+440,2017,Crystalline Si Cells,Multicrystalline,FhG-ISE,22.3,M,1,3,21.25,1.05
+486,2019,Crystalline Si Cells,Multicrystalline,Canadian Solar,22.8,M,1,4,22.3,0.5
+500,2020,Crystalline Si Cells,Multicrystalline,Jinko solar,24.4,M,1,5,22.8,1.6
+236,2007,Crystalline Si Cells,Silicon heterostructures (HIT),Sanyo,22.5,M,1,1,22.22,0.28
+245,2008,Crystalline Si Cells,Silicon heterostructures (HIT),Sanyo,23.0,M,1,2,22.5,0.5
+297,2011,Crystalline Si Cells,Silicon heterostructures (HIT),Sanyo,23.7,M,1,3,23.0,0.7
+329,2012,Crystalline Si Cells,Silicon heterostructures (HIT),Panasonic,24.7,M,1,4,23.7,1.0
+357,2014,Crystalline Si Cells,Silicon heterostructures (HIT),Panasonic,25.6,M,1,5,24.7,0.9
+421,2016,Crystalline Si Cells,Silicon heterostructures (HIT),Kaneka,26.6,M,1,6,25.6,1.0
+430,2017,Crystalline Si Cells,Silicon heterostructures (HIT),Kaneka,26.7,M,1,7,26.6,0.1
+511,2022,Crystalline Si Cells,Silicon heterostructures (HIT),LONGi,26.81,M,1,8,26.7,0.11
+543,2023,Crystalline Si Cells,Silicon heterostructures (HIT),LONGi,27.3,M,1,9,26.81,0.49
+558,2025,Crystalline Si Cells,Silicon heterostructures (HIT),LONGi,27.9,M,1,10,27.3,0.6
+239,2007,Crystalline Si Cells,Single crystal (concentrator),Amonix,27.6,M,1,1,27.068,0.532
+229,2006,Crystalline Si Cells,Single crystal (non-concentrator),Fraunhofer ISE,25.3,M,1,1,25.0,0.3
+436,2017,Crystalline Si Cells,Single crystal (non-concentrator),FhG-ISE,25.8,M,1,2,25.3,0.5
+448,2018,Crystalline Si Cells,Single crystal (non-concentrator),ISFH,26.1,M,1,3,25.8,0.3
+559,2025,Crystalline Si Cells,Single crystal (non-concentrator),Trina Solar,26.68,M,1,4,26.1,0.58
+267,2009,Emerging PV,CZTSSe cells,IBM,9.7,M,1,1,,
+288,2010,Emerging PV,CZTSSe cells,IBM,10.1,M,1,2,9.7,0.4
+311,2012,Emerging PV,CZTSSe cells,IBM,11.1,M,1,3,10.1,1.0
+344,2013,Emerging PV,CZTSSe cells,IBM,12.0,M,1,4,11.1,0.9
+346,2014,Emerging PV,CZTSSe cells,IBM,12.6,M,1,5,12.0,0.6
+503,2021,Emerging PV,CZTSSe cells,NJUPT,13.0,M,1,6,12.6,0.4
+518,2023,Emerging PV,CZTSSe cells,IoP/CAS,14.9,M,1,7,13.0,1.9
+546,2024,Emerging PV,CZTSSe cells,IoP/CAS,15.07,M,1,8,14.9,0.17
+555,2025,Emerging PV,CZTSSe cells,IoP/CAS,16.6,M,1,9,15.07,1.53
+225,2006,Emerging PV,Dye-sensitized cells,Sharp,11.2,M,1,1,11.1,0.1
+298,2011,Emerging PV,Dye-sensitized cells,NIMS,11.4,M,1,2,11.2,0.2
+320,2012,Emerging PV,Dye-sensitized cells,Sharp,11.9,M,1,3,11.4,0.5
+482,2019,Emerging PV,Dye-sensitized cells,EPFL,12.25,M,1,4,11.9,0.35
+501,2020,Emerging PV,Dye-sensitized cells,EPFL,13.0,M,1,5,12.25,0.75
+234,2006,Emerging PV,Organic cells,Konarka,5.15,M,1,1,4.8,0.35
+237,2007,Emerging PV,Organic cells,Plextronics,5.4,M,1,2,5.15,0.25
+253,2008,Emerging PV,Organic cells,Konarka,6.4,M,1,3,5.4,1.0
+271,2009,Emerging PV,Organic cells,Solarmer,7.9,M,1,4,6.4,1.5
+286,2010,Emerging PV,Organic cells,Konarka,8.3,M,1,5,7.9,0.4
+306,2011,Emerging PV,Organic cells,Mitsubishi Chemical,10.0,M,1,6,8.3,1.7
+324,2012,Emerging PV,Organic cells,Mitsubishi Chemical,11.1,M,1,7,10.0,1.1
+385,2015,Emerging PV,Organic cells,Hong Kong UST,11.5,M,1,8,11.1,0.4
+427,2017,Emerging PV,Organic cells,Phillips 66,12.1,M,1,9,11.5,0.6
+463,2018,Emerging PV,Organic cells,Sth China U. - Central Sth U.,15.6,M,1,10,12.1,3.5
+487,2019,Emerging PV,Organic cells,SJTU/Umass,17.35,M,1,11,15.6,1.75
+499,2020,Emerging PV,Organic cells,SJTU/BUAA,18.2,M,1,12,17.35,0.85
+513,2023,Emerging PV,Organic cells,SJTU,19.2,M,1,13,18.2,1.0
+554,2025,Emerging PV,Organic cells,HyperPV,19.4,M,1,14,19.2,0.2
+250,2008,Emerging PV,Organic tandem cells,TU Dresden,3.7,M,1,1,,
+263,2009,Emerging PV,Organic tandem cells,Heliatek,6.1,M,1,2,3.7,2.4
+285,2010,Emerging PV,Organic tandem cells,Heliatek,8.3,M,1,3,6.1,2.2
+307,2011,Emerging PV,Organic tandem cells,Heliatek,9.8,M,1,4,8.3,1.5
+308,2012,Emerging PV,Organic tandem cells,UCLA-Sumitomo,10.6,M,1,5,9.8,0.8
+455,2018,Emerging PV,Organic tandem cells,UCLA,11.5,M,1,6,10.6,0.9
+479,2019,Emerging PV,Organic tandem cells,ICCAS,14.2,M,1,7,11.5,2.7
+354,2013,Emerging PV,Perovskite cells,KRICT,17.9,M,1,1,,
+377,2014,Emerging PV,Perovskite cells,KRICT,20.1,M,1,2,17.9,2.2
+402,2016,Emerging PV,Perovskite cells,KRICT/UNIST,22.1,M,1,3,20.1,2.0
+437,2017,Emerging PV,Perovskite cells,KRICT,22.7,M,1,4,22.1,0.6
+457,2018,Emerging PV,Perovskite cells,"ISCAS, Beijing",23.7,M,1,5,22.7,1.0
+480,2019,Emerging PV,Perovskite cells,KRICT/MIT (tied w/ Korea U),25.2,M,1,6,23.7,1.5
+494,2020,Emerging PV,Perovskite cells,UNIST,25.5,M,1,7,25.2,0.3
+506,2021,Emerging PV,Perovskite cells,UNIST,25.7,M,1,8,25.5,0.2
+514,2022,Emerging PV,Perovskite cells,UNIST,25.8,M,1,9,25.7,0.1
+520,2023,Emerging PV,Perovskite cells,U. of Science and Technology of China,26.1,M,1,10,25.8,0.3
+541,2024,Emerging PV,Perovskite cells,University of Science and Technology of China,26.7,M,1,11,26.1,0.6
+553,2025,Emerging PV,Perovskite cells,Soochow University / UNSW / Baima Lake,27.3,M,1,12,26.7,0.6
+490,2019,Emerging PV,Perovskite tandem cells,Nanjing Univ,24.2,M,1,1,,
+526,2020,Emerging PV,Perovskite tandem cells,Nanjing Univ,24.4,M,1,2,24.2,0.2
+528,2021,Emerging PV,Perovskite tandem cells,Nanjing Univ,28.0,M,1,3,24.4,3.6
+530,2022,Emerging PV,Perovskite tandem cells,Nanjing Univ,29.1,M,1,4,28.0,1.1
+545,2024,Emerging PV,Perovskite tandem cells,Nanjing Univ / Renshine,30.1,M,1,5,29.1,1.0
+273,2010,Emerging PV,Quantum dot cells,NREL,2.9,M,1,1,,
+303,2011,Emerging PV,Quantum dot cells,U. Toronto,5.1,M,1,2,2.9,2.2
+312,2012,Emerging PV,Quantum dot cells,U. Toronto,7.0,M,1,3,5.1,1.9
+352,2013,Emerging PV,Quantum dot cells,MIT,8.55,M,1,4,7.0,1.55
+380,2014,Emerging PV,Quantum dot cells,U. Toronto,9.24,M,1,5,8.55,0.69
+398,2015,Emerging PV,Quantum dot cells,U. Toronto,10.6,M,1,6,9.24,1.36
+422,2016,Emerging PV,Quantum dot cells,U. Toronto,12.0,M,1,7,10.6,1.4
+435,2017,Emerging PV,Quantum dot cells,NREL,13.4,M,1,8,12.0,1.4
+466,2018,Emerging PV,Quantum dot cells,U. Queensland,16.55,M,1,9,13.4,3.15
+498,2020,Emerging PV,Quantum dot cells,UNIST,18.1,M,1,10,16.55,1.55
+538,2023,Emerging PV,Quantum dot cells,UNIST,19.1,M,1,11,18.1,1.0
+393,2015,Hybrid Tandems,III-V/Si,NREL/CSEM,29.8,M,1,1,29.6,0.2
+423,2016,Hybrid Tandems,III-V/Si,NREL/CSEM/EPFL,32.8,M,1,2,29.8,3.0
+425,2017,Hybrid Tandems,III-V/Si,NREL/CSEM/EPFL,35.9,M,1,3,32.8,3.1
+540,2023,Hybrid Tandems,III-V/Si,FhG-ISE/AMOLF,36.1,M,1,4,35.9,0.2
+465,2018,Hybrid Tandems,Perovskite/CIGS,UCLA,22.4,M,1,1,,
+476,2019,Hybrid Tandems,Perovskite/CIGS,HZB,23.3,M,1,2,22.4,0.9
+491,2020,Hybrid Tandems,Perovskite/CIGS,HZB,24.2,M,1,3,23.3,0.9
+547,2024,Hybrid Tandems,Perovskite/CIGS,HZB,24.6,M,1,4,24.2,0.4
+549,2025,Hybrid Tandems,Perovskite/CIGS,Seoul National University / KIST,26.3,M,1,5,24.6,1.7
+539,2021,Hybrid Tandems,Perovskite/Organic,Bergische Universität Wuppertal,23.1,M,1,1,,
+537,2022,Hybrid Tandems,Perovskite/Organic,NUS/SERIS,23.4,M,1,2,23.1,0.3
+415,2016,Hybrid Tandems,Perovskite/Si,Stanford/ASU,23.6,M,1,1,,
+467,2018,Hybrid Tandems,Perovskite/Si,Oxford PV,28.0,M,1,2,23.6,4.4
+502,2020,Hybrid Tandems,Perovskite/Si,Oxford PV,29.5,M,1,3,28.0,1.5
+505,2021,Hybrid Tandems,Perovskite/Si,HZB,29.8,M,1,4,29.5,0.3
+510,2022,Hybrid Tandems,Perovskite/Si,HZB,32.5,M,1,5,29.8,2.7
+523,2023,Hybrid Tandems,Perovskite/Si,Longi,33.9,M,1,6,32.5,1.4
+550,2024,Hybrid Tandems,Perovskite/Si,LONGi,34.85,M,1,7,33.9,0.95
+557,2025,Hybrid Tandems,Perovskite/Si,LONGi,35.0,M,1,8,34.85,0.15
+233,2006,III-V Multijunction Cells,Concentrator,Spectrolab,40.7,M,1,1,39.0,1.7
+248,2008,III-V Multijunction Cells,Concentrator,NREL,40.8,M,1,2,40.7,0.1
+265,2009,III-V Multijunction Cells,Concentrator,Spectrolab,41.6,M,1,3,40.8,0.8
+284,2010,III-V Multijunction Cells,Concentrator,Spire,42.3,M,1,4,41.6,0.7
+293,2011,III-V Multijunction Cells,Concentrator,Solar Junction,43.5,M,1,5,42.3,1.2
+326,2012,III-V Multijunction Cells,Concentrator,Solar Junction,44.0,M,1,6,43.5,0.5
+348,2013,III-V Multijunction Cells,Concentrator,Soitec,44.7,M,1,7,44.0,0.7
+374,2014,III-V Multijunction Cells,Concentrator,Soitec/CEA/FhG-ISE,46.0,M,1,8,44.7,1.3
+471,2019,III-V Multijunction Cells,Concentrator,NREL,47.1,M,1,9,46.0,1.1
+509,2022,III-V Multijunction Cells,Concentrator,FhG-ISE,47.6,M,1,10,47.1,0.5
+235,2007,III-V Multijunction Cells,Three-junction or more (non-concentrator),NREL,33.8,M,1,1,32.0,1.8
+268,2009,III-V Multijunction Cells,Three-junction or more (non-concentrator),Sharp,35.8,M,1,2,33.8,2.0
+304,2011,III-V Multijunction Cells,Three-junction or more (non-concentrator),Sharp,36.9,M,1,3,35.8,1.1
+318,2012,III-V Multijunction Cells,Three-junction or more (non-concentrator),Sharp,37.7,M,1,4,36.9,0.8
+343,2013,III-V Multijunction Cells,Three-junction or more (non-concentrator),Spectrolab,38.8,M,1,5,37.7,1.1
+470,2019,III-V Multijunction Cells,Three-junction or more (non-concentrator),NREL,39.2,M,1,6,38.8,0.4
+504,2021,III-V Multijunction Cells,Three-junction or more (non-concentrator),NREL,39.46,M,1,7,39.2,0.26
+340,2013,III-V Multijunction Cells,Two-junction (non-concentrator),NREL,31.1,M,1,1,30.3,0.8
+400,2016,III-V Multijunction Cells,Two-junction (non-concentrator),Alta Devices,31.6,M,1,2,31.1,0.5
+442,2017,III-V Multijunction Cells,Two-junction (non-concentrator),LG Electronics,32.8,M,1,3,31.6,1.2
+493,2020,III-V Multijunction Cells,Two-junction (non-concentrator),NREL,32.9,M,1,4,32.8,0.1
+255,2009,Single-Junction GaAs,Concentrator,Fraunhofer ISE,28.8,M,1,1,28.2,0.6
+275,2010,Single-Junction GaAs,Concentrator,Fraunhofer ISE,29.1,M,1,2,28.8,0.3
+420,2016,Single-Junction GaAs,Concentrator,LG Electronics,29.3,M,1,3,29.1,0.2
+459,2018,Single-Junction GaAs,Concentrator,NREL,30.5,M,1,4,29.3,1.2
+507,2022,Single-Junction GaAs,Concentrator,NREL,30.8,M,1,5,30.5,0.3
+243,2007,Single-Junction GaAs,Single crystal,Radboud U. Nijmegen,26.1,M,1,1,25.957,0.143
+276,2010,Single-Junction GaAs,Single crystal,Fraunhofer ISE,26.4,M,1,2,26.1,0.3
+386,2015,Single-Junction GaAs,Single crystal,LG Electronics,27.4,M,1,3,26.4,1.0
+443,2017,Single-Junction GaAs,Single crystal,LG Electronics,27.8,M,1,4,27.4,0.4
+249,2008,Single-Junction GaAs,Thin-film crystal,Radboud U. Nijmegen,26.1,M,1,1,24.745,1.355
+287,2010,Single-Junction GaAs,Thin-film crystal,Alta Devices,27.6,M,1,2,26.1,1.5
+302,2011,Single-Junction GaAs,Thin-film crystal,Alta Devices,28.3,M,1,3,27.6,0.7
+314,2012,Single-Junction GaAs,Thin-film crystal,Alta Devices,28.8,M,1,4,28.3,0.5
+460,2018,Single-Junction GaAs,Thin-film crystal,Alta Devices,29.1,M,1,5,28.8,0.3
+408,2016,Thin-Film Technologies,Amorphous Si:H (stabilized),,14.0,M,1,1,12.7,1.3
+222,2006,Thin-Film Technologies,CIGS,NREL,19.7,M,1,1,19.695,0.005
+240,2007,Thin-Film Technologies,CIGS,NREL,20.0,M,1,2,19.7,0.3
+280,2010,Thin-Film Technologies,CIGS,ZSW Stuttgart,20.3,M,1,3,20.0,0.3
+322,2012,Thin-Film Technologies,CIGS,EMPA,20.4,M,1,4,20.3,0.1
+350,2013,Thin-Film Technologies,CIGS,ZSW Stuttgart,20.8,M,1,5,20.4,0.4
+358,2014,Thin-Film Technologies,CIGS,NREL,23.3,M,1,6,20.8,2.5
+464,2018,Thin-Film Technologies,CIGS,Solar Frontier,23.35,M,1,7,23.3,0.05
+512,2023,Thin-Film Technologies,CIGS,Evolar/UU,23.6,M,1,8,23.35,0.25
+345,2013,Thin-Film Technologies,CIGS (concentrator),NREL,22.8,M,1,1,21.8,1.0
+362,2014,Thin-Film Technologies,CIGS (concentrator),NREL,23.3,M,1,2,22.8,0.5
+300,2011,Thin-Film Technologies,CdTe,First Solar,17.3,M,1,1,16.728,0.572
+331,2012,Thin-Film Technologies,CdTe,First Solar,18.7,M,1,2,17.3,1.4
+356,2013,Thin-Film Technologies,CdTe,First Solar,20.4,M,1,3,18.7,1.7
+378,2014,Thin-Film Technologies,CdTe,First Solar,21.5,M,1,4,20.4,1.1
+397,2015,Thin-Film Technologies,CdTe,First Solar,22.1,M,1,5,21.5,0.6
+521,2023,Thin-Film Technologies,CdTe,First Solar,22.4,M,1,6,22.1,0.3
+542,2024,Thin-Film Technologies,CdTe,First Solar,23.08,M,1,7,22.4,0.68

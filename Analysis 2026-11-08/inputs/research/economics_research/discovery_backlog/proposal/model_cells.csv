@@ -1,0 +1,5 @@
+internal,W,alternative,fee_to_lab,offer,acceptance_per_assigned,lab_sponsors_per_assigned,lab_gain_over_fallback
+early,4.5,0,0.75,1,0.225,0,0.40625
+early,4.5,1.5,0.0,1,0.15,0,0.125
+late,1.5,0,-0.75,1,0.375,0.375,1.30625
+late,1.5,1.5,-1.5,1,0.3,0.3,0.8

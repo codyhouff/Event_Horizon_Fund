@@ -1,0 +1,163 @@
+﻿date,chart_series,group,activity,per_researcher_day,share_pct,source
+2026-01-20,output_tokens,Decide,Choose work,0,0.0,O2
+2026-01-20,output_tokens,Decide,Continue or stop,0,0.0,O2
+2026-01-20,output_tokens,Decide,Staff and compute,0,0.0,O2
+2026-01-20,output_tokens,Design,Plan experiments,0,0.0,O2
+2026-01-20,output_tokens,Design,Technical specifications,0,0.0,O2
+2026-01-20,output_tokens,Build,Research and infrastructure code,7101.38,63.32303,O2
+2026-01-20,output_tokens,Build,Training and evaluation data,0,0.0,O2
+2026-01-20,output_tokens,Run,Run experiments and troubleshoot,0,0.0,O2
+2026-01-20,output_tokens,Run,Cluster operations,350,3.12095,O2
+2026-01-20,output_tokens,Run,Live serving reliability,0,0.0,O2
+2026-01-20,output_tokens,Analyze,Interpret experiments,0,0.0,O2
+2026-01-20,output_tokens,Analyze,Characterize models,37.52,0.33457,O2
+2026-01-20,output_tokens,Analyze,Production usage analysis,0,0.0,O2
+2026-01-20,output_tokens,Analyze,External literature,0,0.0,O2
+2026-01-20,output_tokens,Communicate,Write-ups and documentation,540.17,4.8167,O2
+2026-01-20,output_tokens,Communicate,Technical help and review,3185.46,28.40476,O2
+2026-01-20,output_tokens,Communicate,Status and work logs,0,0.0,O2
+2026-01-20,output_tokens,Communicate,Communicate decisions,0,0.0,O2
+2026-03-31,output_tokens,Decide,Choose work,400.19,0.30794,O2
+2026-03-31,output_tokens,Decide,Continue or stop,0,0.0,O2
+2026-03-31,output_tokens,Decide,Staff and compute,4.28,0.00329,O2
+2026-03-31,output_tokens,Design,Plan experiments,75.98,0.05847,O2
+2026-03-31,output_tokens,Design,Technical specifications,2080.29,1.60078,O2
+2026-03-31,output_tokens,Build,Research and infrastructure code,65143.22,50.12746,O2
+2026-03-31,output_tokens,Build,Training and evaluation data,5190.37,3.99397,O2
+2026-03-31,output_tokens,Run,Run experiments and troubleshoot,17240.13,13.26621,O2
+2026-03-31,output_tokens,Run,Cluster operations,3758.42,2.89209,O2
+2026-03-31,output_tokens,Run,Live serving reliability,896.24,0.68965,O2
+2026-03-31,output_tokens,Analyze,Interpret experiments,3952.83,3.04169,O2
+2026-03-31,output_tokens,Analyze,Characterize models,1423.08,1.09505,O2
+2026-03-31,output_tokens,Analyze,Production usage analysis,625.09,0.481,O2
+2026-03-31,output_tokens,Analyze,External literature,0,0.0,O2
+2026-03-31,output_tokens,Communicate,Write-ups and documentation,5745.77,4.42135,O2
+2026-03-31,output_tokens,Communicate,Technical help and review,19607.73,15.08807,O2
+2026-03-31,output_tokens,Communicate,Status and work logs,3768.77,2.90005,O2
+2026-03-31,output_tokens,Communicate,Communicate decisions,42.78,0.03292,O2
+2026-06-30,output_tokens,Decide,Choose work,1459.66,0.54109,O2
+2026-06-30,output_tokens,Decide,Continue or stop,1.26,0.00047,O2
+2026-06-30,output_tokens,Decide,Staff and compute,436.57,0.16183,O2
+2026-06-30,output_tokens,Design,Plan experiments,1035.07,0.3837,O2
+2026-06-30,output_tokens,Design,Technical specifications,5715.4,2.11867,O2
+2026-06-30,output_tokens,Build,Research and infrastructure code,92069.88,34.12985,O2
+2026-06-30,output_tokens,Build,Training and evaluation data,4992.74,1.85078,O2
+2026-06-30,output_tokens,Run,Run experiments and troubleshoot,40619.82,15.05757,O2
+2026-06-30,output_tokens,Run,Cluster operations,15792.19,5.85409,O2
+2026-06-30,output_tokens,Run,Live serving reliability,5626.33,2.08565,O2
+2026-06-30,output_tokens,Analyze,Interpret experiments,12006.42,4.45072,O2
+2026-06-30,output_tokens,Analyze,Characterize models,5234.6,1.94044,O2
+2026-06-30,output_tokens,Analyze,Production usage analysis,2226.25,0.82526,O2
+2026-06-30,output_tokens,Analyze,External literature,27.42,0.01016,O2
+2026-06-30,output_tokens,Communicate,Write-ups and documentation,15251.05,5.65349,O2
+2026-06-30,output_tokens,Communicate,Technical help and review,62969.05,23.34232,O2
+2026-06-30,output_tokens,Communicate,Status and work logs,4272.49,1.58379,O2
+2026-06-30,output_tokens,Communicate,Communicate decisions,27.28,0.01011,O2
+2026-08-15,output_tokens,Decide,Choose work,2541.56,0.35161,O2
+2026-08-15,output_tokens,Decide,Continue or stop,191.98,0.02656,O2
+2026-08-15,output_tokens,Decide,Staff and compute,1554.56,0.21506,O2
+2026-08-15,output_tokens,Design,Plan experiments,5328.37,0.73715,O2
+2026-08-15,output_tokens,Design,Technical specifications,10841.22,1.49982,O2
+2026-08-15,output_tokens,Build,Research and infrastructure code,233303.21,32.27622,O2
+2026-08-15,output_tokens,Build,Training and evaluation data,14978.09,2.07214,O2
+2026-08-15,output_tokens,Run,Run experiments and troubleshoot,139563.64,19.30786,O2
+2026-08-15,output_tokens,Run,Cluster operations,39343.84,5.443,O2
+2026-08-15,output_tokens,Run,Live serving reliability,13255.79,1.83387,O2
+2026-08-15,output_tokens,Analyze,Interpret experiments,43204.93,5.97716,O2
+2026-08-15,output_tokens,Analyze,Characterize models,12285.25,1.6996,O2
+2026-08-15,output_tokens,Analyze,Production usage analysis,3244.28,0.44883,O2
+2026-08-15,output_tokens,Analyze,External literature,765.91,0.10596,O2
+2026-08-15,output_tokens,Communicate,Write-ups and documentation,20527.27,2.83983,O2
+2026-08-15,output_tokens,Communicate,Technical help and review,173640.01,24.02214,O2
+2026-08-15,output_tokens,Communicate,Status and work logs,8226.79,1.13813,O2
+2026-08-15,output_tokens,Communicate,Communicate decisions,36.52,0.00505,O2
+2026-03-31,tasks_per_day,Decide,Choose work,0,0.0,O1
+2026-03-31,tasks_per_day,Decide,Continue or stop,0,0.0,O1
+2026-03-31,tasks_per_day,Decide,Staff and compute,0,0.0,O1
+2026-03-31,tasks_per_day,Design,Plan experiments,0,0.0,O1
+2026-03-31,tasks_per_day,Design,Technical specifications,0.1,1.69492,O1
+2026-03-31,tasks_per_day,Build,Research and infrastructure code,2.5,42.37288,O1
+2026-03-31,tasks_per_day,Build,Training and evaluation data,0,0.0,O1
+2026-03-31,tasks_per_day,Run,Run experiments and troubleshoot,0.3,5.08475,O1
+2026-03-31,tasks_per_day,Run,Cluster operations,0.2,3.38983,O1
+2026-03-31,tasks_per_day,Run,Live serving reliability,0,0.0,O1
+2026-03-31,tasks_per_day,Analyze,Interpret experiments,0.1,1.69492,O1
+2026-03-31,tasks_per_day,Analyze,Characterize models,0,0.0,O1
+2026-03-31,tasks_per_day,Analyze,Production usage analysis,0,0.0,O1
+2026-03-31,tasks_per_day,Analyze,External literature,0,0.0,O1
+2026-03-31,tasks_per_day,Communicate,Write-ups and documentation,0.3,5.08475,O1
+2026-03-31,tasks_per_day,Communicate,Technical help and review,2.3,38.98305,O1
+2026-03-31,tasks_per_day,Communicate,Status and work logs,0.1,1.69492,O1
+2026-03-31,tasks_per_day,Communicate,Communicate decisions,0,0.0,O1
+2026-06-30,tasks_per_day,Decide,Choose work,0,0.0,O1
+2026-06-30,tasks_per_day,Decide,Continue or stop,0,0.0,O1
+2026-06-30,tasks_per_day,Decide,Staff and compute,0,0.0,O1
+2026-06-30,tasks_per_day,Design,Plan experiments,0.1,0.84034,O1
+2026-06-30,tasks_per_day,Design,Technical specifications,0.2,1.68067,O1
+2026-06-30,tasks_per_day,Build,Research and infrastructure code,3.5,29.41176,O1
+2026-06-30,tasks_per_day,Build,Training and evaluation data,0.2,1.68067,O1
+2026-06-30,tasks_per_day,Run,Run experiments and troubleshoot,1.1,9.2437,O1
+2026-06-30,tasks_per_day,Run,Cluster operations,0.6,5.04202,O1
+2026-06-30,tasks_per_day,Run,Live serving reliability,0.1,0.84034,O1
+2026-06-30,tasks_per_day,Analyze,Interpret experiments,0.2,1.68067,O1
+2026-06-30,tasks_per_day,Analyze,Characterize models,0.1,0.84034,O1
+2026-06-30,tasks_per_day,Analyze,Production usage analysis,0,0.0,O1
+2026-06-30,tasks_per_day,Analyze,External literature,0,0.0,O1
+2026-06-30,tasks_per_day,Communicate,Write-ups and documentation,0.8,6.72269,O1
+2026-06-30,tasks_per_day,Communicate,Technical help and review,4.7,39.4958,O1
+2026-06-30,tasks_per_day,Communicate,Status and work logs,0.3,2.52101,O1
+2026-06-30,tasks_per_day,Communicate,Communicate decisions,0,0.0,O1
+2026-09-30,tasks_per_day,Decide,Choose work,0,0.0,O1
+2026-09-30,tasks_per_day,Decide,Continue or stop,0,0.0,O1
+2026-09-30,tasks_per_day,Decide,Staff and compute,0,0.0,O1
+2026-09-30,tasks_per_day,Design,Plan experiments,0.1,0.42918,O1
+2026-09-30,tasks_per_day,Design,Technical specifications,0.4,1.71674,O1
+2026-09-30,tasks_per_day,Build,Research and infrastructure code,5.4,23.17597,O1
+2026-09-30,tasks_per_day,Build,Training and evaluation data,0.4,1.71674,O1
+2026-09-30,tasks_per_day,Run,Run experiments and troubleshoot,1.9,8.15451,O1
+2026-09-30,tasks_per_day,Run,Cluster operations,2.2,9.44206,O1
+2026-09-30,tasks_per_day,Run,Live serving reliability,0.3,1.28755,O1
+2026-09-30,tasks_per_day,Analyze,Interpret experiments,0.5,2.14592,O1
+2026-09-30,tasks_per_day,Analyze,Characterize models,0.3,1.28755,O1
+2026-09-30,tasks_per_day,Analyze,Production usage analysis,0.1,0.42918,O1
+2026-09-30,tasks_per_day,Analyze,External literature,0,0.0,O1
+2026-09-30,tasks_per_day,Communicate,Write-ups and documentation,1.9,8.15451,O1
+2026-09-30,tasks_per_day,Communicate,Technical help and review,9.4,40.34335,O1
+2026-09-30,tasks_per_day,Communicate,Status and work logs,0.4,1.71674,O1
+2026-09-30,tasks_per_day,Communicate,Communicate decisions,0,0.0,O1
+2026-10-18,tasks_per_day,Decide,Choose work,0.1,0.39841,O1
+2026-10-18,tasks_per_day,Decide,Continue or stop,0,0.0,O1
+2026-10-18,tasks_per_day,Decide,Staff and compute,0.1,0.39841,O1
+2026-10-18,tasks_per_day,Design,Plan experiments,0.1,0.39841,O1
+2026-10-18,tasks_per_day,Design,Technical specifications,0.4,1.59363,O1
+2026-10-18,tasks_per_day,Build,Research and infrastructure code,5.4,21.51394,O1
+2026-10-18,tasks_per_day,Build,Training and evaluation data,0.3,1.19522,O1
+2026-10-18,tasks_per_day,Run,Run experiments and troubleshoot,2.1,8.36653,O1
+2026-10-18,tasks_per_day,Run,Cluster operations,2.5,9.96016,O1
+2026-10-18,tasks_per_day,Run,Live serving reliability,0.3,1.19522,O1
+2026-10-18,tasks_per_day,Analyze,Interpret experiments,0.7,2.78884,O1
+2026-10-18,tasks_per_day,Analyze,Characterize models,0.3,1.19522,O1
+2026-10-18,tasks_per_day,Analyze,Production usage analysis,0.1,0.39841,O1
+2026-10-18,tasks_per_day,Analyze,External literature,0,0.0,O1
+2026-10-18,tasks_per_day,Communicate,Write-ups and documentation,1.7,6.77291,O1
+2026-10-18,tasks_per_day,Communicate,Technical help and review,10.2,40.63745,O1
+2026-10-18,tasks_per_day,Communicate,Status and work logs,0.7,2.78884,O1
+2026-10-18,tasks_per_day,Communicate,Communicate decisions,0.1,0.39841,O1
+2026-11-24,tasks_per_day,Decide,Choose work,0.1,0.41841,O1
+2026-11-24,tasks_per_day,Decide,Continue or stop,0,0.0,O1
+2026-11-24,tasks_per_day,Decide,Staff and compute,0,0.0,O1
+2026-11-24,tasks_per_day,Design,Plan experiments,0.3,1.25523,O1
+2026-11-24,tasks_per_day,Design,Technical specifications,0.4,1.67364,O1
+2026-11-24,tasks_per_day,Build,Research and infrastructure code,5.2,21.75732,O1
+2026-11-24,tasks_per_day,Build,Training and evaluation data,0.3,1.25523,O1
+2026-11-24,tasks_per_day,Run,Run experiments and troubleshoot,2.2,9.20502,O1
+2026-11-24,tasks_per_day,Run,Cluster operations,2.2,9.20502,O1
+2026-11-24,tasks_per_day,Run,Live serving reliability,0.2,0.83682,O1
+2026-11-24,tasks_per_day,Analyze,Interpret experiments,0.7,2.92887,O1
+2026-11-24,tasks_per_day,Analyze,Characterize models,0.4,1.67364,O1
+2026-11-24,tasks_per_day,Analyze,Production usage analysis,0.1,0.41841,O1
+2026-11-24,tasks_per_day,Analyze,External literature,0,0.0,O1
+2026-11-24,tasks_per_day,Communicate,Write-ups and documentation,1.5,6.27615,O1
+2026-11-24,tasks_per_day,Communicate,Technical help and review,9.6,40.16736,O1
+2026-11-24,tasks_per_day,Communicate,Status and work logs,0.6,2.51046,O1
+2026-11-24,tasks_per_day,Communicate,Communicate decisions,0.1,0.41841,O1

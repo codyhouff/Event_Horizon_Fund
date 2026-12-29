@@ -1,0 +1,41 @@
+priority,new_rank,paper,score,title
+base,1,1,19.0,The Discovery Backlog
+base,2,2,17.0,The Cost of Getting the Job Done
+base,3,3,13.0,Who Trains the Next Expert?
+base,4,4,11.0,Who Pays for Compute That Never Arrives?
+base,5,5,10.0,What Does an AECI Point Buy?
+base,6,6,9.0,Does AI Research Compound?
+base,7,7,8.0,After the Idea Boom
+base,8,8,6.0,The Cost of Thinking Alike
+base,9,9,4.0,When Cheaper AI Uses More Compute
+base,10,10,3.0,Who Gets to Build the Discovery?
+citation priority,1,2,19.881,The Cost of Getting the Job Done
+citation priority,2,1,19.4286,The Discovery Backlog
+citation priority,3,3,11.9048,Who Trains the Next Expert?
+citation priority,4,4,9.8095,Who Pays for Compute That Never Arrives?
+citation priority,5,5,9.5238,What Does an AECI Point Buy?
+citation priority,6,6,8.881,Does AI Research Compound?
+citation priority,7,7,8.5238,After the Idea Boom
+citation priority,8,8,5.1905,The Cost of Thinking Alike
+citation priority,9,9,4.2619,When Cheaper AI Uses More Compute
+citation priority,10,10,2.5952,Who Gets to Build the Discovery?
+hiring priority,1,1,20.3571,The Discovery Backlog
+hiring priority,2,3,14.8651,Who Trains the Next Expert?
+hiring priority,3,2,14.123,The Cost of Getting the Job Done
+hiring priority,4,4,12.5635,Who Pays for Compute That Never Arrives?
+hiring priority,5,6,9.9563,Does AI Research Compound?
+hiring priority,6,5,8.4921,What Does an AECI Point Buy?
+hiring priority,7,7,6.9921,After the Idea Boom
+hiring priority,8,8,6.1032,The Cost of Thinking Alike
+hiring priority,9,9,3.496,When Cheaper AI Uses More Compute
+hiring priority,10,10,3.0516,Who Gets to Build the Discovery?
+speed priority,1,5,16.1905,What Does an AECI Point Buy?
+speed priority,2,2,15.5476,The Cost of Getting the Job Done
+speed priority,3,1,13.4286,The Discovery Backlog
+speed priority,4,3,11.2381,Who Trains the Next Expert?
+speed priority,5,4,10.4762,Who Pays for Compute That Never Arrives?
+speed priority,6,7,9.1905,After the Idea Boom
+speed priority,7,8,8.5238,The Cost of Thinking Alike
+speed priority,8,6,6.5476,Does AI Research Compound?
+speed priority,9,9,4.5952,When Cheaper AI Uses More Compute
+speed priority,10,10,4.2619,Who Gets to Build the Discovery?

@@ -1,0 +1,15 @@
+technology,threshold_pct,cell_row,cell_year,module_row,module_year,gap_if_observed,years_observable
+CdTe,20,356,2013,,,,12
+CIGS,20,240,2007,,,,18
+Organic cells,10,306,2011,136,2019,8,14
+Organic cells,15,463,2018,,,,7
+Perovskite cells,10,337,2013,123,2016,3,12
+Perovskite cells,15,354,2013,130,2017,4,12
+Perovskite cells,20,377,2014,150,2024,10,11
+Perovskite cells,25,480,2019,,,,6
+Perovskite/Si,10,415,2016,156,2024,8,9
+Perovskite/Si,15,415,2016,156,2024,8,9
+Perovskite/Si,20,415,2016,156,2024,8,9
+Perovskite/Si,25,449,2018,156,2024,6,7
+Perovskite/Si,30,508,2022,158,2025,3,3
+Perovskite/Si,35,557,2025,,,,0

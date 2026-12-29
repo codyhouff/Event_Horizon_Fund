@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="321" viewBox="0 0 880 321" role="img" aria-label="Equipment time awarded per 100 shifts requested">
+<rect width="880" height="321" fill="white"/>
+<text x="10" y="24" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">OBSERVED    /    PUBLIC FACILITY REPORTS</text>
+<text x="10" y="60" font-size="25" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Equipment time awarded per 100 shifts requested</text>
+<text x="11" y="105" font-size="18" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Diamond  2021/22</text>
+<rect x="201" y="89" width="446" height="20" fill="#ebf1f4"/>
+<rect x="201" y="89" width="246.491266" height="20" fill="#00776f"/>
+<text x="665" y="105" font-size="19" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">55.3%</text>
+<text x="865" y="105" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">6,983 / 12,635</text>
+<text x="11" y="147" font-size="18" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Diamond  2022/23</text>
+<rect x="201" y="131" width="446" height="20" fill="#ebf1f4"/>
+<rect x="201" y="131" width="303.03425400000003" height="20" fill="#00776f"/>
+<text x="665" y="147" font-size="19" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">67.9%</text>
+<text x="865" y="147" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">16,478 / 24,252</text>
+<text x="11" y="189" font-size="18" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Diamond  2023/24</text>
+<rect x="201" y="173" width="446" height="20" fill="#ebf1f4"/>
+<rect x="201" y="173" width="271.775452" height="20" fill="#00776f"/>
+<text x="665" y="189" font-size="19" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">60.9%</text>
+<text x="865" y="189" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">15,972 / 26,211</text>
+<text x="11" y="231" font-size="18" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">ESRF  2017</text>
+<rect x="201" y="215" width="446" height="20" fill="#ebf1f4"/>
+<rect x="201" y="215" width="191.998094" height="20" fill="#456580"/>
+<text x="665" y="231" font-size="19" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">43.0%</text>
+<text x="865" y="231" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">14,752 / 34,268</text>
+<text x="11" y="273" font-size="18" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">ALS  2027-1</text>
+<rect x="201" y="257" width="446" height="20" fill="#ebf1f4"/>
+<rect x="201" y="257" width="138.812594" height="20" fill="#456580"/>
+<text x="665" y="273" font-size="19" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">31.1%</text>
+<text x="865" y="273" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">2,005 / 6,442</text>
+<text x="11" y="311" font-size="16" font-weight="400" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">Periods, equipment and user eligibility differ. Each row has its own denominator.</text>
+</svg>

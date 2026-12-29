@@ -1,0 +1,3 @@
+bid_A,bid_B,cost,winner,cash_to_A,gain_A,tests
+6.0,,2.0,A,1.0,4.0,1
+6.0,5.0,2.0,A,-2.0,1.0,1

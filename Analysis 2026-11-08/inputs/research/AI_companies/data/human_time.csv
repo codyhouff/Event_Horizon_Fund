@@ -1,0 +1,52 @@
+﻿lab,chart_period_2026,category,chart_unit,value,normalized_pct,source
+Anthropic,Jan–Feb,Core training,approx chart pixels,130,31.78484,A2
+Anthropic,Jan–Feb,Research tools,approx chart pixels,30,7.33496,A2
+Anthropic,Jan–Feb,Training infrastructure,approx chart pixels,116,28.36186,A2
+Anthropic,Jan–Feb,Model safety and evaluation,approx chart pixels,30,7.33496,A2
+Anthropic,Jan–Feb,Agent monitoring,approx chart pixels,14,3.42298,A2
+Anthropic,Jan–Feb,Misuse safeguards,approx chart pixels,42,10.26895,A2
+Anthropic,Jan–Feb,Security,approx chart pixels,39,9.53545,A2
+Anthropic,Jan–Feb,Societal preparedness,approx chart pixels,8,1.95599,A2
+Anthropic,Sep–Oct,Core training,approx chart pixels,185,24.40633,A2
+Anthropic,Sep–Oct,Research tools,approx chart pixels,34,4.48549,A2
+Anthropic,Sep–Oct,Training infrastructure,approx chart pixels,160,21.10818,A2
+Anthropic,Sep–Oct,Model safety and evaluation,approx chart pixels,61,8.04749,A2
+Anthropic,Sep–Oct,Agent monitoring,approx chart pixels,55,7.25594,A2
+Anthropic,Sep–Oct,Misuse safeguards,approx chart pixels,80,10.55409,A2
+Anthropic,Sep–Oct,Security,approx chart pixels,155,20.44855,A2
+Anthropic,Sep–Oct,Societal preparedness,approx chart pixels,28,3.69393,A2
+OpenAI,Jan 26,Post-training,relative chart units,32.8,32.86573,O1
+OpenAI,Jan 26,Scaling and infrastructure,relative chart units,29,29.05812,O1
+OpenAI,Jan 26,Safety and alignment,relative chart units,16.3,16.33267,O1
+OpenAI,Jan 26,Pretraining,relative chart units,16,16.03206,O1
+OpenAI,Jan 26,Other,relative chart units,5.7,5.71142,O1
+OpenAI,Mar 9,Post-training,relative chart units,33.3,32.20503,O1
+OpenAI,Mar 9,Scaling and infrastructure,relative chart units,29.8,28.82012,O1
+OpenAI,Mar 9,Safety and alignment,relative chart units,17.6,17.02128,O1
+OpenAI,Mar 9,Pretraining,relative chart units,16.3,15.76402,O1
+OpenAI,Mar 9,Other,relative chart units,6.4,6.18956,O1
+OpenAI,Apr 20,Post-training,relative chart units,32.4,32.14286,O1
+OpenAI,Apr 20,Scaling and infrastructure,relative chart units,27.3,27.08333,O1
+OpenAI,Apr 20,Safety and alignment,relative chart units,16.4,16.26984,O1
+OpenAI,Apr 20,Pretraining,relative chart units,15.9,15.77381,O1
+OpenAI,Apr 20,Other,relative chart units,8.8,8.73016,O1
+OpenAI,Jun 1,Post-training,relative chart units,35.1,31.47982,O1
+OpenAI,Jun 1,Scaling and infrastructure,relative chart units,30.4,27.26457,O1
+OpenAI,Jun 1,Safety and alignment,relative chart units,19,17.04036,O1
+OpenAI,Jun 1,Pretraining,relative chart units,18.4,16.50224,O1
+OpenAI,Jun 1,Other,relative chart units,8.6,7.713,O1
+OpenAI,Jul 20,Post-training,relative chart units,38.4,31.34694,O1
+OpenAI,Jul 20,Scaling and infrastructure,relative chart units,32.4,26.44898,O1
+OpenAI,Jul 20,Safety and alignment,relative chart units,22.3,18.20408,O1
+OpenAI,Jul 20,Pretraining,relative chart units,19,15.5102,O1
+OpenAI,Jul 20,Other,relative chart units,10.4,8.4898,O1
+OpenAI,Aug 31,Post-training,relative chart units,38,28.12731,O1
+OpenAI,Aug 31,Scaling and infrastructure,relative chart units,35.5,26.27683,O1
+OpenAI,Aug 31,Safety and alignment,relative chart units,27.1,20.05922,O1
+OpenAI,Aug 31,Pretraining,relative chart units,21.5,15.91414,O1
+OpenAI,Aug 31,Other,relative chart units,13,9.6225,O1
+OpenAI,Sep 21,Post-training,relative chart units,37.5,27.17391,O1
+OpenAI,Sep 21,Scaling and infrastructure,relative chart units,35.7,25.86957,O1
+OpenAI,Sep 21,Safety and alignment,relative chart units,29,21.01449,O1
+OpenAI,Sep 21,Pretraining,relative chart units,22.4,16.23188,O1
+OpenAI,Sep 21,Other,relative chart units,13.4,9.71014,O1

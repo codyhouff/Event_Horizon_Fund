@@ -1,0 +1,4 @@
+﻿scenario,accepted_tasks,work_per_task,efficiency,utilization,share_retained,price_retained,capacity,supplier_value,break_even_tasks
+Efficiency wins,4,1,6,1.1,0.8,0.8,0.60606,0.38788,10.3125
+Broader adoption,10,1.5,5,1.1,0.7,0.75,2.72727,1.43182,6.98413
+Research race,25,2,4,1,0.6,0.7,12.5,5.25,4.7619

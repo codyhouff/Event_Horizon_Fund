@@ -1,0 +1,19 @@
+name,internal,outside,rivals,feasible,lead,rights_only,score,add_year,extra,seed_gate
+Historical dates,0,0,0,0.6,0,False,previous,0,0,False
+In-house only,3,0,0,0.6,20,False,previous,0,0,False
+Sole bidder,3,4,0,0.6,20,False,previous,0,0,False
+One rival,3,4,1,0.6,20,False,previous,0,0,False
+Three rivals,3,4,3,0.6,20,False,previous,0,0,False
+Rights only,3,4,1,0.6,20,True,previous,0,0,False
+More outside slots,3,8,1,0.6,20,False,previous,0,0,False
+New in-house line,3,4,1,0.6,20,False,previous,2009,4,False
+Three-year limit,3,4,1,0.6,3,False,previous,0,0,False
+Three years and more slots,3,8,1,0.6,3,False,previous,0,0,False
+Five-year limit,3,4,1,0.6,5,False,previous,0,0,False
+Ten-year limit,3,4,1,0.6,10,False,previous,0,0,False
+Slow replication,3,4,1,0.25,20,False,previous,0,0,False
+Perfect replication,3,4,1,1.0,20,False,previous,0,0,False
+Known step sizes,3,4,1,0.6,20,False,next,0,0,False
+Equal scores,3,4,1,0.6,20,False,equal,0,0,False
+Wait for first example,3,4,1,0.6,20,False,previous,0,0,True
+Upper bound,25,0,0,1.0,20,False,previous,0,0,False

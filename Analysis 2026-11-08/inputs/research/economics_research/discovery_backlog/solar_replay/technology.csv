@@ -1,0 +1,451 @@
+case,group,technology,mean_early_successes
+Historical dates,Crystalline Si Cells,Multicrystalline,0.0
+Historical dates,Crystalline Si Cells,Silicon heterostructures (HIT),0.0
+Historical dates,Crystalline Si Cells,Single crystal (concentrator),0.0
+Historical dates,Crystalline Si Cells,Single crystal (non-concentrator),0.0
+Historical dates,Emerging PV,CZTSSe cells,0.0
+Historical dates,Emerging PV,Dye-sensitized cells,0.0
+Historical dates,Emerging PV,Organic cells,0.0
+Historical dates,Emerging PV,Organic tandem cells,0.0
+Historical dates,Emerging PV,Perovskite cells,0.0
+Historical dates,Emerging PV,Perovskite tandem cells,0.0
+Historical dates,Emerging PV,Quantum dot cells,0.0
+Historical dates,Hybrid Tandems,III-V/Si,0.0
+Historical dates,Hybrid Tandems,Perovskite/CIGS,0.0
+Historical dates,Hybrid Tandems,Perovskite/Organic,0.0
+Historical dates,Hybrid Tandems,Perovskite/Si,0.0
+Historical dates,III-V Multijunction Cells,Concentrator,0.0
+Historical dates,III-V Multijunction Cells,Three-junction or more (non-concentrator),0.0
+Historical dates,III-V Multijunction Cells,Two-junction (non-concentrator),0.0
+Historical dates,Single-Junction GaAs,Concentrator,0.0
+Historical dates,Single-Junction GaAs,Single crystal,0.0
+Historical dates,Single-Junction GaAs,Thin-film crystal,0.0
+Historical dates,Thin-Film Technologies,Amorphous Si:H (stabilized),0.0
+Historical dates,Thin-Film Technologies,CIGS,0.0
+Historical dates,Thin-Film Technologies,CIGS (concentrator),0.0
+Historical dates,Thin-Film Technologies,CdTe,0.0
+In-house only,Crystalline Si Cells,Multicrystalline,0.117
+In-house only,Crystalline Si Cells,Silicon heterostructures (HIT),0.337
+In-house only,Crystalline Si Cells,Single crystal (concentrator),0.049
+In-house only,Crystalline Si Cells,Single crystal (non-concentrator),0.0
+In-house only,Emerging PV,CZTSSe cells,0.696
+In-house only,Emerging PV,Dye-sensitized cells,0.0
+In-house only,Emerging PV,Organic cells,4.531
+In-house only,Emerging PV,Organic tandem cells,1.944
+In-house only,Emerging PV,Perovskite cells,2.467
+In-house only,Emerging PV,Perovskite tandem cells,1.519
+In-house only,Emerging PV,Quantum dot cells,5.376
+In-house only,Hybrid Tandems,III-V/Si,1.722
+In-house only,Hybrid Tandems,Perovskite/CIGS,0.798
+In-house only,Hybrid Tandems,Perovskite/Organic,0.097
+In-house only,Hybrid Tandems,Perovskite/Si,3.413
+In-house only,III-V Multijunction Cells,Concentrator,2.504
+In-house only,III-V Multijunction Cells,Three-junction or more (non-concentrator),2.815
+In-house only,III-V Multijunction Cells,Two-junction (non-concentrator),0.621
+In-house only,Single-Junction GaAs,Concentrator,0.95
+In-house only,Single-Junction GaAs,Single crystal,0.069
+In-house only,Single-Junction GaAs,Thin-film crystal,1.513
+In-house only,Thin-Film Technologies,Amorphous Si:H (stabilized),0.108
+In-house only,Thin-Film Technologies,CIGS,0.98
+In-house only,Thin-Film Technologies,CIGS (concentrator),0.168
+In-house only,Thin-Film Technologies,CdTe,1.408
+Sole bidder,Crystalline Si Cells,Multicrystalline,1.715
+Sole bidder,Crystalline Si Cells,Silicon heterostructures (HIT),4.824
+Sole bidder,Crystalline Si Cells,Single crystal (concentrator),0.151
+Sole bidder,Crystalline Si Cells,Single crystal (non-concentrator),0.994
+Sole bidder,Emerging PV,CZTSSe cells,5.204
+Sole bidder,Emerging PV,Dye-sensitized cells,0.209
+Sole bidder,Emerging PV,Organic cells,6.333
+Sole bidder,Emerging PV,Organic tandem cells,4.29
+Sole bidder,Emerging PV,Perovskite cells,6.013
+Sole bidder,Emerging PV,Perovskite tandem cells,2.426
+Sole bidder,Emerging PV,Quantum dot cells,6.446
+Sole bidder,Hybrid Tandems,III-V/Si,2.084
+Sole bidder,Hybrid Tandems,Perovskite/CIGS,3.428
+Sole bidder,Hybrid Tandems,Perovskite/Organic,1.759
+Sole bidder,Hybrid Tandems,Perovskite/Si,4.823
+Sole bidder,III-V Multijunction Cells,Concentrator,4.757
+Sole bidder,III-V Multijunction Cells,Three-junction or more (non-concentrator),5.035
+Sole bidder,III-V Multijunction Cells,Two-junction (non-concentrator),2.508
+Sole bidder,Single-Junction GaAs,Concentrator,1.99
+Sole bidder,Single-Junction GaAs,Single crystal,1.017
+Sole bidder,Single-Junction GaAs,Thin-film crystal,2.579
+Sole bidder,Thin-Film Technologies,Amorphous Si:H (stabilized),0.489
+Sole bidder,Thin-Film Technologies,CIGS,1.114
+Sole bidder,Thin-Film Technologies,CIGS (concentrator),1.296
+Sole bidder,Thin-Film Technologies,CdTe,5.019
+One rival,Crystalline Si Cells,Multicrystalline,1.222
+One rival,Crystalline Si Cells,Silicon heterostructures (HIT),3.916
+One rival,Crystalline Si Cells,Single crystal (concentrator),0.117
+One rival,Crystalline Si Cells,Single crystal (non-concentrator),0.789
+One rival,Emerging PV,CZTSSe cells,4.271
+One rival,Emerging PV,Dye-sensitized cells,0.022
+One rival,Emerging PV,Organic cells,6.024
+One rival,Emerging PV,Organic tandem cells,3.996
+One rival,Emerging PV,Perovskite cells,4.414
+One rival,Emerging PV,Perovskite tandem cells,1.878
+One rival,Emerging PV,Quantum dot cells,5.931
+One rival,Hybrid Tandems,III-V/Si,1.964
+One rival,Hybrid Tandems,Perovskite/CIGS,2.868
+One rival,Hybrid Tandems,Perovskite/Organic,1.321
+One rival,Hybrid Tandems,Perovskite/Si,4.011
+One rival,III-V Multijunction Cells,Concentrator,4.566
+One rival,III-V Multijunction Cells,Three-junction or more (non-concentrator),4.476
+One rival,III-V Multijunction Cells,Two-junction (non-concentrator),2.046
+One rival,Single-Junction GaAs,Concentrator,1.675
+One rival,Single-Junction GaAs,Single crystal,0.972
+One rival,Single-Junction GaAs,Thin-film crystal,2.23
+One rival,Thin-Film Technologies,Amorphous Si:H (stabilized),0.331
+One rival,Thin-Film Technologies,CIGS,0.98
+One rival,Thin-Film Technologies,CIGS (concentrator),1.093
+One rival,Thin-Film Technologies,CdTe,4.136
+Three rivals,Crystalline Si Cells,Multicrystalline,0.899
+Three rivals,Crystalline Si Cells,Silicon heterostructures (HIT),2.862
+Three rivals,Crystalline Si Cells,Single crystal (concentrator),0.067
+Three rivals,Crystalline Si Cells,Single crystal (non-concentrator),0.087
+Three rivals,Emerging PV,CZTSSe cells,1.956
+Three rivals,Emerging PV,Dye-sensitized cells,0.0
+Three rivals,Emerging PV,Organic cells,5.796
+Three rivals,Emerging PV,Organic tandem cells,2.857
+Three rivals,Emerging PV,Perovskite cells,3.269
+Three rivals,Emerging PV,Perovskite tandem cells,1.584
+Three rivals,Emerging PV,Quantum dot cells,5.524
+Three rivals,Hybrid Tandems,III-V/Si,1.762
+Three rivals,Hybrid Tandems,Perovskite/CIGS,1.794
+Three rivals,Hybrid Tandems,Perovskite/Organic,0.371
+Three rivals,Hybrid Tandems,Perovskite/Si,3.61
+Three rivals,III-V Multijunction Cells,Concentrator,4.09
+Three rivals,III-V Multijunction Cells,Three-junction or more (non-concentrator),3.959
+Three rivals,III-V Multijunction Cells,Two-junction (non-concentrator),1.396
+Three rivals,Single-Junction GaAs,Concentrator,1.248
+Three rivals,Single-Junction GaAs,Single crystal,0.83
+Three rivals,Single-Junction GaAs,Thin-film crystal,1.897
+Three rivals,Thin-Film Technologies,Amorphous Si:H (stabilized),0.149
+Three rivals,Thin-Film Technologies,CIGS,0.98
+Three rivals,Thin-Film Technologies,CIGS (concentrator),0.787
+Three rivals,Thin-Film Technologies,CdTe,2.787
+Rights only,Crystalline Si Cells,Multicrystalline,0.643
+Rights only,Crystalline Si Cells,Silicon heterostructures (HIT),2.093
+Rights only,Crystalline Si Cells,Single crystal (concentrator),0.07
+Rights only,Crystalline Si Cells,Single crystal (non-concentrator),0.274
+Rights only,Emerging PV,CZTSSe cells,1.736
+Rights only,Emerging PV,Dye-sensitized cells,0.0
+Rights only,Emerging PV,Organic cells,5.627
+Rights only,Emerging PV,Organic tandem cells,2.378
+Rights only,Emerging PV,Perovskite cells,3.069
+Rights only,Emerging PV,Perovskite tandem cells,1.6
+Rights only,Emerging PV,Quantum dot cells,5.572
+Rights only,Hybrid Tandems,III-V/Si,1.794
+Rights only,Hybrid Tandems,Perovskite/CIGS,1.857
+Rights only,Hybrid Tandems,Perovskite/Organic,0.433
+Rights only,Hybrid Tandems,Perovskite/Si,3.658
+Rights only,III-V Multijunction Cells,Concentrator,3.832
+Rights only,III-V Multijunction Cells,Three-junction or more (non-concentrator),3.627
+Rights only,III-V Multijunction Cells,Two-junction (non-concentrator),1.159
+Rights only,Single-Junction GaAs,Concentrator,1.229
+Rights only,Single-Junction GaAs,Single crystal,0.587
+Rights only,Single-Junction GaAs,Thin-film crystal,1.861
+Rights only,Thin-Film Technologies,Amorphous Si:H (stabilized),0.198
+Rights only,Thin-Film Technologies,CIGS,0.98
+Rights only,Thin-Film Technologies,CIGS (concentrator),0.672
+Rights only,Thin-Film Technologies,CdTe,2.768
+More outside slots,Crystalline Si Cells,Multicrystalline,2.784
+More outside slots,Crystalline Si Cells,Silicon heterostructures (HIT),6.367
+More outside slots,Crystalline Si Cells,Single crystal (concentrator),0.24
+More outside slots,Crystalline Si Cells,Single crystal (non-concentrator),1.504
+More outside slots,Emerging PV,CZTSSe cells,5.944
+More outside slots,Emerging PV,Dye-sensitized cells,1.601
+More outside slots,Emerging PV,Organic cells,6.59
+More outside slots,Emerging PV,Organic tandem cells,4.63
+More outside slots,Emerging PV,Perovskite cells,8.51
+More outside slots,Emerging PV,Perovskite tandem cells,4.002
+More outside slots,Emerging PV,Quantum dot cells,7.315
+More outside slots,Hybrid Tandems,III-V/Si,2.438
+More outside slots,Hybrid Tandems,Perovskite/CIGS,4.824
+More outside slots,Hybrid Tandems,Perovskite/Organic,1.984
+More outside slots,Hybrid Tandems,Perovskite/Si,6.734
+More outside slots,III-V Multijunction Cells,Concentrator,5.279
+More outside slots,III-V Multijunction Cells,Three-junction or more (non-concentrator),5.514
+More outside slots,III-V Multijunction Cells,Two-junction (non-concentrator),3.56
+More outside slots,Single-Junction GaAs,Concentrator,2.29
+More outside slots,Single-Junction GaAs,Single crystal,1.09
+More outside slots,Single-Junction GaAs,Thin-film crystal,3.627
+More outside slots,Thin-Film Technologies,Amorphous Si:H (stabilized),0.867
+More outside slots,Thin-Film Technologies,CIGS,1.814
+More outside slots,Thin-Film Technologies,CIGS (concentrator),1.697
+More outside slots,Thin-Film Technologies,CdTe,5.881
+New in-house line,Crystalline Si Cells,Multicrystalline,2.468
+New in-house line,Crystalline Si Cells,Silicon heterostructures (HIT),6.005
+New in-house line,Crystalline Si Cells,Single crystal (concentrator),0.117
+New in-house line,Crystalline Si Cells,Single crystal (non-concentrator),1.421
+New in-house line,Emerging PV,CZTSSe cells,5.508
+New in-house line,Emerging PV,Dye-sensitized cells,1.448
+New in-house line,Emerging PV,Organic cells,6.48
+New in-house line,Emerging PV,Organic tandem cells,4.202
+New in-house line,Emerging PV,Perovskite cells,7.916
+New in-house line,Emerging PV,Perovskite tandem cells,3.839
+New in-house line,Emerging PV,Quantum dot cells,6.743
+New in-house line,Hybrid Tandems,III-V/Si,2.322
+New in-house line,Hybrid Tandems,Perovskite/CIGS,4.668
+New in-house line,Hybrid Tandems,Perovskite/Organic,1.975
+New in-house line,Hybrid Tandems,Perovskite/Si,6.311
+New in-house line,III-V Multijunction Cells,Concentrator,5.263
+New in-house line,III-V Multijunction Cells,Three-junction or more (non-concentrator),5.348
+New in-house line,III-V Multijunction Cells,Two-junction (non-concentrator),3.294
+New in-house line,Single-Junction GaAs,Concentrator,1.96
+New in-house line,Single-Junction GaAs,Single crystal,0.98
+New in-house line,Single-Junction GaAs,Thin-film crystal,3.343
+New in-house line,Thin-Film Technologies,Amorphous Si:H (stabilized),0.746
+New in-house line,Thin-Film Technologies,CIGS,1.772
+New in-house line,Thin-Film Technologies,CIGS (concentrator),1.472
+New in-house line,Thin-Film Technologies,CdTe,5.336
+Three-year limit,Crystalline Si Cells,Multicrystalline,0.89
+Three-year limit,Crystalline Si Cells,Silicon heterostructures (HIT),4.519
+Three-year limit,Crystalline Si Cells,Single crystal (concentrator),0.331
+Three-year limit,Crystalline Si Cells,Single crystal (non-concentrator),0.675
+Three-year limit,Emerging PV,CZTSSe cells,4.412
+Three-year limit,Emerging PV,Dye-sensitized cells,0.023
+Three-year limit,Emerging PV,Organic cells,6.088
+Three-year limit,Emerging PV,Organic tandem cells,4.496
+Three-year limit,Emerging PV,Perovskite cells,4.134
+Three-year limit,Emerging PV,Perovskite tandem cells,1.442
+Three-year limit,Emerging PV,Quantum dot cells,6.913
+Three-year limit,Hybrid Tandems,III-V/Si,1.762
+Three-year limit,Hybrid Tandems,Perovskite/CIGS,2.215
+Three-year limit,Hybrid Tandems,Perovskite/Organic,0.646
+Three-year limit,Hybrid Tandems,Perovskite/Si,3.71
+Three-year limit,III-V Multijunction Cells,Concentrator,4.652
+Three-year limit,III-V Multijunction Cells,Three-junction or more (non-concentrator),4.558
+Three-year limit,III-V Multijunction Cells,Two-junction (non-concentrator),2.078
+Three-year limit,Single-Junction GaAs,Concentrator,2.319
+Three-year limit,Single-Junction GaAs,Single crystal,1.137
+Three-year limit,Single-Junction GaAs,Thin-film crystal,2.804
+Three-year limit,Thin-Film Technologies,Amorphous Si:H (stabilized),0.209
+Three-year limit,Thin-Film Technologies,CIGS,0.974
+Three-year limit,Thin-Film Technologies,CIGS (concentrator),0.81
+Three-year limit,Thin-Film Technologies,CdTe,3.661
+Three years and more slots,Crystalline Si Cells,Multicrystalline,3.003
+Three years and more slots,Crystalline Si Cells,Silicon heterostructures (HIT),7.295
+Three years and more slots,Crystalline Si Cells,Single crystal (concentrator),0.586
+Three years and more slots,Crystalline Si Cells,Single crystal (non-concentrator),1.558
+Three years and more slots,Emerging PV,CZTSSe cells,6.963
+Three years and more slots,Emerging PV,Dye-sensitized cells,0.99
+Three years and more slots,Emerging PV,Organic cells,8.034
+Three years and more slots,Emerging PV,Organic tandem cells,5.43
+Three years and more slots,Emerging PV,Perovskite cells,7.769
+Three years and more slots,Emerging PV,Perovskite tandem cells,3.014
+Three years and more slots,Emerging PV,Quantum dot cells,8.267
+Three years and more slots,Hybrid Tandems,III-V/Si,2.441
+Three years and more slots,Hybrid Tandems,Perovskite/CIGS,3.821
+Three years and more slots,Hybrid Tandems,Perovskite/Organic,1.736
+Three years and more slots,Hybrid Tandems,Perovskite/Si,5.833
+Three years and more slots,III-V Multijunction Cells,Concentrator,5.663
+Three years and more slots,III-V Multijunction Cells,Three-junction or more (non-concentrator),5.596
+Three years and more slots,III-V Multijunction Cells,Two-junction (non-concentrator),3.306
+Three years and more slots,Single-Junction GaAs,Concentrator,2.959
+Three years and more slots,Single-Junction GaAs,Single crystal,2.157
+Three years and more slots,Single-Junction GaAs,Thin-film crystal,3.972
+Three years and more slots,Thin-Film Technologies,Amorphous Si:H (stabilized),0.872
+Three years and more slots,Thin-Film Technologies,CIGS,2.283
+Three years and more slots,Thin-Film Technologies,CIGS (concentrator),1.631
+Three years and more slots,Thin-Film Technologies,CdTe,5.798
+Five-year limit,Crystalline Si Cells,Multicrystalline,0.855
+Five-year limit,Crystalline Si Cells,Silicon heterostructures (HIT),4.136
+Five-year limit,Crystalline Si Cells,Single crystal (concentrator),0.275
+Five-year limit,Crystalline Si Cells,Single crystal (non-concentrator),0.762
+Five-year limit,Emerging PV,CZTSSe cells,4.682
+Five-year limit,Emerging PV,Dye-sensitized cells,0.057
+Five-year limit,Emerging PV,Organic cells,6.094
+Five-year limit,Emerging PV,Organic tandem cells,4.329
+Five-year limit,Emerging PV,Perovskite cells,4.109
+Five-year limit,Emerging PV,Perovskite tandem cells,1.484
+Five-year limit,Emerging PV,Quantum dot cells,6.46
+Five-year limit,Hybrid Tandems,III-V/Si,1.687
+Five-year limit,Hybrid Tandems,Perovskite/CIGS,2.381
+Five-year limit,Hybrid Tandems,Perovskite/Organic,0.961
+Five-year limit,Hybrid Tandems,Perovskite/Si,3.585
+Five-year limit,III-V Multijunction Cells,Concentrator,4.601
+Five-year limit,III-V Multijunction Cells,Three-junction or more (non-concentrator),4.612
+Five-year limit,III-V Multijunction Cells,Two-junction (non-concentrator),1.821
+Five-year limit,Single-Junction GaAs,Concentrator,2.12
+Five-year limit,Single-Junction GaAs,Single crystal,1.099
+Five-year limit,Single-Junction GaAs,Thin-film crystal,2.623
+Five-year limit,Thin-Film Technologies,Amorphous Si:H (stabilized),0.057
+Five-year limit,Thin-Film Technologies,CIGS,0.98
+Five-year limit,Thin-Film Technologies,CIGS (concentrator),0.874
+Five-year limit,Thin-Film Technologies,CdTe,4.812
+Ten-year limit,Crystalline Si Cells,Multicrystalline,1.269
+Ten-year limit,Crystalline Si Cells,Silicon heterostructures (HIT),3.964
+Ten-year limit,Crystalline Si Cells,Single crystal (concentrator),0.136
+Ten-year limit,Crystalline Si Cells,Single crystal (non-concentrator),0.778
+Ten-year limit,Emerging PV,CZTSSe cells,4.308
+Ten-year limit,Emerging PV,Dye-sensitized cells,0.018
+Ten-year limit,Emerging PV,Organic cells,6.028
+Ten-year limit,Emerging PV,Organic tandem cells,4.073
+Ten-year limit,Emerging PV,Perovskite cells,4.48
+Ten-year limit,Emerging PV,Perovskite tandem cells,1.523
+Ten-year limit,Emerging PV,Quantum dot cells,6.038
+Ten-year limit,Hybrid Tandems,III-V/Si,2.013
+Ten-year limit,Hybrid Tandems,Perovskite/CIGS,2.577
+Ten-year limit,Hybrid Tandems,Perovskite/Organic,1.068
+Ten-year limit,Hybrid Tandems,Perovskite/Si,4.025
+Ten-year limit,III-V Multijunction Cells,Concentrator,4.569
+Ten-year limit,III-V Multijunction Cells,Three-junction or more (non-concentrator),4.484
+Ten-year limit,III-V Multijunction Cells,Two-junction (non-concentrator),2.131
+Ten-year limit,Single-Junction GaAs,Concentrator,1.748
+Ten-year limit,Single-Junction GaAs,Single crystal,0.989
+Ten-year limit,Single-Junction GaAs,Thin-film crystal,2.291
+Ten-year limit,Thin-Film Technologies,Amorphous Si:H (stabilized),0.386
+Ten-year limit,Thin-Film Technologies,CIGS,0.98
+Ten-year limit,Thin-Film Technologies,CIGS (concentrator),1.177
+Ten-year limit,Thin-Film Technologies,CdTe,4.238
+Slow replication,Crystalline Si Cells,Multicrystalline,0.148
+Slow replication,Crystalline Si Cells,Silicon heterostructures (HIT),0.544
+Slow replication,Crystalline Si Cells,Single crystal (concentrator),0.017
+Slow replication,Crystalline Si Cells,Single crystal (non-concentrator),0.019
+Slow replication,Emerging PV,CZTSSe cells,0.497
+Slow replication,Emerging PV,Dye-sensitized cells,0.0
+Slow replication,Emerging PV,Organic cells,2.421
+Slow replication,Emerging PV,Organic tandem cells,0.884
+Slow replication,Emerging PV,Perovskite cells,1.247
+Slow replication,Emerging PV,Perovskite tandem cells,0.749
+Slow replication,Emerging PV,Quantum dot cells,2.608
+Slow replication,Hybrid Tandems,III-V/Si,1.118
+Slow replication,Hybrid Tandems,Perovskite/CIGS,0.624
+Slow replication,Hybrid Tandems,Perovskite/Organic,0.098
+Slow replication,Hybrid Tandems,Perovskite/Si,1.605
+Slow replication,III-V Multijunction Cells,Concentrator,2.036
+Slow replication,III-V Multijunction Cells,Three-junction or more (non-concentrator),1.672
+Slow replication,III-V Multijunction Cells,Two-junction (non-concentrator),0.388
+Slow replication,Single-Junction GaAs,Concentrator,0.578
+Slow replication,Single-Junction GaAs,Single crystal,0.135
+Slow replication,Single-Junction GaAs,Thin-film crystal,0.772
+Slow replication,Thin-Film Technologies,Amorphous Si:H (stabilized),0.079
+Slow replication,Thin-Film Technologies,CIGS,0.69
+Slow replication,Thin-Film Technologies,CIGS (concentrator),0.24
+Slow replication,Thin-Film Technologies,CdTe,0.833
+Perfect replication,Crystalline Si Cells,Multicrystalline,3.39
+Perfect replication,Crystalline Si Cells,Silicon heterostructures (HIT),7.442
+Perfect replication,Crystalline Si Cells,Single crystal (concentrator),0.26
+Perfect replication,Crystalline Si Cells,Single crystal (non-concentrator),1.643
+Perfect replication,Emerging PV,CZTSSe cells,6.829
+Perfect replication,Emerging PV,Dye-sensitized cells,1.999
+Perfect replication,Emerging PV,Organic cells,9.097
+Perfect replication,Emerging PV,Organic tandem cells,5.806
+Perfect replication,Emerging PV,Perovskite cells,11.236
+Perfect replication,Emerging PV,Perovskite tandem cells,4.973
+Perfect replication,Emerging PV,Quantum dot cells,9.998
+Perfect replication,Hybrid Tandems,III-V/Si,2.789
+Perfect replication,Hybrid Tandems,Perovskite/CIGS,5.0
+Perfect replication,Hybrid Tandems,Perovskite/Organic,2.0
+Perfect replication,Hybrid Tandems,Perovskite/Si,7.909
+Perfect replication,III-V Multijunction Cells,Concentrator,6.93
+Perfect replication,III-V Multijunction Cells,Three-junction or more (non-concentrator),6.306
+Perfect replication,III-V Multijunction Cells,Two-junction (non-concentrator),3.722
+Perfect replication,Single-Junction GaAs,Concentrator,2.311
+Perfect replication,Single-Junction GaAs,Single crystal,1.286
+Perfect replication,Single-Junction GaAs,Thin-film crystal,4.541
+Perfect replication,Thin-Film Technologies,Amorphous Si:H (stabilized),0.873
+Perfect replication,Thin-Film Technologies,CIGS,1.99
+Perfect replication,Thin-Film Technologies,CIGS (concentrator),1.727
+Perfect replication,Thin-Film Technologies,CdTe,6.476
+Known step sizes,Crystalline Si Cells,Multicrystalline,1.642
+Known step sizes,Crystalline Si Cells,Silicon heterostructures (HIT),4.435
+Known step sizes,Crystalline Si Cells,Single crystal (concentrator),0.0
+Known step sizes,Crystalline Si Cells,Single crystal (non-concentrator),1.09
+Known step sizes,Emerging PV,CZTSSe cells,3.337
+Known step sizes,Emerging PV,Dye-sensitized cells,0.558
+Known step sizes,Emerging PV,Organic cells,6.474
+Known step sizes,Emerging PV,Organic tandem cells,4.043
+Known step sizes,Emerging PV,Perovskite cells,4.53
+Known step sizes,Emerging PV,Perovskite tandem cells,2.284
+Known step sizes,Emerging PV,Quantum dot cells,6.312
+Known step sizes,Hybrid Tandems,III-V/Si,1.18
+Known step sizes,Hybrid Tandems,Perovskite/CIGS,3.298
+Known step sizes,Hybrid Tandems,Perovskite/Organic,0.879
+Known step sizes,Hybrid Tandems,Perovskite/Si,4.18
+Known step sizes,III-V Multijunction Cells,Concentrator,4.212
+Known step sizes,III-V Multijunction Cells,Three-junction or more (non-concentrator),3.419
+Known step sizes,III-V Multijunction Cells,Two-junction (non-concentrator),1.705
+Known step sizes,Single-Junction GaAs,Concentrator,1.663
+Known step sizes,Single-Junction GaAs,Single crystal,0.982
+Known step sizes,Single-Junction GaAs,Thin-film crystal,2.135
+Known step sizes,Thin-Film Technologies,Amorphous Si:H (stabilized),1.0
+Known step sizes,Thin-Film Technologies,CIGS,0.658
+Known step sizes,Thin-Film Technologies,CIGS (concentrator),1.034
+Known step sizes,Thin-Film Technologies,CdTe,4.496
+Equal scores,Crystalline Si Cells,Multicrystalline,2.147
+Equal scores,Crystalline Si Cells,Silicon heterostructures (HIT),3.772
+Equal scores,Crystalline Si Cells,Single crystal (concentrator),0.116
+Equal scores,Crystalline Si Cells,Single crystal (non-concentrator),2.388
+Equal scores,Emerging PV,CZTSSe cells,4.11
+Equal scores,Emerging PV,Dye-sensitized cells,1.99
+Equal scores,Emerging PV,Organic cells,3.783
+Equal scores,Emerging PV,Organic tandem cells,1.934
+Equal scores,Emerging PV,Perovskite cells,4.463
+Equal scores,Emerging PV,Perovskite tandem cells,3.357
+Equal scores,Emerging PV,Quantum dot cells,2.9
+Equal scores,Hybrid Tandems,III-V/Si,2.409
+Equal scores,Hybrid Tandems,Perovskite/CIGS,3.655
+Equal scores,Hybrid Tandems,Perovskite/Organic,1.767
+Equal scores,Hybrid Tandems,Perovskite/Si,4.333
+Equal scores,III-V Multijunction Cells,Concentrator,2.436
+Equal scores,III-V Multijunction Cells,Three-junction or more (non-concentrator),2.243
+Equal scores,III-V Multijunction Cells,Two-junction (non-concentrator),2.02
+Equal scores,Single-Junction GaAs,Concentrator,2.393
+Equal scores,Single-Junction GaAs,Single crystal,1.503
+Equal scores,Single-Junction GaAs,Thin-film crystal,1.509
+Equal scores,Thin-Film Technologies,Amorphous Si:H (stabilized),0.769
+Equal scores,Thin-Film Technologies,CIGS,2.505
+Equal scores,Thin-Film Technologies,CIGS (concentrator),0.998
+Equal scores,Thin-Film Technologies,CdTe,2.988
+Wait for first example,Crystalline Si Cells,Multicrystalline,1.455
+Wait for first example,Crystalline Si Cells,Silicon heterostructures (HIT),4.104
+Wait for first example,Crystalline Si Cells,Single crystal (concentrator),0.22
+Wait for first example,Crystalline Si Cells,Single crystal (non-concentrator),0.794
+Wait for first example,Emerging PV,CZTSSe cells,3.995
+Wait for first example,Emerging PV,Dye-sensitized cells,0.04
+Wait for first example,Emerging PV,Organic cells,6.042
+Wait for first example,Emerging PV,Organic tandem cells,3.775
+Wait for first example,Emerging PV,Perovskite cells,4.007
+Wait for first example,Emerging PV,Perovskite tandem cells,1.45
+Wait for first example,Emerging PV,Quantum dot cells,5.634
+Wait for first example,Hybrid Tandems,III-V/Si,2.191
+Wait for first example,Hybrid Tandems,Perovskite/CIGS,2.405
+Wait for first example,Hybrid Tandems,Perovskite/Organic,0.584
+Wait for first example,Hybrid Tandems,Perovskite/Si,3.548
+Wait for first example,III-V Multijunction Cells,Concentrator,4.589
+Wait for first example,III-V Multijunction Cells,Three-junction or more (non-concentrator),4.728
+Wait for first example,III-V Multijunction Cells,Two-junction (non-concentrator),2.458
+Wait for first example,Single-Junction GaAs,Concentrator,1.968
+Wait for first example,Single-Junction GaAs,Single crystal,1.047
+Wait for first example,Single-Junction GaAs,Thin-film crystal,2.483
+Wait for first example,Thin-Film Technologies,Amorphous Si:H (stabilized),0.555
+Wait for first example,Thin-Film Technologies,CIGS,0.98
+Wait for first example,Thin-Film Technologies,CIGS (concentrator),1.438
+Wait for first example,Thin-Film Technologies,CdTe,4.711
+Upper bound,Crystalline Si Cells,Multicrystalline,5.0
+Upper bound,Crystalline Si Cells,Silicon heterostructures (HIT),10.0
+Upper bound,Crystalline Si Cells,Single crystal (concentrator),1.0
+Upper bound,Crystalline Si Cells,Single crystal (non-concentrator),3.0
+Upper bound,Emerging PV,CZTSSe cells,9.0
+Upper bound,Emerging PV,Dye-sensitized cells,4.0
+Upper bound,Emerging PV,Organic cells,13.0
+Upper bound,Emerging PV,Organic tandem cells,7.0
+Upper bound,Emerging PV,Perovskite cells,12.0
+Upper bound,Emerging PV,Perovskite tandem cells,5.0
+Upper bound,Emerging PV,Quantum dot cells,11.0
+Upper bound,Hybrid Tandems,III-V/Si,4.0
+Upper bound,Hybrid Tandems,Perovskite/CIGS,5.0
+Upper bound,Hybrid Tandems,Perovskite/Organic,2.0
+Upper bound,Hybrid Tandems,Perovskite/Si,8.0
+Upper bound,III-V Multijunction Cells,Concentrator,9.0
+Upper bound,III-V Multijunction Cells,Three-junction or more (non-concentrator),7.0
+Upper bound,III-V Multijunction Cells,Two-junction (non-concentrator),4.0
+Upper bound,Single-Junction GaAs,Concentrator,5.0
+Upper bound,Single-Junction GaAs,Single crystal,4.0
+Upper bound,Single-Junction GaAs,Thin-film crystal,5.0
+Upper bound,Thin-Film Technologies,Amorphous Si:H (stabilized),1.0
+Upper bound,Thin-Film Technologies,CIGS,7.0
+Upper bound,Thin-Film Technologies,CIGS (concentrator),2.0
+Upper bound,Thin-Film Technologies,CdTe,7.0

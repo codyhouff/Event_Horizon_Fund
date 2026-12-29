@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="376" viewBox="0 0 880 376" role="img" aria-label="Gains from earlier access to solar designs and effects of rival bidders on transfers.">
+<rect width="880" height="376" fill="white"/>
+<text x="8" y="23" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">A    HOW EARLY CAN THE LAB START?</text>
+<text x="514" y="23" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">B    WHO PAYS FOR A TEST?</text>
+<text x="8" y="56" font-size="21" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Mean years gained per milestone</text>
+<text x="514" y="56" font-size="21" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Net cash to the AI lab</text>
+<text x="8" y="82" font-size="16" font-weight="400" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">One rival, three internal attempts per year</text>
+<text x="514" y="82" font-size="16" font-weight="400" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">Model units per outside attempt</text>
+<line x1="490" y1="5" x2="490" y2="371" stroke="#d7e3e7" stroke-width="1"/>
+<line x1="47" y1="292" x2="454" y2="292" stroke="#d7e3e7" stroke-width="1"/>
+<text x="37" y="297" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">0</text>
+<line x1="47" y1="252.0" x2="454" y2="252.0" stroke="#d7e3e7" stroke-width="1"/>
+<text x="37" y="257.0" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">0.5</text>
+<line x1="47" y1="212" x2="454" y2="212" stroke="#d7e3e7" stroke-width="1"/>
+<text x="37" y="217" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">1</text>
+<line x1="47" y1="172.0" x2="454" y2="172.0" stroke="#d7e3e7" stroke-width="1"/>
+<text x="37" y="177.0" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">1.5</text>
+<line x1="47" y1="132" x2="454" y2="132" stroke="#d7e3e7" stroke-width="1"/>
+<text x="37" y="137" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">2</text>
+<text x="47.0" y="316" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">3</text>
+<text x="94.6" y="316" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">5</text>
+<text x="213.6" y="316" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">10</text>
+<text x="451.6" y="316" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">20</text>
+<circle cx="47.0" cy="234.26528000000002" r="5.4" fill="#12304b" stroke="white" stroke-width="1.4"/>
+<text x="61.0" y="258.26528" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">0.72</text>
+<line x1="47.0" y1="234.26528000000002" x2="94.6" y2="221.68824" stroke="#12304b" stroke-width="3.8"/>
+<circle cx="94.6" cy="221.68824" r="5.4" fill="#12304b" stroke="white" stroke-width="1.4"/>
+<line x1="94.6" y1="221.68824" x2="213.6" y2="209.3032" stroke="#12304b" stroke-width="3.8"/>
+<circle cx="213.6" cy="209.3032" r="5.4" fill="#12304b" stroke="white" stroke-width="1.4"/>
+<line x1="213.6" y1="209.3032" x2="451.6" y2="204.72208" stroke="#12304b" stroke-width="3.8"/>
+<circle cx="451.6" cy="204.72208" r="5.4" fill="#12304b" stroke="white" stroke-width="1.4"/>
+<text x="451.6" y="228.72208" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">1.09</text>
+<circle cx="47.0" cy="192.6044" r="5.4" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<text x="61.0" y="171.6044" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">1.24</text>
+<line x1="47.0" y1="192.6044" x2="94.6" y2="163.60928" stroke="#00776f" stroke-width="3.8"/>
+<circle cx="94.6" cy="163.60928" r="5.4" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<line x1="94.6" y1="163.60928" x2="213.6" y2="130.78143999999998" stroke="#00776f" stroke-width="3.8"/>
+<circle cx="213.6" cy="130.78143999999998" r="5.4" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<line x1="213.6" y1="130.78143999999998" x2="451.6" y2="122.08207999999999" stroke="#00776f" stroke-width="3.8"/>
+<circle cx="451.6" cy="122.08207999999999" r="5.4" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<text x="451.6" y="101.08207999999999" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">2.12</text>
+<text x="223" y="113" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">8 outside slots / year</text>
+<text x="233" y="194" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">4 outside slots / year</text>
+<text x="245" y="349" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="middle">Maximum head start in years</text>
+<text x="687" y="115" font-size="15" font-weight="600" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="end">Lab pays</text>
+<text x="734" y="115" font-size="15" font-weight="600" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">Lab receives</text>
+<line x1="712" y1="125" x2="712" y2="300" stroke="#476276" stroke-width="1.5"/>
+<text x="515" y="134" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">No rival</text>
+<rect x="712" y="143" width="52.031133000000004" height="18" fill="#00776f"/>
+<text x="771.031133" y="158" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">+0.163</text>
+<text x="515" y="198" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">One rival</text>
+<rect x="688.065749" y="207" width="23.934251" height="18" fill="#b54d23"/>
+<text x="681.065749" y="222" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="end">−0.075</text>
+<text x="515" y="262" font-size="16" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">Three rivals</text>
+<rect x="588.65546" y="271" width="123.34454" height="18" fill="#b54d23"/>
+<text x="581.65546" y="286" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="end">−0.387</text>
+<text x="514" y="325" font-size="16" font-weight="400" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">Full roadmap and four outside slots</text>
+<text x="514" y="349" font-size="16" font-weight="400" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">per year. Rights are included in each bid.</text>
+</svg>

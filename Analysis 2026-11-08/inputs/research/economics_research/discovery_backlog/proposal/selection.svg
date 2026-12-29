@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="388" viewBox="0 0 880 388" role="img" aria-label="The best option improves. The chosen option can get worse.">
+<rect width="880" height="388" fill="white"/>
+<text x="10" y="24" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">HISTORICAL REPLAY    /    56 THREE-WEEK CASES</text>
+<text x="10" y="60" font-size="25" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">The best option improves. The chosen option can get worse.</text>
+<line x1="74" y1="317" x2="710" y2="317" stroke="#d7e3e7" stroke-width="1"/>
+<text x="60" y="322" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">26%</text>
+<line x1="74" y1="251" x2="710" y2="251" stroke="#d7e3e7" stroke-width="1"/>
+<text x="60" y="256" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">28%</text>
+<line x1="74" y1="185" x2="710" y2="185" stroke="#d7e3e7" stroke-width="1"/>
+<text x="60" y="190" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">30%</text>
+<line x1="74" y1="119" x2="710" y2="119" stroke="#d7e3e7" stroke-width="1"/>
+<text x="60" y="124" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">32%</text>
+<text x="12" y="91" font-size="16" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">Mean error on the third week, lower is better</text>
+<line x1="75" y1="155.12456968999996" x2="198" y2="235.15200014" stroke="#476276" stroke-width="3.6" stroke-dasharray="7 5"/>
+<line x1="198" y1="235.15200014" x2="321" y2="271.12746460999995" stroke="#476276" stroke-width="3.6" stroke-dasharray="7 5"/>
+<line x1="321" y1="271.12746460999995" x2="444" y2="286.3192598" stroke="#476276" stroke-width="3.6" stroke-dasharray="7 5"/>
+<line x1="444" y1="286.3192598" x2="567" y2="289.98494039" stroke="#476276" stroke-width="3.6" stroke-dasharray="7 5"/>
+<line x1="567" y1="289.98494039" x2="690" y2="291.3353786" stroke="#476276" stroke-width="3.6" stroke-dasharray="7 5"/>
+<circle cx="75" cy="155.12456968999996" r="5.5" fill="#476276" stroke="white" stroke-width="1.4"/>
+<circle cx="198" cy="235.15200014" r="5.5" fill="#476276" stroke="white" stroke-width="1.4"/>
+<circle cx="321" cy="271.12746460999995" r="5.5" fill="#476276" stroke="white" stroke-width="1.4"/>
+<circle cx="444" cy="286.3192598" r="5.5" fill="#476276" stroke="white" stroke-width="1.4"/>
+<circle cx="567" cy="289.98494039" r="5.5" fill="#476276" stroke="white" stroke-width="1.4"/>
+<circle cx="690" cy="291.3353786" r="5.5" fill="#476276" stroke="white" stroke-width="1.4"/>
+<text x="720" y="288.3353786" font-size="17" font-weight="700" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">Hindsight</text>
+<text x="720" y="309.3353786" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">26.78%</text>
+<line x1="75" y1="155.12456968999996" x2="198" y2="184.57995158" stroke="#00776f" stroke-width="3.6"/>
+<line x1="198" y1="184.57995158" x2="321" y2="182.23681561999996" stroke="#00776f" stroke-width="3.6"/>
+<line x1="321" y1="182.23681561999996" x2="444" y2="184.14265537999995" stroke="#00776f" stroke-width="3.6"/>
+<line x1="444" y1="184.14265537999995" x2="567" y2="193.50464318000002" stroke="#00776f" stroke-width="3.6"/>
+<line x1="567" y1="193.50464318000002" x2="690" y2="190.95024386000006" stroke="#00776f" stroke-width="3.6"/>
+<circle cx="75" cy="155.12456968999996" r="5.5" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<circle cx="198" cy="184.57995158" r="5.5" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<circle cx="321" cy="182.23681561999996" r="5.5" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<circle cx="444" cy="184.14265537999995" r="5.5" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<circle cx="567" cy="193.50464318000002" r="5.5" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<circle cx="690" cy="190.95024386000006" r="5.5" fill="#00776f" stroke="white" stroke-width="1.4"/>
+<text x="720" y="187.95024386000006" font-size="17" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">Both weeks</text>
+<text x="720" y="208.95024386000006" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="start">29.82%</text>
+<line x1="75" y1="155.12456968999996" x2="198" y2="195.90348479000002" stroke="#b54d23" stroke-width="3.6"/>
+<line x1="198" y1="195.90348479000002" x2="321" y2="190.37346953" stroke="#b54d23" stroke-width="3.6"/>
+<line x1="321" y1="190.37346953" x2="444" y2="161.78196197000003" stroke="#b54d23" stroke-width="3.6"/>
+<line x1="444" y1="161.78196197000003" x2="567" y2="163.88682934999994" stroke="#b54d23" stroke-width="3.6"/>
+<line x1="567" y1="163.88682934999994" x2="690" y2="143.84844362000004" stroke="#b54d23" stroke-width="3.6"/>
+<circle cx="75" cy="155.12456968999996" r="5.5" fill="#b54d23" stroke="white" stroke-width="1.4"/>
+<circle cx="198" cy="195.90348479000002" r="5.5" fill="#b54d23" stroke="white" stroke-width="1.4"/>
+<circle cx="321" cy="190.37346953" r="5.5" fill="#b54d23" stroke="white" stroke-width="1.4"/>
+<circle cx="444" cy="161.78196197000003" r="5.5" fill="#b54d23" stroke="white" stroke-width="1.4"/>
+<circle cx="567" cy="163.88682934999994" r="5.5" fill="#b54d23" stroke="white" stroke-width="1.4"/>
+<circle cx="690" cy="143.84844362000004" r="5.5" fill="#b54d23" stroke="white" stroke-width="1.4"/>
+<text x="720" y="140.84844362000004" font-size="17" font-weight="700" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="start">Week B only</text>
+<text x="720" y="161.84844362000004" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="start">31.25%</text>
+<text x="75" y="343" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">1</text>
+<text x="198" y="343" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">2</text>
+<text x="321" y="343" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">3</text>
+<text x="444" y="343" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">4</text>
+<text x="567" y="343" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">5</text>
+<text x="690" y="343" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="middle">6</text>
+<text x="383" y="375" font-size="17" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="middle">Number of finalists after the first week</text>
+</svg>

@@ -1,0 +1,855 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The discovery backlog | Ten economics papers on AI, invention and growth</title><style>
+*{box-sizing:border-box}
+html{color:#172c43;font-family:'Segoe UI', sans-serif}
+body,h1,h2,h3,p,blockquote{margin:0}
+h1,h2{font-family:Georgia,serif;color:#0b2942;font-weight:normal;letter-spacing:-.026em;line-height:1.1}
+h1{font-size:3.12em;margin-bottom:.23em}
+h2{font-size:2.12em;margin-bottom:.48em}
+h3{color:#096b68;font-size:1.16em;margin:1.15em 0 .4em;line-height:1.25}
+p{margin-bottom:.75em}
+strong{color:#0d2941;font-weight:700}
+a{color:#006763;text-underline-offset:.15em;text-decoration-thickness:1px}
+blockquote{background:#e9f5f0;border-left:3pt solid #008577;padding:.86em 1.02em;margin:.9em 0;line-height:1.42}
+blockquote p{margin:0}
+table{width:100%;border-collapse:collapse;margin:1em 0 1.1em;font-size:.91em;line-height:1.36;font-variant-numeric:tabular-nums}
+tr{break-inside:avoid}
+th{background:#113852;color:white;font-weight:600}
+th,td{padding:.52em .75em;text-align:left;vertical-align:top}
+td{border-bottom:1px solid #d1e1e6}
+tr:nth-child(even) td{background:#f2f6f8}
+.s1 tbody tr:last-child td,.s15 table:first-of-type tbody tr:last-child td{background:#d9eee8}
+.s1 td:first-child{color:#137368;font-weight:bold}
+.s1 td:nth-child(2){width:38%;font-weight:600}
+.s1 td:nth-child(3){width:46%}
+.s1 td:last-child{font-size:1.08em}
+.s1 h1+p,.paper h2+p{color:#226761;font-weight:600}
+.paper h2+p strong{color:#226761}
+.kicker{text-transform:uppercase;font-weight:700;font-size:.75em;color:#09746a;letter-spacing:.15em;
+border-top:2px solid #0a6a64;padding-top:.62em;margin-bottom:1.4em}
+code{font-size:.95em}
+
+body{background:#f2f5f6;font:17px/1.6 'Segoe UI',sans-serif}
+nav{display:flex;position:sticky;top:0;background:#102e45;padding:.8rem max(.8rem,calc((100vw - 810px)/2));z-index:2;gap:1.2rem;font-size:.88em;align-items:center}
+nav a{color:#fff;text-decoration:none;white-space:nowrap}
+nav b{margin-right:auto;color:#9de5ce;letter-spacing:.1em;font-size:.8em}
+nav a:hover{text-decoration:underline}
+main{max-width:950px;margin:auto}
+section{background:white;padding:clamp(1.1rem,5vw,4.1rem);margin:1.4rem auto;box-shadow:0 .25rem 1.25rem #16354f0b;border-radius:6px}
+h2,h1,aside{scroll-margin-top:5rem}
+table{min-width:575px} .tablebox{overflow:auto}
+aside{background:#eff8f6;padding:1.35em;border:1px solid #cce0dd;border-radius:8px;margin-top:1.6em;font-size:.93em}
+aside h3{margin-top:0;color:#0c3744}
+button{background:white;color:#155357;border:1px solid #a8c7c3;font:600 .87em 'Segoe UI',sans-serif;padding:.52em .82em;border-radius:5px;cursor:pointer}
+button:hover,button:focus{background:#d9eee8}
+.buttons{display:flex;flex-wrap:wrap;gap:.42em;margin:1em 0}
+.inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:1.2em;margin:.9em 0}
+label{display:block;font-size:.9em;font-weight:600}output{float:right;color:#00665c;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;margin:1em 0 .2em;accent-color:#027569}
+.results{background:white;border-radius:6px;padding:1em;margin-top:.7em;font-variant-numeric:tabular-nums}
+.results strong{font:normal 1.8em Georgia,serif;display:block}
+.results p{margin:0}
+.metric{display:grid;grid-template-columns:1fr 1fr;gap:.8em;margin-bottom:1em;font-size:.9em}
+.ranked{display:grid;grid-template-columns:minmax(12em,2fr) 1fr 3em;align-items:center;gap:.6em;font-size:.92em;padding:.35em 0}
+.ranked b{text-align:right;color:#11364e}
+.track{display:flex;height:.7em;background:#e9f0f3;border-radius:4px;overflow:hidden}
+.track i{display:block} .track i:nth-child(1),.c1{background:#117f76}
+.track i:nth-child(2),.c2{background:#193f63}
+.track i:nth-child(3),.c3{background:#d99b45}
+.key{font-size:.85em}.key span{display:inline-block;width:.9em;height:.9em;border-radius:2px;margin:0 .3em 0 .6em}
+.key span:first-child{margin-left:0}
+small{display:block;margin-top:1em;line-height:1.4;color:#49616b}
+figcaption{font-size:.87em;margin-top:.4em}
+figure{margin:.85em 0 .3em}svg{width:100%;max-height:220px}
+@media(max-width:700px){
+ body{font-size:16px}section{margin:.5em 0}
+ h1{font-size:2.25em}h2{font-size:1.7em}nav{gap:.8rem;font-size:.83em;justify-content:space-between}nav b{display:none}
+ .ranked{grid-template-columns:1fr 3em;gap:.2em}.track{grid-row:2;grid-column:1/3}
+ .metric{display:block}.metric div+div{margin-top:.85em}aside{padding:1em}.results{padding:.8em}
+}
+@media print{body{font-size:11pt;background:white}nav,aside{display:none}section{break-before:page;box-shadow:none;padding:0}}
+</style></head><body><nav><b>EVENT HORIZON FUND</b><a href="#the-discovery-backlog">Top ten</a><a href="#queue">Backlog</a><a href="#chooser">Rerank</a><a href="#a-dissertation-that-can-start-now">Plan</a><a href="Discovery_backlog.pdf">PDF</a></nav><main><section class="s1"><div class="kicker">Research agenda</div><h1 id="the-discovery-backlog">The discovery backlog</h1>
+<p><strong>Ten economics papers on AI, invention and growth</strong>  ·  Event Horizon Fund  ·  28 December 2026</p>
+<blockquote>
+<p><strong>I would write paper 1.</strong> Give a research team enough AI to generate five times as many promising ideas. Should its next dollar buy another idea, a better way to pick winners, or another test? The most revealing evidence comes from independently checking the ideas it set aside.</p>
+</blockquote>
+<p>For a PhD student, this has an unusual combination of advantages. It tackles the economics of a possible post-ASI world, has a measurable outcome today and can produce a dataset other researchers will want to use. A finding that the backlog contains almost nothing valuable would matter too.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Rank</th>
+<th>Proposed paper</th>
+<th>What a reader would learn</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td><a href="#1-the-discovery-backlog">The Discovery Backlog</a></td>
+<td>What valuable ideas get left behind?</td>
+<td style="text-align: right;"><strong>19</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td><a href="#2-the-cost-of-getting-the-job-done">The Cost of Getting the Job Done</a></td>
+<td>How fast is reliable work getting cheaper?</td>
+<td style="text-align: right;"><strong>17</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td><a href="#3-who-trains-the-next-expert">Who Trains the Next Expert?</a></td>
+<td>Does delegation weaken future judgment?</td>
+<td style="text-align: right;"><strong>13</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td><a href="#4-who-pays-for-compute-that-never-arrives">Who Pays for Compute That Never Arrives?</a></td>
+<td>Who bears the cost of unused grid upgrades?</td>
+<td style="text-align: right;"><strong>11</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td><a href="#5-what-does-an-aeci-point-buy">What Does an AECI Point Buy?</a></td>
+<td>Can a score predict useful work out of sample?</td>
+<td style="text-align: right;"><strong>10</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td><a href="#6-does-ai-research-compound">Does AI Research Compound?</a></td>
+<td>Does today's work accelerate the next team?</td>
+<td style="text-align: right;"><strong>9</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td><a href="#7-after-the-idea-boom">After the Idea Boom</a></td>
+<td>When would discoveries raise productivity?</td>
+<td style="text-align: right;"><strong>8</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td><a href="#8-the-cost-of-thinking-alike">The Cost of Thinking Alike</a></td>
+<td>Are independent teams making the same bets?</td>
+<td style="text-align: right;"><strong>6</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td><a href="#9-when-cheaper-ai-uses-more-compute">When Cheaper AI Uses More Compute</a></td>
+<td>Does efficiency increase total energy use?</td>
+<td style="text-align: right;"><strong>4</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td><a href="#10-who-gets-to-build-the-discovery">Who Gets to Build the Discovery?</a></td>
+<td>Can access to a pilot line change a deal?</td>
+<td style="text-align: right;"><strong>3</strong></td>
+</tr>
+<tr>
+<td style="text-align: right;"></td>
+<td><strong>Total</strong></td>
+<td></td>
+<td style="text-align: right;"><strong>100</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>For citations alone, I would pick 2.</strong> A maintained cost series could become a standard input across labor economics, growth, industrial organization and AI evaluation. <strong>For a job talk, I would pick 1.</strong> It can identify a causal effect and change a real budget decision. Paper 5 offers the fastest start with these files.</p>
+<p>The points express my priorities for an economics PhD with modest research funding and no guaranteed lab access. Citation counts and job offers are inherently uncertain. See <a href="#how-the-100-points-work">how I ranked them</a> and <a href="#a-dissertation-that-can-start-now">a first-year plan</a>.</p>
+<p><a href="Discovery_backlog.pdf">PDF edition</a> · <a href="#queue">Try a scenario</a> · <a href="#chooser">Change weights</a> · <a href="ranking.csv">Ranking data</a></p></section><section class="s2"><div class="kicker">Field notes</div><h2 id="what-the-research-folder-can-establish">What the research folder can establish</h2>
+<p><strong>The archive has unusually good records of forecasts and assumptions. Its most valuable missing table would follow every proposed project through selection, testing and actual use.</strong> Building that table could be the PhD contribution.</p>
+<h3 id="three-different-clocks">Three different clocks</h3>
+<p><strong>Capability.</strong> AECI is Anthropic’s version of the Epoch Capabilities Index. <a href="https://www.anthropic.com/research/working-papers/2026-04">Jones and coauthors</a> use it to study how automating research might accelerate AI progress. The local <a href="../AECI_data_graph/AECI_history.csv">history</a> lists 21 models. Twenty use internal dates. The <a href="../AECI_data_graph/AECI_threshold_review.md">threshold review</a> explains why 250 cannot establish artificial superintelligence (ASI). The <a href="../AECI_data_graph/AECI_technology_benchmarks.csv">technology list</a> contains 50 subjective scores and eight open questions. None is an observed discovery date.</p>
+<p><strong>Access.</strong> A model can exist inside a lab weeks before an outside team can buy it. Record the first usable date, contract terms, tool access and actual adoption separately. The <a href="../AI_companies/data/README.md">lab tables</a> give activity snapshots and selected assignments. Of 162 task rows, 72 concern tokens and 90 concern counts. Combining the two into one productivity series would change units midstream.</p>
+<p><strong>Use.</strong> A verified method may sit for years before a second firm adopts it. Even the <a href="../datacenter_100GW/campuses/README.md">campus tracker</a> separates operating capacity from planned expansion. Record the first independent check, first use and repeat use at a different site.</p>
+<h3 id="where-the-economics-frontier-actually-is">Where the economics frontier actually is</h3>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Existing evidence</th>
+<th>What I would still want to know</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.nber.org/books-and-chapters/economics-transformative-ai/artificial-intelligence-research-and-development">AI in R&amp;D</a> models task shares, productivity and bottlenecks. <a href="https://arxiv.org/abs/2611.02265">The Verification Bottleneck</a> studies peer review in equilibrium.</td>
+<td>How many high-return projects would an independent audit find in a real queue?</td>
+</tr>
+<tr>
+<td><a href="https://www.nber.org/papers/w35275">Writing Code vs. Shipping Code</a> follows intermediate work through finished releases. <a href="https://institute.deepmind.com/essays/bending-the-curve-of-discovery-ai-in-science-today-and-tomorrow/">DeepMind’s science survey</a> reports downstream constraints.</td>
+<td>Would an extra testing budget improve the final choice enough to pay for itself?</td>
+</tr>
+<tr>
+<td><a href="https://www.nber.org/papers/w36045">Research on AlphaFold2</a> examines whether AI changes which scientific questions get studied.</td>
+<td>Did an idea disappear because it was weak, redundant, unfunded or waiting for a scarce test?</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A live example of the missing denominator.</strong> <a href="https://www.anthropic.com/conjectures">Anthropic reports</a> tens of thousands of candidate findings and a public catalog of several hundred. The grant ceiling of $100 million tells us neither how much was spent nor how many viable projects are waiting. Following the catalog alone misses everything filtered out before publication.</p>
+<p>These are targeted comparisons with close substitutes, including working papers, preprints and lab reports. The strongest opening I found is randomized capacity combined with a blind audit of discarded alternatives.</p></section><section class="s3"><div class="kicker">Scenario analysis</div><h2 id="how-many-years-of-discovery-could-pile-up">How many years of discovery could pile up?</h2>
+<p>The <a href="../post_asi/From_blueprint_to_production.md">blueprint note</a> assumes 500 distinct, funded, test-ready projects and 100 tests per year. Start empty. Each year, retire obsolete waiting projects, add arrivals and test up to capacity. Here every project uses one slot. For unequal projects, track remaining test hours. A second queue can form when verified discoveries wait for factories or customers.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Five years of inflow</th>
+<th style="text-align: right;">Arrivals / yr</th>
+<th style="text-align: right;">Tests / yr</th>
+<th style="text-align: right;">Waiting</th>
+<th style="text-align: right;">Years of work</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Designs accelerate</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">2,000</td>
+<td style="text-align: right;">20.00</td>
+</tr>
+<tr>
+<td>Testing capacity doubles</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">7.50</td>
+</tr>
+<tr>
+<td>Only 30% qualify after review</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">2.50</td>
+</tr>
+<tr>
+<td>Testing keeps pace from day one</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.00</td>
+</tr>
+<tr>
+<td>20% of old projects expire each year</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">1,345</td>
+<td style="text-align: right;">13.45</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What “20 years” means.</strong> Divide the remaining stock by current annual capacity. Clearing it in exactly that time requires arrivals and expiration to stop. With continued arrivals of 500, adding enough capacity to test 500 a year freezes the stock at 2,000. Expanding to 600 clears it in 20 years. At 100, the stock keeps growing. A shorter queue caused by obsolescence can mean lost opportunity.</p>
+<h3 id="a-new-calculation-using-the-aeci-paths">A new calculation using the AECI paths</h3>
+<p>Suppose, purely for illustration, that arrivals jump to 500 at score 220 and capacity rises from 100 to 600 at 300. With continuous flows and no expiration, the buildup equals <strong>400 × the gap in years</strong>. I subtracted the two crossing dates within each <a href="../AECI_data_graph/AECI_reconstructed_cases.csv">reconstructed case</a> before taking medians.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th style="text-align: right;">Cases</th>
+<th style="text-align: right;">Median gap</th>
+<th style="text-align: right;">Middle half</th>
+<th style="text-align: right;">Waiting at 300</th>
+<th style="text-align: right;">Years to clear at 600</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rising elasticity</td>
+<td style="text-align: right;">108</td>
+<td style="text-align: right;">6.9 mo</td>
+<td style="text-align: right;">3.8–10.4</td>
+<td style="text-align: right;">230</td>
+<td style="text-align: right;">2.30</td>
+</tr>
+<tr>
+<td>Constant elasticity</td>
+<td style="text-align: right;">108</td>
+<td style="text-align: right;">17.6 mo</td>
+<td style="text-align: right;">12.3–21.8</td>
+<td style="text-align: right;">586</td>
+<td style="text-align: right;">5.86</td>
+</tr>
+<tr>
+<td>Pooled</td>
+<td style="text-align: right;">216</td>
+<td style="text-align: right;">11.3 mo</td>
+<td style="text-align: right;">7.0–18.0</td>
+<td style="text-align: right;">376</td>
+<td style="text-align: right;">3.76</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The faster AI path gives a smaller backlog here</strong> because it also brings the assumed testing expansion forward. If building facilities takes five calendar years regardless of AI progress, both paths give 2,000 waiting. Moving the assumed start to 250 cuts the pooled median stock to 203. Which activities actually speed up is the question to estimate.</p>
+<p>The dates are scenario markers. The cases carry no probability interpretation. No evidence ties either score to either flow. <a href="timing.csv">Timing calculations</a> · <a href="backlog.csv">Annual stocks</a> · <a href="../AECI_data_graph/AECI_forecast_review.md">Original forecast review</a></p>
+<aside id="queue"><h3>What happens when testing catches up?</h3>
+<p>Try a median 220–300 interval or assume a fixed construction delay. Arrivals continue at the same rate. Each project needs one test and none expires.</p>
+<div class="buttons"><button data-months="6.9028">Rising · 6.9 mo</button><button data-months="17.5709">Constant · 17.6 mo</button><button data-months="11.2798">Pooled · 11.3 mo</button><button data-months="60">Five years</button><button id="restore">Reset all</button></div>
+<div class="inputs"><label>Expansion delay (months)<output id="delayOut" for="delay"></output><input type="range" id="delay" min="0" max="120" step="0.1" value="11.3"></label><label>Projects per year<output id="inflowOut" for="inflow"></output><input type="range" id="inflow" min="0" max="1000" step="25" value="500"></label><label>Initial tests per year<output id="earlyOut" for="early"></output><input type="range" id="early" min="0" max="1000" step="25" value="100"></label><label>Later tests per year<output id="lateOut" for="late"></output><input type="range" id="late" min="0" max="1500" step="25" value="600"></label></div>
+<div class="results" aria-live="polite">
+<div class="metric"><div>Waiting when capacity changes<strong id="stock"></strong></div>
+<div>Time to clear after expansion<strong id="drain"></strong></div></div>
+<p id="verdict"></p>
+<figure><svg id="curve" viewBox="0 0 560 165" role="img" aria-label="Projects waiting over time"></svg>
+<figcaption>Projects waiting from the start of the surge through ten years after capacity changes. The vertical line marks the change.</figcaption></figure>
+</div><small>Continuous flows, starting empty. The presets use unrounded median intervals from timing.csv, displayed to one decimal place. These are conditional scenarios.</small></aside>
+</section><section class="s4 paper"><div class="kicker">Paper 01   /   Innovation</div><h2 id="1-the-discovery-backlog">1. The Discovery Backlog</h2>
+<p><strong>19 points · Innovation economics · My choice for the job market</strong></p>
+<blockquote>
+<p><strong>Proposed question</strong> — When AI makes research proposals cheap, does an extra dollar spent testing them create more value than an extra dollar spent generating them?</p>
+</blockquote>
+<p>Imagine 50 proposed fixes to a firm's inventory forecasts. It can seriously test four. One of the remaining 46 would cut shortages by half. A study of funded projects alone could never tell you that. In another firm the other 46 might be minor variations on methods already rejected. The queues look identical. The returns to expanding capacity are completely different.</p>
+<h3 id="the-experiment-i-would-run">The experiment I would run</h3>
+<p>Use teams solving independent demand-forecasting problems. Start with historical data and a hidden future period. Give every team the same base resources. Randomly assign two equal-cost additions in a factorial design. Block by prior skill and problem difficulty.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Assigned budget</th>
+<th>Ordinary validation</th>
+<th>Extra validation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ordinary generation</td>
+<td>Base case</td>
+<td>More independent checks</td>
+</tr>
+<tr>
+<td>Extra AI generation</td>
+<td>More candidate methods</td>
+<td>Both additions</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Set the sequence before starting.</strong> First assign AI credits usable only for generating methods. Freeze the methods, duplicates and initial rankings. Then reveal the randomized validation allowance, such as extra analyst time to check performance on a second historical window. Each team chooses one method. Log a deadline and a fallback forecast for noncompletion. Keep audit staff and final outcomes hidden until every choice is locked.</p>
+<p><strong>Primary outcome.</strong> Score the chosen method on fresh data using a prespecified cost for stockouts and excess inventory. Report savings against a common baseline per assigned team, including failures. Use the same unit cost schedule across arms and subtract research costs separately. With synthetic prices, label the savings simulated.</p>
+<p><strong>Economic test.</strong> Compare the extra gain from testing in the high-generation arm with its gain in the ordinary arm. This difference of differences measures complementarity. Compare each arm’s net gain per dollar to recommend a budget. The interaction alone cannot tell a manager which expense pays more.</p>
+<p><strong>Why this could travel.</strong> Growth economists need a way to measure research productivity. Firms and grant agencies need to value a rejected alternative. A public dataset of candidate histories, choices, test costs and hidden outcomes could support both. <a href="https://www.nber.org/papers/w31409">Research on scientific risk taking</a> and <a href="https://arxiv.org/abs/2607.27553">AI idea generation</a> make the selection question especially important.</p></section><section class="s5"><div class="kicker">Paper 01   /   Pilot</div><h2 id="how-to-find-the-valuable-ideas-that-got-away">How to find the valuable ideas that got away</h2>
+<p><strong>Audit the entire candidate pool when scoring is cheap.</strong> Otherwise, draw a random sample of deferred projects within prespecified score bands. Save inclusion probabilities and pay for the audit outside each team's budget. Evaluate chosen and deferred candidates to the same standard. Hide treatment, author and initial rank from evaluators.</p>
+<p>Estimate how many distinct shelved candidates would beat the team's choice by a meaningful margin. Weight sampled wins by inverse selection probability. That estimates a count under the audit protocol. It cannot recover the very best missed idea from a sparse sample. For rare winners, report uncertainty and validate apparent gains on another holdout. Multiple good alternatives to the same decision cannot all be cashed in.</p>
+<p><strong>What is one more test worth?</strong> Suppose a test costs $5,000 and a win saves a net $100,000 over the current best option, excluding the test fee. With no other benefits or costs, break-even is a 5% chance of winning. The relevant chance belongs to the next candidate in line. A 20% success rate among the projects selected first could coexist with a 1% chance for that candidate.</p>
+<h3 id="i-tried-a-miniature-version-on-the-funds-forecasts">I tried a miniature version on the fund's forecasts</h3>
+<p>Each of three <a href="../AECI_data_graph/AECI_backtest.csv">historical cutoffs</a> has six forecast methods. Rank them by error at the next observation, admit either one or four for further review, and pick the finalist with the smallest error at the first observation at least 90 days out. Check that choice at 180 days or more. Lower absolute error wins.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>History available</th>
+<th>First / review / final days</th>
+<th style="text-align: right;">Shortlist of 1</th>
+<th style="text-align: right;">Shortlist of 4</th>
+<th style="text-align: right;">Best of six in hindsight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 observations</td>
+<td>31 / 128 / 195</td>
+<td style="text-align: right;">4.35</td>
+<td style="text-align: right;">4.35</td>
+<td style="text-align: right;">4.35</td>
+</tr>
+<tr>
+<td>9 observations</td>
+<td>36 / 97 / 197</td>
+<td style="text-align: right;">9.22</td>
+<td style="text-align: right;">3.86</td>
+<td style="text-align: right;">1.86</td>
+</tr>
+<tr>
+<td>10 observations</td>
+<td>61 / 100 / 219</td>
+<td style="text-align: right;">10.37</td>
+<td style="text-align: right;">10.37</td>
+<td style="text-align: right;">10.37</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the middle row, the eventual winner ranked fifth at day 36. Even reviewing all six at day 97 would have selected the pooled method over that winner. <strong>A bigger shortlist can help while the screening test itself remains poor.</strong> All of the gain comes from one row. These windows overlap, use a later data vintage and were explored after the fact. This is a demonstration, with no causal evidence about AI. <a href="screening.csv">Every shortlist size</a></p>
+<h3 id="what-would-change-my-recommendation">What would change my recommendation?</h3>
+<p>A nearly empty pool of valuable omissions plus tight bounds on gains from extra tests would favor better generation, or smaller budgets. Many omissions and no gain from extra tests would point toward poor selection. In that case, randomize the screening rule next. If a digital tournament cannot reproduce costly review, seek an engineering partner with an oversubscribed test facility before claiming anything about physical science.</p></section><section class="s6 paper"><div class="kicker">Paper 02   /   Measurement</div><h2 id="2-the-cost-of-getting-the-job-done">2. The Cost of Getting the Job Done</h2>
+<p><strong>17 points · Economic measurement and labor · Best citation prospect</strong></p>
+<p>A model provider halves the token price. Its new model thinks longer, makes a different mix of mistakes and requires a senior employee to sign off. Did the price of a finished task go down? A reliable, regularly updated answer could anchor many other papers.</p>
+<h3 id="build-a-price-series-for-a-fixed-service">Build a price series for a fixed service</h3>
+<p>Start with three families of paid work a small university team can verify independently. Reconcile a ledger, reproduce a statistical table and check a vendor’s invoice against a contract. Use synthetic or licensed records, rotating unseen variants and a fixed deadline. Define acceptable accuracy and a ceiling on serious errors before collecting results.</p>
+<p><strong>Unit cost</strong> equals total spending on attempts, tools, retries, paid review, corrections and human fallback divided by the number of jobs delivered to standard on time. Include spending on failed attempts. Report completion and error rates alongside cost. A workflow below the reliability floor is ineligible for the main comparison. Publish the failures and the all-human fallback price.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Worked example for 100 assignments</th>
+<th style="text-align: right;">First model</th>
+<th style="text-align: right;">Later model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Machine charges, including retries</td>
+<td style="text-align: right;">$200</td>
+<td style="text-align: right;">$100</td>
+</tr>
+<tr>
+<td>Review, correction and fallback</td>
+<td style="text-align: right;">$300</td>
+<td style="text-align: right;">$550</td>
+</tr>
+<tr>
+<td>Delivered to standard</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td>Cost per delivery</td>
+<td style="text-align: right;"><strong>$5.00</strong></td>
+<td style="text-align: right;"><strong>$6.50</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Machine charges halve and the service becomes 30% more expensive. This is illustrative. The <a href="../post_asi/compute/site_cases.csv">fund's site scenarios</a> make a related point. Raising assumed review from 20% to 50% takes infrastructure cost per net hour from $9.37 to $14.98. That calculation excludes the full payroll cost needed here.</p>
+<h3 id="how-it-improves-on-a-benchmark">How it improves on a benchmark</h3>
+<p><a href="https://arxiv.org/abs/2510.04374">GDPval</a> evaluates outputs on professional tasks. <a href="https://epoch.ai/publications/the-plunging-price-of-thought">Epoch</a> estimates falling prices at comparable capability. <a href="https://www.nber.org/papers/w34712">Gans</a> shows how average performance can misstate value in a specific workflow. Measure the procurement cost of meeting a service guarantee, with independent reviewers randomized across blinded outputs.</p>
+<p>Publish the cost of the same base-period quantities over time, with overlap tasks when forms rotate. Vary wages and task weights. If rankings reverse across reasonable baskets, release sector series. <strong>Career value</strong> comes from defensible measurement, a public data release and maintenance. A leaderboard alone would be a thin job talk.</p></section><section class="s7 paper"><div class="kicker">Paper 03   /   Labor</div><h2 id="3-who-trains-the-next-expert">3. Who Trains the Next Expert?</h2>
+<p><strong>13 points · Labor economics and education · Best alternative job talk</strong></p>
+<p>A junior analyst learns by doing work a senior analyst later checks. Once an agent can draft the analysis, a firm can save money by skipping that first step. Five years later, where will it find someone who can catch the agent’s most consequential mistake?</p>
+<h3 id="the-missing-price-of-delegation">The missing price of delegation</h3>
+<p><a href="https://www.anthropic.com/research/AI-assistance-coding-skills">Anthropic’s coding study</a> examined mastery minutes after practice. <a href="https://www.iza.org/publications/dp/18999/task-expansion-with-generative-ai-experimental-evidence-on-middle-skilled-early-career-workers">An apprenticeship field experiment</a> studies which tasks trainees can perform with AI. The open question I would pursue is <strong>how much a firm has to spend today to produce a competent independent reviewer later</strong>.</p>
+<p>Recruit paid research assistants or business analytics trainees. Randomize teams to three equal-time training protocols over six weeks. Block by a baseline skills test and give everyone the same feedback budget.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Practice regime</th>
+<th>Training assignment</th>
+<th>Economic purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Independent</td>
+<td>Draft an analysis, then receive feedback</td>
+<td>Cost and skill baseline</td>
+</tr>
+<tr>
+<td>Delegation</td>
+<td>Start from an AI draft, then correct it</td>
+<td>Current output gains</td>
+</tr>
+<tr>
+<td>Protected practice</td>
+<td>Commit a prediction and reasoning before seeing the draft</td>
+<td>Estimate the cost of preserving judgment</td>
+</tr>
+</tbody>
+</table></div>
+<p>Measure training output, supervisor minutes and corrections. Six and twelve weeks later, test everyone on unfamiliar reports from another team. Include correct reports and realistic errors such as a changed denominator or a misleading sample. Score the cost of missed errors <strong>and</strong> false alarms. Hold tool access fixed within each follow-up test, including one unaided assessment.</p>
+<h3 id="what-would-make-this-a-labor-paper">What would make this a labor paper?</h3>
+<p>Translate the experiment into the number of paid practice hours per trainee reaching a prespecified reviewer standard. Estimate assignment effects, account for team clustering, pay for follow-up and bound what missing trainees could change. Promotions and wages require a longer employment panel.</p>
+<p>The <a href="../AI_companies/Agent_projects.md">lab activity data</a> help design the work sample. They do not show skill loss. If protected practice delivers the same delayed performance at lower cost, firms have a concrete training policy. If full delegation performs equally well with tight uncertainty, the feared apprenticeship loss is smaller in this setting. This is a strong labor, education and people-analytics signal.</p></section><section class="s8 paper"><div class="kicker">Paper 04   /   Energy</div><h2 id="4-who-pays-for-compute-that-never-arrives">4. Who Pays for Compute That Never Arrives?</h2>
+<p><strong>11 points · Energy and public economics · Best regulatory and policy option</strong></p>
+<p>A utility builds a substation for a promised customer. The customer delays opening, draws half its contracted load or abandons the site. The incidence of that missing demand depends on the tariff, collateral and the ability to reuse the equipment.</p>
+<h3 id="why-a-fresh-paper-could-matter">Why a fresh paper could matter</h3>
+<p>An <a href="https://ceepr.mit.edu/workingpaper/who-pays-for-growth-evidence-from-datacenters-and-the-grid/">MIT CEEPR working paper</a> finds higher retail rates following entry. <a href="https://arxiv.org/abs/2606.19777">A separate instrumental-variables study</a> estimates a modest average decline over a different sample and design. Both signs are economically plausible. Extra sales can spread fixed costs. A load that fails to materialize can leave costs behind.</p>
+<p>The <a href="../datacenter_100GW/campuses/campuses.csv">campus file</a> gives 79 US leads, including 18 awaiting first capacity. It records about 13.55 GW of online US IT capacity and 21.47 GW of scheduled additions. The global <a href="../datacenter_100GW/campuses/phases.csv">phase file</a> mixes 519 historical estimates and 106 projections. <strong>None of those quantities establishes contracted utility demand or an unpaid bill.</strong> Freeze the announced schedule now. A tracker that overwrites prior dates will hide the very delays this paper needs.</p>
+<h3 id="follow-the-dollars-through-one-rate-case">Follow the dollars through one rate case</h3>
+<p>Build a dated panel of electric service agreements, committed upgrades, actual draw, minimum payments, cancellations, reuse and commission cost recovery. Start with <a href="https://www.aepohio.com/company/about/rates/data-center-tariff/">AEP Ohio’s tariff process</a>. Match each facility to its actual utility. Use <a href="https://www.eia.gov/electricity/data/eia861/index.php">EIA-861</a> and <a href="https://www.eia.gov/electricity/data/eia861m/">monthly data</a> as utility-level cross-checks. Audit household tariffs at fixed consumption.</p>
+<p><strong>First result.</strong> For each delayed project, compute the present value of dedicated costs net of contributions, enforceable payments and reuse. Trace the fraction the regulator actually assigns to other customers. Treat unrecovered developer or shareholder losses separately. Report bounds when terms are confidential.</p>
+<p><strong>Causal extension.</strong> If a binding eligibility date creates comparable projects on both sides, test for strategic filing, other tariff changes and pre-existing trends. Examine neighboring systems exposed to shared transmission costs. A date chosen by developers may defeat that design. Then publish the accounting bounds and leave the tariff effect open.</p>
+<p>A positive net exposure despite strong guarantees would be especially informative. The paper ranks fourth because new rules need time to generate observed losses. Its painstaking institutional work would be valuable to regulators and energy economists.</p></section><section class="s9 paper"><div class="kicker">Paper 05   /   Forecasts</div><h2 id="5-what-does-an-aeci-point-buy">5. What Does an AECI Point Buy?</h2>
+<p><strong>10 points · Forecasting and economic measurement · Fastest start with this archive</strong></p>
+<blockquote>
+<p>The most useful AECI paper would publish a forecast before the next model is available and say how much better it expects that model to perform on work nobody has shown it.</p>
+</blockquote>
+<p>The archive’s <a href="../AECI_data_graph/AECI_crossings.csv">four curves</a> put score 300 anywhere from January 2028 to June 2030. Even a perfect prediction of the score leaves open whether a firm will save time. <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Anthropic</a> discusses measurement limitations, and <a href="https://epoch.ai/publications/what-do-economic-value-benchmarks-tell-us">Epoch’s benchmark review</a> asks what real-work scores convey.</p>
+<h3 id="first-audit-the-apparent-sample-size">First, audit the apparent sample size</h3>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th><a href="../AECI_data_graph/AECI_backtest.csv">Backtest</a></th>
+<th style="text-align: right;">Forecast rows</th>
+<th style="text-align: right;">Distinct target dates</th>
+<th style="text-align: right;">Actual lead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Next observation</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">3–61 days</td>
+</tr>
+<tr>
+<td>At least 90 days</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">91–128 days</td>
+</tr>
+<tr>
+<td>At least 180 days</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">195–219 days</td>
+</tr>
+</tbody>
+</table></div>
+<p>At 90 days, some predictions are scored against the same realization. Even distinct dates share training histories. The archive uses a later index vintage. A large panel of tasks cannot manufacture independent model releases.</p>
+<h3 id="make-providers-compete-against-a-calendar">Make providers compete against a calendar</h3>
+<p>For each newly accessible model, timestamp the first public score, release, price and available tools. Freeze unseen assignments across several occupations. Fix the per-task budget and predict the fraction passing blind review by the deadline. Use a model’s <strong>then-available</strong> score only. Record missing or revised scores as such.</p>
+<p>Compare a calendar trend, the last model’s success rate, a score-only prediction and one using task-specific results. Separate the error in predicting a future score from the error in translating a known score into work. Score probabilities by mean squared prediction error, rotating whole releases out in time order. Check held-out occupations, sustained performance and uncertainty across releases.</p>
+<p><strong>A publishable failure</strong> would show that the index adds little beyond date and price, or only predicts specific tasks. If almost no new releases have comparable public AECI, broaden the study to separately reported indices with their own scales and preserve the original AECI test. A data archive with timestamped misses could outlive the index itself. The economic signal is weaker if the paper stops at curve fitting.</p></section><section class="s10 paper"><div class="kicker">Paper 06   /   Productivity</div><h2 id="6-does-ai-research-compound">6. Does AI Research Compound?</h2>
+<p><strong>9 points · Research productivity and growth · Highest upside with a lab partner</strong></p>
+<p>A research agent might finish twice as many experiments this month. It might instead discover a way to halve the cost of every experiment next month. A growth model treats these gains very differently. This paper would separate them.</p>
+<h3 id="the-open-parameter-is-a-spillover-across-rounds">The open parameter is a spillover across rounds</h3>
+<p><a href="https://www.anthropic.com/research/working-papers/2026-04">Jones and coauthors</a> connect research inputs to capability growth. <a href="https://arxiv.org/abs/2609.15802">The economics of recursive self-improvement</a> traces feedback through elasticities. <a href="https://www.anthropic.com/institute/scaling-agents">Anthropic's team experiments</a> examine how much sooner larger groups of agents reach a given result. Estimate how much of a first team's gain survives transfer to a second, independent team.</p>
+<p>Use a university computing cluster and a fixed set of numerical forecasting or data-processing tasks. Randomly assign teams extra AI assistance or ordinary tools. Require each team to leave a reproducible package, including abandoned attempts and execution costs. Archive empty packages as outcomes too.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Randomization</th>
+<th>Key measure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Added AI assistance</td>
+<td>Cost and time to hit a held-out accuracy target</td>
+</tr>
+<tr>
+<td>2</td>
+<td>No package, ordinary-team package or AI-team package</td>
+<td>Cost to reach the same standard on a new problem</td>
+</tr>
+<tr>
+<td>Transfer check</td>
+<td>New team and unfamiliar data family</td>
+<td>Whether time savings survive another setting</td>
+</tr>
+</tbody>
+</table></div>
+<p>Match packages to downstream teams by lottery within task family, including failed efforts. Give recipients identical time and computing budgets and mask provenance. Estimate success by the deadline and capped spending. Excluding failures would reward methods that occasionally work cheaply. Compare receiving an AI-assisted package with an ordinary one to isolate the added value of upstream assistance.</p>
+<h3 id="what-would-settle-the-narrower-question">What would settle the narrower question?</h3>
+<p>A large first-round gain that disappears on transfer supports faster one-off execution. Persistent spillovers after paying for documentation and review support compounding. The strongest version repeats the transfer for several rounds.</p>
+<p>The <a href="../datacenter_100GW/training/evidence/paired_models.csv">fund's matched model data</a> give six score–compute pairs, only two with peak power. That is too little to estimate a feedback elasticity. A controlled transfer effect is publishable in its own right. Inferring an economy-wide acceleration would require evidence on adoption, replication and how gains evolve as methods accumulate.</p></section><section class="s11 paper"><div class="kicker">Paper 07   /   Growth</div><h2 id="7-after-the-idea-boom">7. After the Idea Boom</h2>
+<p><strong>8 points · Macroeconomics and growth · The most ambitious post-ASI paper</strong></p>
+<p>Imagine two economies with the same burst of ideas and similar growth five years later. One has a warehouse of excellent inventions waiting for tests. The other has already discarded almost all its new designs. Only the first has a strong case for a crash program to build testing facilities. How could a policymaker tell them apart?</p>
+<h3 id="build-a-model-in-which-ideas-can-go-stale">Build a model in which ideas can go stale</h3>
+<p>Track three stocks by the year projects enter. Each year, researchers decide what to propose, a testing sector decides what to validate, and producers decide what to install. Investment expands testing capacity after a delay. Let expected value decline with age, duplication and rival entry. Allow successful inventions to improve the testing technology itself.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Stock</th>
+<th>Evidence that identifies the transition</th>
+<th>Most important rival explanation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Test-ready proposals</td>
+<td>Dated entry, withdrawals, wait time, audit yield by age</td>
+<td>Duplicate or deteriorating ideas</td>
+</tr>
+<tr>
+<td>Validated designs</td>
+<td>Independent pass, time to first paid installation</td>
+<td>Low demand or financing constraints</td>
+</tr>
+<tr>
+<td>Productive installations</td>
+<td>Second user, operating costs, realized output</td>
+<td>Learning, maintenance or local subsidies</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://www.nber.org/papers/w23782">Idea productivity</a>, <a href="https://www.nber.org/papers/w35155">innovation networks</a>, <a href="https://www.nber.org/papers/w36050">weak links</a> and <a href="https://www.nber.org/papers/w12314">diffusion lags</a> are established areas. Make the new contribution a test of whether vintage-specific decay and observed capacity investment improve predictions of adoption after a surge in ideas.</p>
+<h3 id="make-the-model-risk-being-wrong">Make the model risk being wrong</h3>
+<p>Begin with one class of industrial automation projects. Obtain dated intake, acceptance tests and installations from an integrator. Use early cohorts to estimate waiting, exit and adoption. Predict a later cohort’s repeat installations before fitting it. Compare a model with no queues and one with fixed capacity. Treat unavailable projects as censored where appropriate. Explicit cancellations are exits.</p>
+<p>Use <a href="../post_asi/delivery_scenarios.csv">the delivery scenarios</a> as a check. A tenfold speedup in design, where design takes 20% of a year, still leaves 9.84 months. Doubling the speed of the rest cuts that to 5.04. Many teams working in parallel can raise throughput even when an individual project takes months.</p>
+<p><strong>Why seventh?</strong> It could become the dissertation’s big synthesis. Without measured waiting times, abandonment and new capacity, very different growth paths can fit the same observations. Report ranges for output and the value of faster testing, conditional on those inputs.</p></section><section class="s12 paper"><div class="kicker">Paper 08   /   Organizations</div><h2 id="8-the-cost-of-thinking-alike">8. The Cost of Thinking Alike</h2>
+<p><strong>6 points · Economics of science and organizations · Best small-team experiment</strong></p>
+<p>A lab director can fund ten teams using the strongest model or spread them across models and independent human starts. The weaker individual researcher can be worth hiring if that person succeeds in cases where everyone else fails.</p>
+<h3 id="price-the-value-of-an-independent-attempt">Price the value of an independent attempt</h3>
+<p><a href="https://doi.org/10.1126/sciadv.adn5290">Research on creative writing</a> studies individual creativity and collective diversity. <a href="https://arxiv.org/abs/2606.11456">A many-analyst study</a> investigates whether coding agents make empirical methods converge. The question for a research manager is what an extra independent approach buys at a fixed budget.</p>
+<p>Create portfolios of teams tackling the same forecasting or statistical inference problem. Randomize portfolios to one shared model, a mix of model families, or independent human plans followed by the same model. Rotate providers across the shared-model arms so differences in average model quality can be measured. Equalize total spending and information. Keep teams separate until submission.</p>
+<p><strong>Primary outcome.</strong> Score the method the portfolio actually selects using an identical review procedure. Test it on unseen outcomes. Also publish the best available performance in each portfolio. The gap between these two measures tells a director whether the missing input is variety or selection skill.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>If each of five teams succeeds 20% of the time</th>
+<th style="text-align: right;">Chance at least one succeeds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Perfectly shared success and failure</td>
+<td style="text-align: right;">20.0%</td>
+</tr>
+<tr>
+<td>Independent outcomes</td>
+<td style="text-align: right;">67.2%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The independence calculation is one minus 0.8 to the fifth power. Both rows have one expected success. Neither assumption describes a measured team. A selector can still miss the winner.</p>
+<h3 id="stress-tests-and-payoff">Stress tests and payoff</h3>
+<p>Use multiple problems with known outcomes. Measure joint failures within problems so that a few universally hard cases do not masquerade as shared reasoning. Remove near-duplicates, adjust for common training examples and compare equal-time with equal-cost portfolios. Infer uncertainty at the randomized portfolio level, allowing for repeated problems.</p>
+<p>The <a href="../AI_companies/data/agent_projects.csv">16 agent assignments</a> are a menu of settings. They contain no independent attempt histories. This could make a good experimental economics paper if diversity changes realized returns. A finding about different wording alone is unlikely to be durable.</p></section><section class="s13 paper"><div class="kicker">Paper 09   /   Demand</div><h2 id="9-when-cheaper-ai-uses-more-compute">9. When Cheaper AI Uses More Compute</h2>
+<p><strong>4 points · Industrial organization and energy · Strongest with a platform partner</strong></p>
+<p>A firm doubles the number of jobs it can complete per unit of computing. Engineers then decide to try more things. How much of the initial saving survives after users change the scale and type of work?</p>
+<h3 id="separate-price-efficiency-and-total-demand">Separate price, efficiency and total demand</h3>
+<p><a href="https://www.nber.org/papers/w34608">Demirer and coauthors</a> already study API prices, switching and short-run demand using two platforms. The <a href="../post_asi/inference_scenarios.csv">fund’s inference scenarios</a> convert completed jobs into equipment needs. The open measurement problem is to connect a change in efficiency to spending and metered resource use for complete customer workflows.</p>
+<p><strong>A useful identity.</strong> With consistent units, total energy equals completed jobs multiplied by energy per completion, including the energy spent on failures. If energy per completion halves, a 50% increase in volume leaves total use 25% lower. Tripling volume raises total use 50%. A token price cut tells us neither quantity.</p>
+<h3 id="a-field-experiment-that-separates-the-channels">A field experiment that separates the channels</h3>
+<p>Within a consenting platform or campus computing service, randomize eligible accounts to different marginal prices and, independently, a more efficient execution option. Verify comparable quality, latency and availability on a fixed basket first. Separate the customer’s bill from the actual resource cost. Fix or record usage caps and examine whether the experiment changes queue times for other customers.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Log per randomized account and week</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Existing jobs</td>
+<td>Comparable deliverables, retries, delay and paid review</td>
+</tr>
+<tr>
+<td>New demand</td>
+<td>New workflows, active days and previously inactive accounts</td>
+</tr>
+<tr>
+<td>Substitution</td>
+<td>Other providers, self-hosted runs and moves across time</td>
+</tr>
+<tr>
+<td>Physical input</td>
+<td>Accelerator time and metered energy with stated boundaries</td>
+</tr>
+</tbody>
+</table></div>
+<p>Follow usage beyond the promotion. Include zero-use accounts and compare totals by assignment. A discount may simply shift traffic between providers or weeks. Without external spend records, report a platform response. Without meters, report computing time and avoid a claim about electricity.</p>
+<p><strong>What would move it up the ranking?</strong> An agreement covering account histories, independent efficiency changes and facility measurement. Few students will have all three. With only public list prices and token totals, the best version of this project is out of reach.</p></section><section class="s14 paper"><div class="kicker">Paper 10   /   Licensing</div><h2 id="10-who-gets-to-build-the-discovery">10. Who Gets to Build the Discovery?</h2>
+<p><strong>3 points · Industrial organization and innovation · A high-value option if data open up</strong></p>
+<p>A patent owner can license a design to the highest cash bidder or to a manufacturer with a pilot line available next month. If competitors can rediscover the idea soon, speed may be the most valuable term in the deal. What is early access worth?</p>
+<h3 id="put-the-contract-and-the-factory-in-one-dataset">Put the contract and the factory in one dataset</h3>
+<p>The fund’s <a href="../post_asi/Who_gets_to_build.md">commercialization note</a> offers a useful set of routes from idea to production. <a href="https://www.nber.org/papers/w7851">Gans, Hsu and Stern</a> studied cooperation with incumbents, and <a href="https://www.nber.org/papers/w13234">work on patent delays</a> examines the timing of licensing. The proposal here is to estimate whether scarce implementation capacity changes who wins a deal and how fast a product arrives.</p>
+<p>Start with one university technology transfer office or manufacturing consortium. Seek a complete cohort of eligible disclosures, including abandoned inventions and negotiations without a deal. Link competing offers to the dates when pilot capacity was actually available.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Variables that matter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Disclosure</td>
+<td>Technology class, maturity, AI use recorded at entry, other known teams</td>
+</tr>
+<tr>
+<td>Offer</td>
+<td>Upfront payment, royalties, exclusivity, capacity commitment, delivery date</td>
+</tr>
+<tr>
+<td>Implementation</td>
+<td>Test booking, verified run, first customer, repeat order, lapse</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-hard-part-is-selection-into-early-access">The hard part is selection into early access</h3>
+<p>Fast builders may receive the best inventions. Look first for an existing lottery for scarce pilot slots, or offer additional slots by lottery among equally eligible applicants with the partner’s agreement. Estimate how winning access changes the chance of a signed deal and first paid production by a fixed horizon. Include projects with no buyer. Check whether winners displace other projects.</p>
+<p>An offer lottery identifies the effect of access. Estimating willingness to pay also needs competing bids or defensible price variation. Pre-existing AI use is a source of heterogeneity. A causal statement about AI use requires its own design.</p>
+<p><strong>Why last?</strong> Public deal announcements omit most failed negotiations. Without the denominator and credible variation, a striking case study would have limited force in an economics interview. With complete rival bids and slot allocation records, I would move it into the top tier. Its strength is the connection between bargaining, investment and diffusion.</p></section><section class="s15"><div class="kicker">Priority weights</div><h2 id="how-the-100-points-work">How the 100 points work</h2>
+<p>I allocated three budgets across the ten proposals. They reflect my judgment about a student aiming for a research career in economics, with an interest in industry and policy jobs. A one-point gap is a close call. The points are priorities, with no conversion to expected citations, acceptance odds or salary.</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th style="text-align: right;">Reach</th>
+<th style="text-align: right;">Hiring</th>
+<th style="text-align: right;">Feasibility</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · Discovery backlog</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>19</strong></td>
+</tr>
+<tr>
+<td>2 · Cost of a finished job</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>17</strong></td>
+</tr>
+<tr>
+<td>3 · Training the next expert</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>13</strong></td>
+</tr>
+<tr>
+<td>4 · Unused grid upgrades</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>11</strong></td>
+</tr>
+<tr>
+<td>5 · AECI and economic work</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>10</strong></td>
+</tr>
+<tr>
+<td>6 · Research compounding</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><strong>9</strong></td>
+</tr>
+<tr>
+<td>7 · Growth after the idea boom</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>8</strong></td>
+</tr>
+<tr>
+<td>8 · Independent approaches</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>6</strong></td>
+</tr>
+<tr>
+<td>9 · Compute demand</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><strong>4</strong></td>
+</tr>
+<tr>
+<td>10 · Rights to build</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><strong>3</strong></td>
+</tr>
+<tr>
+<td><strong>Budget</strong></td>
+<td style="text-align: right;"><strong>45</strong></td>
+<td style="text-align: right;"><strong>35</strong></td>
+<td style="text-align: right;"><strong>20</strong></td>
+<td style="text-align: right;"><strong>100</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Reach</strong> rewards a question several fields care about, a reusable measure and a result others will need to cite even if AI progresses more slowly. <strong>Hiring</strong> rewards a clear contribution the student can own, credible identification, economic reasoning and an informative null. <strong>Feasibility</strong> rewards a quick first result, affordable data and an independent fallback. A complete dissertation need not pursue all three goals in equal measure.</p>
+<h3 id="what-if-the-priority-changes">What if the priority changes?</h3>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>Emphasis</th>
+<th>Reach / hiring / feasibility</th>
+<th>Top three papers, in order</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Balanced</td>
+<td>45 / 35 / 20</td>
+<td>1, 2, 3</td>
+</tr>
+<tr>
+<td>Citation potential</td>
+<td>75 / 15 / 10</td>
+<td>2, 1, 3</td>
+</tr>
+<tr>
+<td>Job-market signal</td>
+<td>20 / 65 / 15</td>
+<td>1, 3, 2</td>
+</tr>
+<tr>
+<td>Fastest credible start</td>
+<td>15 / 15 / 70</td>
+<td>5, 2, 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each proposal keeps its share of each column when column budgets change. For example, paper 1 gets 9/45 of any new reach budget. <a href="priorities.csv">All scores</a> · <a href="ranking.csv">Editable inputs</a></p>
+<p><strong>The biggest swing factor is data access.</strong> A utility regulator could reasonably start with 4. A frontier lab able to randomize resources across teams could start with 6. A student with no partner should start recording releases for 5 immediately, even while testing 1.</p>
+<aside id="chooser"><h3>Change the hiring and citation priorities</h3>
+<p>Choose a starting point or set your own relative weights. The bars show how each paper earns its points. The original ranking above stays fixed.</p>
+<div class="buttons"><button data-w="45,35,20">Balanced</button><button data-w="75,15,10">Citations</button>
+<button data-w="20,65,15">Hiring</button><button data-w="15,15,70">Fast start</button></div>
+<div class="inputs"><label>Citation reach<output id="reachOut" for="reach"></output><input type="range" id="reach" min="0" max="100" step="1" value="45"></label><label>Hiring signal<output id="jobOut" for="job"></output><input type="range" id="job" min="0" max="100" step="1" value="35"></label><label>Feasibility<output id="readyOut" for="ready"></output><input type="range" id="ready" min="0" max="100" step="1" value="20"></label></div>
+<div class="key"><span class="c1"></span>Reach <span class="c2"></span>Hiring <span class="c3"></span>Feasibility</div>
+<div class="results" id="order" aria-live="polite"></div>
+<small>Weights are rescaled to 100. Each paper retains its share within each category. Scores are rounded for display. Ties follow the original order.</small></aside>
+</section><section class="s16"><div class="kicker">Research plan</div><h2 id="a-dissertation-that-can-start-now">A dissertation that can start now</h2>
+<p><strong>Start paper 5 as a short measurement project, make 1 the main job-market paper and earn the right to write 7 with real data.</strong> Together they ask what the technology can do, which discoveries survive selection and how much faster the economy can use them. If aiming for a measurement job, put sustained effort into 2 instead of running two data projects.</p>
+<h3 id="the-first-90-days">The first 90 days</h3>
+<p><strong>Days 1–14.</strong> Reproduce the <a href="screening.csv">screening example</a>. Create a timestamped ledger of forecasts, first accessible models, prices and outcomes. Draft a one-page protocol specifying the economic cost function, meaningful improvement, review budget, deadline and primary comparison. Start the institutional review process for work with participants.</p>
+<p><strong>Days 15–45.</strong> Rehearse the selection and scoring process on <a href="https://github.com/Mcompetitions/M4-methods">public M4 forecasting materials</a>. Use genuinely unseen outcomes or newly generated environments for inference because public answers may have entered model training. Log one row for every eligible proposal, including failures. Keep model, team, project, round and audit IDs separate.</p>
+<p><strong>Days 46–90.</strong> Once cleared, pilot the process with paid teams. Verify that extra credits change the number of distinct candidates and that reviewers face a binding constraint. Check whether lost records, leakage or trivial scoring defeat the design. Quote a cost per independent team and preregister the minimum economically relevant effect before the main study.</p>
+<h3 id="the-risk-that-could-sink-the-best-paper">The risk that could sink the best paper</h3>
+<p>Interactions need substantial power. For N independent teams in four equal cells with equal outcome variance, the standard error of the interaction in standard deviations is <strong>4 / √N</strong>. At 5% two-sided size and 80% power, a rough detectable effect is <strong>11.2 / √N</strong>. With 400 teams that comes to 0.56 standard deviations. Simulate power from pilot variance, attrition and task correlations before treating repeated tasks as additional evidence.</p>
+<p><strong>If the factorial experiment is too expensive</strong>, keep generation fixed and randomize extra validation alone. That estimates the return to testing at a given volume. It leaves open whether AI caused congestion. Release the selection protocol, outcome definitions, permitted data and failed predictions alongside the paper.</p>
+<h3 id="reproduce-this-note">Reproduce this note</h3>
+<p>Run <code>python analyze.py</code> from this folder for the CSV calculations and source counts. Run <code>python publish.py</code> with Markdown and WeasyPrint for the offline editions. The local evidence is a December 2026 snapshot. The rankings, study designs and scenarios are proposals. No prospective study has run.</p></section></main><script>const papers=[["The Discovery Backlog", "1-the-discovery-backlog", 9, 8, 2], ["The Cost of Getting the Job Done", "2-the-cost-of-getting-the-job-done", 10, 4, 3], ["Who Trains the Next Expert?", "3-who-trains-the-next-expert", 5, 6, 2], ["Who Pays for Compute That Never Arrives?", "4-who-pays-for-compute-that-never-arrives", 4, 5, 2], ["What Does an AECI Point Buy?", "5-what-does-an-aeci-point-buy", 4, 2, 4], ["Does AI Research Compound?", "6-does-ai-research-compound", 4, 4, 1], ["After the Idea Boom", "7-after-the-idea-boom", 4, 2, 2], ["The Cost of Thinking Alike", "8-the-cost-of-thinking-alike", 2, 2, 2], ["When Cheaper AI Uses More Compute", "9-when-cheaper-ai-uses-more-compute", 2, 1, 1], ["Who Gets to Build the Discovery?", "10-who-gets-to-build-the-discovery", 1, 1, 1]], defaultMonths=11.2798;
+
+const element=id=>document.getElementById(id);
+const keys=['reach','job','ready'], flows=['delay','inflow','early','late'];
+function calculate(w) {
+  const sum=w.reduce((a,b)=>a+b);
+  if(!sum) return [];
+  return papers.map(([title,id,...p],i)=>{
+    const parts=p.map((v,j)=>100*w[j]/sum*v/[45,35,20][j]);
+    return {title,id,i,parts,score:parts.reduce((a,b)=>a+b)};
+  }).sort((a,b)=>Math.abs(b.score-a.score)<1e-9?a.i-b.i:b.score-a.score);
+}
+function rerank(){
+  const w=keys.map(k=>+element(k).value);
+  keys.forEach((k,i)=>element(k+'Out').textContent=w[i]);
+  const rows=calculate(w);
+  element('order').innerHTML=rows.length ? rows.map((r,i)=>
+    '<div class="ranked"><a href="#'+r.id+'">'+(i+1)+'. '+r.title+'</a><div class="track">'+
+    r.parts.map(v=>'<i style="width:'+v/rows[0].score*100+'%"></i>').join('')+
+    '</div><b>'+r.score.toFixed(1)+'</b></div>').join(''):'Give at least one priority a positive weight.';
+}
+function assign(names,values){names.forEach((k,i)=>element(k).value=values[i])}
+keys.forEach(k=>element(k).oninput=rerank);
+document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{assign(keys,b.dataset.w.split(','));rerank()});
+rerank();
+function simulate(months,inflow,early,late){
+  const years=months/12,stock=Math.max(0,inflow-early)*years,net=late-inflow;
+  const drain=stock===0?0:net>0?stock/net:Infinity;
+  return {years,stock,net,drain,end:Math.max(0,stock-10*net)};
+}
+let preset=defaultMonths;
+const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:1});
+function update(){
+  const values=flows.map(k=>+element(k).value);
+  if(preset!==null)values[0]=preset;
+  flows.forEach((k,i)=>element(k+'Out').textContent=fmt(values[i]));
+  const {years,stock,net,drain,end}=simulate(...values);
+  element('stock').textContent=fmt(stock);
+  element('drain').textContent=!stock?'No initial queue':isFinite(drain)?drain.toFixed(2)+' years':'Never';
+  element('verdict').textContent=net<0?'The queue grows by '+fmt(-net)+' projects per year after the change.':
+    net===0?'Capacity covers new arrivals exactly. Any existing queue stays in place.':
+    'There are '+fmt(net)+' slots per year left to work through waiting projects.';
+  const peak=Math.max(1,stock,end),x=t=>50+t*493/(years+10),y=q=>125-q*108/peak;
+  const path='M50,125 L'+x(years)+','+y(stock)+' L'+x(years+Math.min(10,stock?drain:10))+','+y(end)+' L543,'+y(end);
+  element('curve').innerHTML='<path d="M50 17H543 M50 125H543" stroke="#c4d6da"/>'+
+    '<path d="'+path+' V125 H50 Z" fill="#daf1e9"/><path d="'+path+'" fill="none" stroke="#08796d" stroke-width="3"/>'+
+    '<path d="M'+x(years)+' 8V125" stroke="#b77118" stroke-width="2" stroke-dasharray="5 4"/>'+
+    '<g font-size="13" fill="#163850"><text x="46" y="22" text-anchor="end">'+fmt(peak)+'</text>'+
+    '<text x="46" y="129" text-anchor="end">0</text><text x="50" y="148">Start</text>'+
+    '<text x="543" y="148" text-anchor="end">Year '+fmt(years+10)+'</text></g>';
+}
+flows.forEach(k=>element(k).oninput=()=>{if(k==='delay')preset=null;update()});
+document.querySelectorAll('[data-months]').forEach(b=>b.onclick=()=>{preset=+b.dataset.months;
+  element('delay').value=preset.toFixed(1);update()});
+element('restore').onclick=()=>{preset=defaultMonths;assign(flows,[preset.toFixed(1),500,100,600]);update()};
+update();
+</script></body></html>

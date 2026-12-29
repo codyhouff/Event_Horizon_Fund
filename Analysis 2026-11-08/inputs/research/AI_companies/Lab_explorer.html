@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Inside Anthropic and OpenAI | Event Horizon Fund</title>
+<style>
+:root{--navy:#142f42;--green:#06695e;--blue:#2b5c9b;--dim:#526777;--copper:#b84a20;--stroke:#d2dfdf;--wash:#edf3f2}
+*{box-sizing:border-box}
+body{background:#f4f5f1;color:var(--navy);margin:0;font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+header{background:var(--navy);color:white;padding:25px 0 29px}
+header>div,main{max-width:1180px;margin:auto;padding:0 30px}
+header p{margin-bottom:0;color:#dce7ec}
+header a{color:white;font-size:14px}
+a{color:#076357;text-underline-offset:3px}
+.row,.actions,nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.row{justify-content:space-between}
+.label{font-size:12px;font-weight:700;letter-spacing:1.65px;text-transform:uppercase;color:#096760}
+header .label{color:#8cddbf}
+h1{font:normal clamp(32px,4vw,49px)/1.16 Georgia,serif;margin:20px 0 7px}
+p{margin:8px 0 13px}
+h2,h3{margin:0;line-height:1.24;letter-spacing:-.5px}
+h2{font-size:25px}h3{font-size:21px;margin:5px 0 10px}
+button,select,input{font:inherit;color:var(--navy)}
+button,select{background:white;font-size:14px;border:1px solid #b4c5ca;padding:8px 12px;font-weight:600;border-radius:6px;cursor:pointer;max-width:100%}
+button:hover{background:#e2f3ee}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #e6a55e;outline-offset:3px}
+nav{gap:28px;margin:0 0 23px;border-bottom:1px solid #b7c9cf}
+nav button{font-size:16px;background:transparent;color:var(--dim);border:0;border-bottom:3px solid transparent;padding:16px 0 13px;border-radius:0}
+nav button[aria-pressed=true]{color:var(--green);border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:18px}
+article,.panel{background:#fff;border:1px solid var(--stroke);border-radius:12px;padding:22px;min-width:0}
+.panel{margin-bottom:18px}
+.note,small,footer{color:var(--dim);font-size:14px}
+.stat{font:normal 37px Georgia,serif;color:var(--green);margin:12px 0 4px;font-variant-numeric:tabular-nums}
+.blue .label,.blue .stat{color:var(--blue)}
+.callout{margin:12px 0 20px;border-left:4px solid #108370;background:#e1f1e9;padding:13px 18px}
+.bars{display:grid;gap:11px;margin:18px 0}
+.barrow{display:grid;grid-template-columns:minmax(112px,38%) 1fr 62px;align-items:center;gap:10px;font-size:14px;line-height:1.23}
+.barrow b{text-align:right;font-variant-numeric:tabular-nums}
+.track{background:#e7eeef;border-radius:2px;overflow:hidden;height:13px}
+.track div{background:var(--green);height:100%;border-radius:2px}
+.blue .track div{background:var(--blue)}
+.barrow .track .orange{background:var(--copper)}
+label{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:14px;font-weight:650}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;margin:12px 0}
+td,th{padding:9px 10px;text-align:right;border-bottom:1px solid var(--stroke);white-space:nowrap}
+th{background:#193a50;color:white;font-weight:600}
+td:first-child,th:first-child{text-align:left;white-space:normal;min-width:130px}
+tr:nth-child(even){background:#f1f6f6}
+tr.now{background:#dcf0ea;font-weight:600}
+.control{margin-top:11px;border-bottom:1px solid var(--stroke);padding:6px 0}
+.control input{width:100%;accent-color:var(--green)}
+.control output{font-size:16px;font-variant-numeric:tabular-nums;color:var(--green)}
+summary{cursor:pointer;font-weight:650}
+details p:last-child,article p:last-child{margin-bottom:0}
+footer{margin:20px 0;padding-top:15px;border-top:1px solid var(--stroke)}
+svg{display:block;width:100%;height:auto}
+.chartlabel{font:14px "Segoe UI",sans-serif;fill:#334e60}
+#sim .actions{margin:15px 0}
+#result{background:#e1f1ec;padding:16px;border-radius:9px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}nav{gap:17px}nav button{font-size:15px}}
+@media(max-width:540px){header>div,main{padding:0 13px}article,.panel{padding:15px}nav{gap:5px;justify-content:space-between}nav button{font-size:13px;padding:12px 0}h2{font-size:22px}h3{font-size:19px}.actions{gap:6px}button,select{font-size:13px;padding:7px 9px}.barrow{gap:7px;font-size:13px;grid-template-columns:40% 1fr 52px}.stat{font-size:31px}.row{gap:9px}.label{font-size:11px}}
+</style></head>
+<body><header><div><div class="row"><span class="label">Event Horizon Fund &nbsp; / &nbsp; 28 Dec 2026</span><div class="actions"><a href="Inside_the_labs.pdf">Read report ↗</a><a href="data/sources.csv">Sources</a></div></div>
+<h1>Inside Anthropic and OpenAI</h1><p>Where the labs put their money, how researchers use agents and who might benefit through 2030.</p></div></header>
+<main><nav aria-label="Research views">
+<button data-show="money" aria-pressed="true">Spending</button><button data-show="time" aria-pressed="false">Staff time</button><button data-show="agents" aria-pressed="false">Agents</button><button data-show="sim" aria-pressed="false">2030 scenarios</button>
+</nav>
+<noscript>This local explorer needs JavaScript. The linked PDF includes the findings and examples.</noscript>
+<section id="money">
+<h2>How much goes to compute?</h2>
+<div class="callout">Anthropic reports company expenses. OpenAI’s figures divide its estimated computing bill. The two percentages answer different questions.</div>
+<div class="grid">
+<article><div class="label">Anthropic · Filed results</div><h3>Operating expense mix</h3><label>Period<select id="quarter"></select></label>
+<div id="aBudget" aria-live="polite"></div><p class="note">Operating expenses include the cost of revenue. The first nine months of 2026 include noncash costs. <a id="filing">Prospectus</a></p></article>
+<article class="blue"><div class="label">OpenAI · Reports and plans</div><h3>Development and serving</h3><label>Evidence<select id="oyear"></select></label><div id="oBudget" aria-live="polite"></div>
+<p class="note">The 2026 components sum to $46B. A separate <a id="reuters">May estimate</a> put the total at $50B. Only the component plan is used in this chart. <a id="plan">Reported plans</a> · <a id="epoch">Epoch history</a></p></article></div>
+<article class="panel"><h3>What changed at Anthropic?</h3><div id="finTable" class="scroll"></div><p class="note">Billions of USD, except percentages. Q3 2025 includes a $1.5B settlement. Compute expense can exceed revenue when a company operates at a loss. <a href="data/anthropic_quarters.csv">Quarterly data</a> · <a href="data/anthropic_functions.csv">Alternative split by function</a></p></article></section>
+<section id="time" hidden>
+<h2>Where did the researchers spend time?</h2><div class="callout">The labs classify different work. Compare periods inside one company. Neither study captures total company hours.</div>
+<div class="grid">
+<article><div class="label">Anthropic · Eight technical areas</div><h3>Approximate share of covered time</h3><label>Two-month period<select id="at"></select></label><div id="aTime" aria-live="polite"></div><p class="note">Bar heights read from <a id="fig12">Figure 12</a>. Excludes most commercial, product and administrative work. Risk mitigation includes operational security.</p></article>
+<article class="blue"><div class="label">OpenAI · Research projects</div><h3>Share of documented effort</h3><label>Chart week<select id="ot"></select></label><div id="oTime" aria-live="polite"></div><p class="note">We divided the five <a id="ochart">research-area series</a> by their sum. Four-week averages, with each researcher’s week divided equally among verified projects. Safety excludes some categories covered by Anthropic’s broader risk definition.</p></article></div>
+<article class="panel"><h3>See what changed within each lab</h3><div class="scroll" id="change"></div><p class="note">Changes in the mix are percentage points. A smaller share can still mean more time when the workforce grows. <a href="data/human_time.csv">Source values and calculated shares</a></p></article></section>
+<section id="agents" hidden>
+<h2>What work do researchers give agents?</h2><div class="callout">The same task can look small by count and large by token use. Click through the available 2026 dates. Samples and methods differ.</div>
+<div class="grid">
+<article class="blue"><div class="label">OpenAI · Classified activity</div><h3>Work by category</h3><label>Measure<select id="kind"><option value="tasks_per_day">Tasks per researcher</option><option value="output_tokens">Output tokens</option></select></label><label style="margin-top:9px">Date<select id="when"></select></label><div id="mix" aria-live="polite"></div><p class="note"><a id="tokens">September token chart</a> · <a id="counts">Updated task chart</a></p></article>
+<article><div class="label">OpenAI · November 1–24</div><h3>Success without intervention</h3><p class="note">Among delegated tasks, by how long people would need to do the same work.</p><div id="lengths"></div><p class="note">These estimates are sensitive to task selection. Employees decide what they will try to delegate.</p></article></div>
+<details class="panel"><summary>Explore all 18 activities for the selected date</summary><div id="detail" class="scroll"></div><a href="data/openai_tasks.csv">Open the full series</a></details>
+<div class="grid">
+<article><div class="label">Anthropic · October</div><h3>How often did an agent lead?</h3><div id="lead"></div><p class="note">A human can supervise and retain approval at level 4. This measure differs from success without intervention. <a id="aauto">Anthropic’s methods</a></p></article>
+<article class="blue"><div class="label">OpenAI · Eight hours per agent day</div><h3>Parallel runtime per researcher</h3><label>28 days ending<select id="runtime"></select></label><div id="runtimeOut" aria-live="polite"></div><p class="note">Overlapping runtime can exceed 24 hours per day. It cannot be converted directly into hours saved. <a href="data/runtime.csv">Team data</a></p></article></div>
+<article class="panel"><h3>How much would the usage cost at list prices?</h3><div class="scroll" id="usage"></div><p class="note">OpenAI interactive research usage. Median blended tokens indexed to October 18. The API proxy changes with model choice and prices. Internal costs, customer invoices and automated research fleets are outside this comparison. <a href="data/agent_usage.csv">Input series</a></p></article>
+</section>
+<section id="sim" hidden>
+<h2>Will a bigger workload mean a bigger market?</h2><p>Simulate one class of agent work from 2026 to 2030. All assumptions are illustrative. Each multiple compares 2030 with 2026.</p>
+<div class="actions" id="presets"></div><div class="grid">
+<article><div class="label">Demand, efficiency and share</div><h3>Change the assumptions</h3><div id="sliders"></div><p class="note">Initial utilization is 60%. A relative 1.1× means 66% utilization. Share retained means the fraction of the original market share still held in 2030.</p></article>
+<article><div class="label">Scenario result · Baseline = 1×</div><div id="impact" aria-live="polite"></div><p class="note">This is the supplier’s portion of the cost to replace the equipment required for this workload. It excludes buying schedules, margin changes, depreciation and valuation multiples.</p></article></div>
+<article class="panel"><h3>What would make this thesis fail?</h3>
+<p>A lab may do more work with less equipment by improving utilization or reducing retries. It may buy different chips for routine jobs and negotiate better prices. Test retained share below 50% and see how much extra demand is needed to offset the change.</p>
+<p class="note">Start with accepted work × model work per result. Divide by productivity per unit of hardware and relative utilization. Multiply by retained market share and relative price for the supplier estimate. <a href="data/scenarios.csv">Scenario calculations</a></p></article>
+</section>
+<footer>Built for offline use · Research through December 28, 2026 · Edits reset on reload. Source websites require a connection. <a href="data/signals.csv">Additional measures</a></footer>
+</main><script>
+'use strict';
+const D={"sources": {"A1": {"label": "Anthropic final prospectus · MD&A, quarterly results and expense note", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"}, "A2": {"label": "Anthropic · How AI is changing AI research, Figs. 1–12, Appendix E", "url": "https://www.anthropic.com/research/ai-changing-ai-research"}, "A3": {"label": "Anthropic · Evidence from scaling agents", "url": "https://www.anthropic.com/institute/scaling-agents"}, "A4": {"label": "Anthropic · Internal measurement and compute audit", "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"}, "A5": {"label": "Anthropic · How employment is changing", "url": "https://www.anthropic.com/research/employment-at-anthropic"}, "A6": {"label": "Anthropic · December waiting-period pilot", "url": "https://www.anthropic.com/news/piloting-a-speed-limit"}, "A7": {"label": "Anthropic · Engineering survey", "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic"}, "A8": {"label": "Anthropic · Frontier Academy", "url": "https://www.anthropic.com/news/claude-frontier-academy"}, "A9": {"label": "Anthropic · Amazon capacity agreement", "url": "https://www.anthropic.com/news/anthropic-amazon-compute"}, "A10": {"label": "Anthropic · Google and Broadcom deal", "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute"}, "A11": {"label": "Anthropic · Finance products", "url": "https://www.anthropic.com/news/finance-agents"}, "O1": {"label": "OpenAI · Research acceleration, December 23 revision and embedded data", "url": "https://openai.com/index/research-acceleration-jagged-frontier/"}, "O2": {"label": "OpenAI · September research acceleration and task chart", "url": "https://openai.com/index/research-acceleration-view-inside-openai/"}, "O3": {"label": "OpenAI · Research oversight", "url": "https://openai.com/index/human-oversight-of-ai-research/"}, "O4": {"label": "OpenAI · Monitoring compute", "url": "https://openai.com/index/pacing-model-development-cyber-capabilities/"}, "O5": {"label": "OpenAI · Strategic plan", "url": "https://openai.com/index/built-to-benefit-everyone-our-plan/"}, "O6": {"label": "OpenAI · Frontier", "url": "https://openai.com/index/introducing-openai-frontier/"}, "O7": {"label": "OpenAI · Enterprise usage", "url": "https://openai.com/index/enterprise-ai-in-2027/"}, "O8": {"label": "OpenAI · Stargate progress", "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/"}, "O9": {"label": "OpenAI · Broadcom processor", "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/"}, "O10": {"label": "OpenAI · Amazon partnership", "url": "https://openai.com/index/amazon-partnership/"}, "O11": {"label": "OpenAI · Microsoft amendment", "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"}, "O12": {"label": "OpenAI · Infrastructure mix and enterprise share", "url": "https://openai.com/index/accelerating-the-next-phase-ai/"}, "O13": {"label": "OpenAI · AWS Marketplace distribution", "url": "https://openai.com/index/openai-aws-reinvent-2026/"}, "E1": {"label": "Epoch AI · Compute spending history", "url": "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth"}, "E2": {"label": "Epoch AI · Scaling for Performance, p. 17 note 10", "url": "https://epoch.ai/files/Scaling_for_Performance.pdf#page=17"}, "E3": {"label": "Epoch AI · Final training runs", "url": "https://epoch.ai/gradient-updates/r-and-d-vs-training-compute"}, "E4": {"label": "METR · October assessment", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"}, "E5": {"label": "METR · Detailed assessment", "url": "https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=2"}, "F1": {"label": "The Information · OpenAI cost forecasts", "url": "https://www.theinformation.com/articles/openai-boost-revenue-forecasts-predicts-112-billion-cash-burn-2030/"}, "F2": {"label": "The Information · OpenAI Q3 results", "url": "https://www.theinformation.com/articles/openai-revenue-jumps-10-billion-third-quarter/"}, "F3": {"label": "Reuters via Investing.com · Brockman forecast", "url": "https://www.investing.com/news/stock-market-news/openai-projects-50-billion-spending-on-computing-power-this-year-brockman-says-4660756"}, "O14": {"label": "OpenAI · Ohio project", "url": "https://openai.com/index/openai-joins-ports-pike-project/"}, "A12": {"label": "Anthropic · Microsoft and NVIDIA", "url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships"}, "O15": {"label": "OpenAI · GPT-5.3-Codex development", "url": "https://openai.com/index/introducing-gpt-5-3-codex/"}, "O16": {"label": "OpenAI · GPT-5.6 production inference", "url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency/"}, "O17": {"label": "OpenAI · Voyager, GPT-Ada throughput and JavaScript engine", "url": "https://openai.com/index/voyager/"}, "O18": {"label": "OpenAI · Jalapeño engineering and performance results", "url": "https://openai.com/index/jalapeno-first-results/"}, "O19": {"label": "OpenAI · Chip design with OpenAI models and AMD", "url": "https://openai.com/index/advancing-chip-design-with-our-models/"}, "O20": {"label": "OpenAI · Physical engineering, hardware and manufacturing", "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/"}, "O21": {"label": "OpenAI · Internal data agent", "url": "https://openai.com/index/inside-our-in-house-data-agent/"}, "O22": {"label": "OpenAI · Navier–Stokes project resources and methods", "url": "https://openai.com/index/navier-stokes-solution/"}, "A13": {"label": "Anthropic · Scion and the source control migration", "url": "https://www.anthropic.com/research/redesigning-source-control"}, "A14": {"label": "Anthropic · Internal code review and approvals", "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"}, "A15": {"label": "Anthropic · Claude application performance sprint", "url": "https://claude.dev/blog/how-we-made-claude-ai-faster/"}, "A16": {"label": "Anthropic · Claude Docs launch testing and cost", "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/"}, "A17": {"label": "Anthropic · Automated alignment experiments", "url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"}, "A18": {"label": "Anthropic · Fermat proof replication with 1,000 agents", "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/"}}, "expenses": {"quarter": ["25 Q1", "25 Q2", "25 Q3", "25 Q4", "26 Q1", "26 Q2", "26 Q3"], "revenue": [376, 787, 1382, 2040, 4731, 11555, 16956], "compute": [944, 1390, 2047, 2945, 3387, 5558, 9863], "personnel": [218, 320, 489, 812, 1295, 1857, 1711], "settlement": [0, 0, 1500, 0, 0, 0, 0], "commercial": [24, 96, 202, 246, 1033, 2135, 2361], "administration": [125, 181, 233, 873, 683, 1031, 3588], "total": [1311, 1987, 4471, 4876, 6398, 10581, 17523]}, "functional": {"2025 FY": [2773, 6338, 911, 1500, 1123], "2025 9M": [1796, 3594, 530, 1500, 349], "2026 9M": [4812, 19240, 6619, 0, 3831]}, "o_compute": {"2024 plan": [4, 1.8], "2025 estimate": [8.3, 8], "2026 plan": [32, 14], "2027 plan": [65, 26]}, "a_time": {"areas": ["Core training", "Research tools", "Training infrastructure", "Model safety and evaluation", "Agent monitoring", "Misuse safeguards", "Security", "Societal preparedness"], "Jan–Feb": [130, 30, 116, 30, 14, 42, 39, 8], "Sep–Oct": [185, 34, 160, 61, 55, 80, 155, 28]}, "o_time": {"areas": ["Post-training", "Scaling and infrastructure", "Safety and alignment", "Pretraining", "Other"], "Jan 26": [32.8, 29, 16.3, 16, 5.7], "Mar 9": [33.3, 29.8, 17.6, 16.3, 6.4], "Apr 20": [32.4, 27.3, 16.4, 15.9, 8.8], "Jun 1": [35.1, 30.4, 19, 18.4, 8.6], "Jul 20": [38.4, 32.4, 22.3, 19, 10.4], "Aug 31": [38, 35.5, 27.1, 21.5, 13], "Sep 21": [37.5, 35.7, 29, 22.4, 13.4]}, "tasks": {"areas": ["Decide", "Design", "Build", "Run", "Analyze", "Communicate"], "counts": [3, 2, 2, 3, 4, 4], "labels": ["Choose work", "Continue or stop", "Staff and compute", "Plan experiments", "Technical specifications", "Research and infrastructure code", "Training and evaluation data", "Run experiments and troubleshoot", "Cluster operations", "Live serving reliability", "Interpret experiments", "Characterize models", "Production usage analysis", "External literature", "Write-ups and documentation", "Technical help and review", "Status and work logs", "Communicate decisions"], "output_tokens": {"2026-01-20": [0, 0, 0, 0, 0, 7101.38, 0, 0, 350, 0, 0, 37.52, 0, 0, 540.17, 3185.46, 0, 0], "2026-03-31": [400.19, 0, 4.28, 75.98, 2080.29, 65143.22, 5190.37, 17240.13, 3758.42, 896.24, 3952.83, 1423.08, 625.09, 0, 5745.77, 19607.73, 3768.77, 42.78], "2026-06-30": [1459.66, 1.26, 436.57, 1035.07, 5715.4, 92069.88, 4992.74, 40619.82, 15792.19, 5626.33, 12006.42, 5234.6, 2226.25, 27.42, 15251.05, 62969.05, 4272.49, 27.28], "2026-08-15": [2541.56, 191.98, 1554.56, 5328.37, 10841.22, 233303.21, 14978.09, 139563.64, 39343.84, 13255.79, 43204.93, 12285.25, 3244.28, 765.91, 20527.27, 173640.01, 8226.79, 36.52]}, "tasks_per_day": {"2026-03-31": [0, 0, 0, 0, 0.1, 2.5, 0, 0.3, 0.2, 0, 0.1, 0, 0, 0, 0.3, 2.3, 0.1, 0], "2026-06-30": [0, 0, 0, 0.1, 0.2, 3.5, 0.2, 1.1, 0.6, 0.1, 0.2, 0.1, 0, 0, 0.8, 4.7, 0.3, 0], "2026-09-30": [0, 0, 0, 0.1, 0.4, 5.4, 0.4, 1.9, 2.2, 0.3, 0.5, 0.3, 0.1, 0, 1.9, 9.4, 0.4, 0], "2026-10-18": [0.1, 0, 0.1, 0.1, 0.4, 5.4, 0.3, 2.1, 2.5, 0.3, 0.7, 0.3, 0.1, 0, 1.7, 10.2, 0.7, 0.1], "2026-11-24": [0.1, 0, 0, 0.3, 0.4, 5.2, 0.3, 2.2, 2.2, 0.2, 0.7, 0.4, 0.1, 0, 1.5, 9.6, 0.6, 0.1]}, "al4": [14, 32, 74, 64, 78, 70], "success": [61, 49.9, 43.9, 48.9, 54.3, 68.4]}, "duration": {"under 15m": [82.8, 15], "15–30m": [73.3, 12.5], "30–60m": [64.9, 22.6], "1–2h": [52.3, 15.9], "2–4h": [45.2, 15.1], "4–8h": [34.2, 13.1], "8h+": [27.7, 5.8]}, "days": {"2026-06-30": [1.4, 1.9, 1.6, 1.4, 0.6], "2026-09-30": [5.2, 7.3, 7.1, 3.9, 2.8], "2026-10-18": [5.8, 8.4, 7.9, 4.3, 2.8], "2026-11-24": [6.9, 9.8, 9.7, 5.1, 2]}, "agent_usage": [["2026-03-31", 26.07, 166.51, 5.7, 31.9], ["2026-06-30", 251, 1184.28, 28.28, 135.05], ["2026-09-30", 1489.32, 11385.59, 97.95, 535.2], ["2026-10-18", 2453.39, 23266.25, 126.8, 733.19], ["2026-11-24", 1364.88, 16750.52, 131.1, 892.13]], "teams": ["Overall", "Pretraining", "Post-training", "Scaling and infrastructure", "Other"], "pay_multiple": {"September": [2, 2.3, 3.1, 1.9, 0.7], "November": [2.6, 3.7, 3.9, 1.6, 0.4]}, "scenarios": [["Efficiency wins", 4, 1, 6, 1.1, 0.8, 0.8], ["Broader adoption", 10, 1.5, 5, 1.1, 0.7, 0.75], ["Research race", 25, 2, 4, 1, 0.6, 0.7]], "selected_signals": [["Anthropic", "Jul 13–20", "Safety share of AI R&D compute", 6, "%", "Conservative workload classification", "A4"], ["Anthropic", "Jul 13–20", "Safety share of AI-driven R&D compute", 12, "%", "Narrower denominator than total research compute", "A4"], ["Anthropic", "Aug", "Agent-led share of AI R&D", 26, "%", "Automation Index at AL4+", "A4"], ["Anthropic", "Late Nov", "Agent-led share of AI R&D", 51, "%", "Automation Index across 542 workstreams", "A2"], ["Anthropic", "Nov 30", "Merged changes authored by agents", 96.4, "%", "Daily point, different coverage from AI R&D", "A2"], ["Anthropic", "Oct", "Units without human intervention", 14, "%", "Different sample and definition from AL4", "A2"], ["Anthropic", "Oct", "High-stakes units with all six automation conditions", 0.4, "%", "Share of all sampled units", "A2"], ["Anthropic", "Oct", "Typical concurrent agents", 43000, "agents", "Most used internal platform", "A3"], ["Anthropic", "Oct", "Agents working in teams of at least 10", 72, "%", "Agent count", "A3"], ["Anthropic", "Oct", "Output tied to work estimated at one human week or longer", 70, "%", "Output tokens classified by estimated task length", "A3"], ["Anthropic", "Nov 22", "API-equivalent daily usage median", 23000, "USD", "Includes shared agents and prices for close public models", "A2"], ["Anthropic", "Nov 22", "API-equivalent daily usage p90", 252000, "USD", "Same 28-day average", "A2"], ["Anthropic", "Oct", "Completed work per person vs January", 9, "multiple", "Median workstream, trace-based estimate", "A2"], ["Anthropic", "Oct assessment", "AECI slope ratio", 1.9, "multiple", "METR fit, interval 1.5 to 2.8", "E4"], ["Anthropic", "Prospectus", "Committed spend", 900.9, "USD bn", "Including future leases and post-quarter agreements", "A1"], ["Anthropic", "Prospectus", "Expected before end of 2030", 451.6, "USD bn", "Subset of broad commitments", "A1"], ["Anthropic", "Prospectus", "Due in 12 months after Sep 30", 70.7, "USD bn", "Overlaps the previous two totals", "A1"], ["Anthropic", "Third-party scenario", "Internal inference within total compute", 16, "%", "Unverified price-based estimate cited by Epoch", "E2"], ["OpenAI", "May 5", "2026 compute forecast", 50, "USD bn", "Testimony via Reuters. Separate from $46bn component plan", "F3"], ["OpenAI", "Q3", "Reported revenue", 10, "USD bn", "Approximate. Media report", "F2"], ["OpenAI", "Q3", "Reported operating loss", 10.9, "USD bn", "Press basis, may exclude items", "F2"], ["OpenAI", "Aug", "Monitoring overhead", 20, "%", "Only inference being monitored", "O4"], ["OpenAI", "September discussion", "Internal deployment share", 2, "%", "Total research compute, Codex plus ChatGPT and API", "O1"], ["OpenAI", "Nov 22", "Experiments per active experimenter", 2.83, "multiple", "Four weeks vs 2025 baseline", "O1"], ["OpenAI", "Nov", "Output tokens from agent products", 76, "%", "External enterprise product sample", "O7"], ["OpenAI", "Apr–Nov", "Research conversations with an agent design decision", 20, "%", "Research staff, classifier estimate", "O3"], ["OpenAI", "Aug–Nov 24", "Monitor a run", 75.4, "%", "Estimated success without intervention among delegated tasks", "O1"], ["OpenAI", "Aug–Nov 24", "Launch a run", 32.7, "%", "Same updated task chart", "O1"], ["OpenAI", "Aug–Nov 24", "Review code", 66, "%", "Same updated task chart", "O1"], ["OpenAI", "Aug–Nov 24", "Write inference code", 36.2, "%", "Same updated task chart", "O1"]]};
+const $=x=>document.getElementById(x),sum=xs=>xs.reduce((a,b)=>a+b,0),shares=xs=>xs.map(x=>100*x/sum(xs));
+const fmt=(x,n=1)=>x.toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n}),pct=x=>fmt(x)+'%',mult=x=>fmt(x,2)+'×',bn=x=>'$'+fmt(x/1000,3)+'B';
+const t=D.tasks;
+function options(id,choices,current=choices.length-1){
+ $(id).replaceChildren(...choices.map(x=>new Option(x,x)));$(id).selectedIndex=current;
+}
+function headline(x,context){return '<div class="stat">'+x+'</div><p>'+context+'</p>'}
+function bars(labels,values,top=100,show=pct,mark=-1){
+ return '<div class="bars">'+values.map((v,i)=>'<div class="barrow"><span>'+labels[i]+'</span><div class="track"><div class="'+(i===mark?'orange':'')+'" style="width:'+Math.max(0,Math.min(100,100*v/top))+'%"></div></div><b>'+show(v)+'</b></div>').join('')+'</div>';
+}
+function table(labels,rows,active=-1){
+ return '<table><thead><tr>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map((row,i)=>'<tr class="'+(i===active?'now':'')+'">'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+}
+for(const [id,source] of Object.entries({filing:'A1',reuters:'F3',plan:'F1',epoch:'E1',fig12:'A2',ochart:'O1',tokens:'O2',counts:'O1',aauto:'A2'}))$(id).href=D.sources[source].url;
+const e=D.expenses;
+options('quarter',[...e.quarter.map(x=>'20'+x),'2026 first nine months']);options('oyear',Object.keys(D.o_compute),1);
+function money(){
+ const i=$('quarter').selectedIndex;
+ const get=k=>i<7?e[k][i]:sum(e[k].slice(4));
+ const vals=['compute','commercial','administration','personnel','settlement'].map(get),p=shares(vals),j=$('oyear').value,[a,b]=D.o_compute[j];
+ $('aBudget').innerHTML=headline(pct(p[0]),bn(vals[0])+' compute and infrastructure out of '+bn(sum(vals))+' total expense.')+bars(['Compute and infra','Commercial','Other and admin','Personnel','Settlement'],p);
+ $('oBudget').innerHTML=headline(pct(100*a/(a+b)),'$'+fmt(a)+'B development out of $'+fmt(a+b)+'B estimated compute.')+bars(['Development','User inference'],shares([a,b]))+
+ '<p class="note">Includes $'+fmt(b)+'B serving users. '+(j.startsWith('2025')?'This row uses retrospective estimates.':'This is a plan reported before the year ended.')+'</p>';
+ const rows=e.quarter.map((q,k)=>['20'+q,bn(e.revenue[k]),bn(e.compute[k]),bn(e.total[k]),pct(100*e.compute[k]/e.total[k]),pct(100*e.compute[k]/e.revenue[k])]);
+ rows.push(['2026 first nine months','$33.242B','$18.808B','$34.502B','54.5%','56.6%']);
+ $('finTable').innerHTML=table(['Period','Revenue','Compute','All costs','% of costs','% of revenue'],rows,i);
+}
+const timeSeries=[D.a_time,D.o_time];
+options('at',Object.keys(D.a_time).slice(1));options('ot',Object.keys(D.o_time).slice(1));
+function attention(){
+ let rows=[];
+ timeSeries.forEach((q,i)=>{
+  const series=Object.values(q).slice(1),start=shares(series[0]),finish=shares(series.at(-1)),v=shares(q[$(i?'ot':'at').value]);
+  $(i?'oTime':'aTime').innerHTML=i?headline(pct(v[0]+v[1]),'Post-training and infrastructure combined.'):headline('≈ '+pct(sum(v.slice(3))),'Risk mitigation across the eight selected areas.');
+  $(i?'oTime':'aTime').innerHTML+=bars(q.areas,v,40);
+  q.areas.forEach((label,k)=>rows.push([(i?'OpenAI':'Anthropic')+' · '+label,pct(start[k]),pct(finish[k]),(finish[k]>start[k]?'+':'')+fmt(finish[k]-start[k])+' pp']));
+ });
+ $('change').innerHTML=table(['Category','Early period','Late period','Share change'],rows);
+}
+function dates(){options('when',Object.keys(t[$('kind').value]));tasks()}
+function tasks(){
+ const unit=$('kind').value,v=t[unit][$('when').value],p=shares(v),token=unit==='output_tokens';
+ let offset=0;const g=t.counts.map(n=>{const s=sum(v.slice(offset,offset+n));offset+=n;return s});
+ $('mix').innerHTML=headline(fmt(sum(v),token?0:1),token?'Estimated output tokens per research employee per day.':'Estimated daily tasks per researcher, 28-day average.')+bars(t.areas,shares(g),60);
+ const order=v.map((x,i)=>[t.labels[i],x,p[i]]).sort((x,y)=>y[1]-x[1]);
+ $('detail').innerHTML=table(['Activity',token?'Output tokens':'Tasks','Share'],order.map(([k,x,y])=>[k,fmt(x,token?0:1),pct(y)]));
+}
+$('lengths').innerHTML=bars(Object.keys(D.duration),Object.values(D.duration).map(x=>x[0]));
+$('lead').innerHTML=bars(t.areas,t.al4);
+options('runtime',Object.keys(D.days));
+function runtime(){
+ const v=D.days[$('runtime').value];$('runtimeOut').innerHTML=headline(fmt(v[0]*8)+' hours','Total parallel runtime per day, on average.')+bars(D.teams,v,10,x=>fmt(x)+' d');
+}
+$('usage').innerHTML=table(['Through','Median / day','90th percentile / day','Median token index'],D.agent_usage.map(([d,m,p,x])=>[d,'$'+fmt(m,2),'$'+fmt(p,2),fmt(x/D.agent_usage[3][3]*100)]));
+const inputs=[
+ ['Accepted tasks',1,40,.5],['Model work per result',.25,4,.05],['Work per unit of hardware',1,15,.25],['Relative utilization',.5,1.65,.05],['Market share retained',0,1,.01],['Price retained',.2,1.5,.01]
+];
+$('sliders').innerHTML=inputs.map(([title,min,max,step],i)=>'<div class="control"><label for="s'+i+'">'+title+'<output id="v'+i+'"></output></label><input id="s'+i+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'"></div>').join('');
+function calc(){
+ const v=inputs.map((_,i)=>$('s'+i).valueAsNumber);
+ v.forEach((n,i)=>$('v'+i).textContent=i<4?mult(n):fmt(100*n,0)+'%');
+ const [a,w,f,u,s,p]=v, cap=a*w/f/u, dollars=cap*s*p, threshold=f*u/(w*s*p);
+ const effect=dollars<1?'below':dollars>1?'above':'at';
+ $('impact').innerHTML='<h3>Supplier equipment value</h3><div id="result">'+headline(mult(dollars),'The supplier’s equipment value is '+effect+' the 2026 baseline.')+'</div>'+
+ bars(['2026 baseline','Capacity needed','Supplier value'],[1,cap,dollars],Math.max(1,cap,dollars),mult,2)+
+ '<p>At '+pct(60*u)+' utilization, capacity needs reach <strong>'+mult(cap)+'</strong> of the starting amount.</p><p>'+(s?'To hold supplier value flat, accepted work needs to reach <strong>'+mult(threshold)+'</strong> of baseline.':'With no remaining share, volume alone cannot restore supplier value.')+'</p>';
+}
+function preset(i){D.scenarios[i].slice(1).forEach((n,j)=>$('s'+j).value=n);calc()}
+D.scenarios.forEach(([name],i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>preset(i);$('presets').append(b)});
+inputs.forEach((_,i)=>$('s'+i).oninput=calc);
+for(const [id,fn] of Object.entries({quarter:money,oyear:money,at:attention,ot:attention,when:tasks,kind:dates,runtime}))$(id).onchange=fn;
+for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
+ document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ document.querySelectorAll('main>section').forEach(x=>x.hidden=x.id!==b.dataset.show);
+};
+money();attention();dates();runtime();preset(1);
+</script>
+</body></html>

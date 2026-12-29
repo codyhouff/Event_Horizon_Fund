@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 138" width="840" height="138" role="img" aria-labelledby="title desc">
+  <title id="title">Outside tests at the shared facility over twenty years</title>
+  <desc id="desc">Of 80 possible tests, the focal lab and its rival take 22.52 and 56.90 in the rights-only case, then 51.54 and 27.74 when cash is allowed. The total stays near 79. Values are rounded independently.</desc>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#17364e" font-size="18">
+    <g font-weight="600" fill="#415e72" font-size="16">
+      <text x="1" y="19">Payment rule</text><text x="176" y="19">Tests at the facility over 20 years</text>
+      <text x="740" text-anchor="end" y="19">80 slots</text><text x="837" y="19" text-anchor="end">Total</text>
+    </g>
+    <g fill="#d3e0e7"><rect x="176" y="30" width="564" height="43"/><rect x="176" y="82" width="564" height="43"/></g>
+    <g fill="#00796f"><rect x="176" y="30" width="158.787" height="43"/><rect x="176" y="82" width="363.350" height="43"/></g>
+    <g fill="#234960"><rect x="334.787" y="30" width="401.159" height="43"/><rect x="539.35" y="82" width="195.560" height="43"/></g>
+    <g font-weight="600"><text x="1" y="58">Rights only</text><text x="1" y="110">Rights plus cash</text>
+      <g fill="white" text-anchor="middle">
+        <text x="255.4" y="58">Lab 22.52</text><text x="535.4" y="58">Rival 56.90</text>
+        <text x="357.7" y="110">Lab 51.54</text><text x="637.1" y="110">Rival 27.74</text>
+      </g>
+      <g text-anchor="end"><text x="837" y="58">79.43</text><text x="837" y="110">79.28</text></g>
+    </g>
+  </g>
+</svg>

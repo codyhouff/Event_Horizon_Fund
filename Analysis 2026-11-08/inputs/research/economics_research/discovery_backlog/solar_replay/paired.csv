@@ -1,0 +1,91 @@
+case,relative_to,outcome,mean,p05,p95,simulation_se
+Historical dates,One rival,by2010,-9.713,-14.0,-6.0,0.0808156
+Historical dates,One rival,outside,-51.539,-57.0,-46.0,0.1090338
+Historical dates,One rival,cash,3.866933,1.4933403,6.4080893,0.048796
+Historical dates,One rival,mean_years_early,-1.0909742,-1.3551613,-0.8516129,0.0049738
+Historical dates,One rival,decision_payoff,-72.5307876,-75.618756,-69.5277115,0.0599973
+In-house only,One rival,by2010,-5.434,-9.0,-2.0,0.0647444
+In-house only,One rival,outside,-51.539,-57.0,-46.0,0.1090338
+In-house only,One rival,cash,3.866933,1.4933403,6.4080893,0.048796
+In-house only,One rival,mean_years_early,-0.6204903,-0.8516129,-0.4129032,0.0042392
+In-house only,One rival,decision_payoff,-15.8930297,-18.7312608,-13.1811651,0.0535755
+Sole bidder,One rival,by2010,2.868,0.0,6.0,0.0534924
+Sole bidder,One rival,outside,19.077,14.0,25.0,0.1065853
+Sole bidder,One rival,cash,15.3848879,12.7481845,18.162327,0.0517579
+Sole bidder,One rival,mean_years_early,0.2947871,0.1225806,0.4967742,0.0037261
+Sole bidder,One rival,decision_payoff,17.0189184,14.4971208,19.9146433,0.0514689
+One rival,One rival,by2010,0.0,0.0,0.0,0.0
+One rival,One rival,outside,0.0,0.0,0.0,0.0
+One rival,One rival,cash,0.0,0.0,0.0,0.0
+One rival,One rival,mean_years_early,0.0,0.0,0.0,0.0
+One rival,One rival,decision_payoff,0.0,0.0,0.0,0.0
+Three rivals,One rival,by2010,-3.808,-7.0,-1.0,0.0581766
+Three rivals,One rival,outside,-24.404,-30.0,-18.0,0.1139815
+Three rivals,One rival,cash,-6.625089,-9.6571756,-3.521183,0.0599864
+Three rivals,One rival,mean_years_early,-0.3496387,-0.5548387,-0.1674194,0.0037636
+Three rivals,One rival,decision_payoff,-12.6156481,-15.0837231,-10.2776645,0.0463545
+Rights only,One rival,by2010,-3.288,-6.0,-1.0,0.0547545
+Rights only,One rival,outside,-29.016,-35.0,-23.0,0.1201507
+Rights only,One rival,cash,7.3362899,5.4324715,9.3200064,0.0377892
+Rights only,One rival,mean_years_early,-0.373471,-0.5806452,-0.1935484,0.003685
+Rights only,One rival,decision_payoff,-5.2916772,-7.1648487,-3.6164786,0.0344518
+More outside slots,One rival,by2010,9.018,5.0,13.0,0.0697175
+More outside slots,One rival,outside,53.907,48.0,60.0,0.1161716
+More outside slots,One rival,cash,11.4314336,9.1847858,13.7172691,0.0432441
+More outside slots,One rival,mean_years_early,1.033,0.7287097,1.3290323,0.0058517
+More outside slots,One rival,decision_payoff,26.737251,24.1674083,29.4477352,0.0530166
+New in-house line,One rival,by2010,3.92,2.0,6.0,0.0435373
+New in-house line,One rival,outside,-13.0,-18.0,-9.0,0.0861361
+New in-house line,One rival,cash,-0.0319724,-1.9535671,2.0437775,0.0388099
+New in-house line,One rival,mean_years_early,0.6788065,0.4645161,0.9032258,0.0042588
+New in-house line,One rival,decision_payoff,32.629228,30.0216106,35.3302289,0.0524896
+Three-year limit,One rival,by2010,-3.868,-8.0,-1.0,0.0691329
+Three-year limit,One rival,outside,0.24,-3.0,4.0,0.0655339
+Three-year limit,One rival,cash,-0.0809241,-1.5672433,1.3706084,0.0283289
+Three-year limit,One rival,mean_years_early,-0.3692903,-0.6193548,-0.1483871,0.0045294
+Three-year limit,One rival,decision_payoff,-0.2619399,-2.1333894,1.4430255,0.034549
+Three years and more slots,One rival,by2010,1.397,-3.0,6.0,0.0832486
+Three years and more slots,One rival,outside,59.312,54.0,65.0,0.1013258
+Three years and more slots,One rival,cash,11.8564655,9.5911452,14.3818416,0.0447156
+Three years and more slots,One rival,mean_years_early,0.151471,-0.1358065,0.4132258,0.0053914
+Three years and more slots,One rival,decision_payoff,27.1320793,24.7266528,29.5816929,0.0473251
+Five-year limit,One rival,by2010,-2.476,-6.0,1.0,0.0659376
+Five-year limit,One rival,outside,0.386,-2.0,3.0,0.0482424
+Five-year limit,One rival,cash,0.0692274,-1.0460447,1.1981426,0.0220482
+Five-year limit,One rival,mean_years_early,-0.2120774,-0.4580645,-0.0129032,0.0043213
+Five-year limit,One rival,decision_payoff,0.1194991,-1.0354545,1.7125456,0.0272392
+Ten-year limit,One rival,by2010,-0.379,-3.0,2.0,0.0392543
+Ten-year limit,One rival,outside,0.108,-1.0,1.0,0.0186194
+Ten-year limit,One rival,cash,0.0038179,-0.4807898,0.5085071,0.0090888
+Ten-year limit,One rival,mean_years_early,-0.0572645,-0.2258065,0.0645161,0.0028656
+Ten-year limit,One rival,decision_payoff,0.1202428,-0.1107298,0.7893317,0.0133855
+Slow replication,One rival,by2010,-7.314,-11.0,-4.0,0.074451
+Slow replication,One rival,outside,-29.002,-35.0,-23.0,0.1231388
+Slow replication,One rival,cash,1.5595334,-1.1597619,4.5701369,0.0560341
+Slow replication,One rival,mean_years_early,-0.8112387,-1.0580645,-0.5677419,0.0047195
+Slow replication,One rival,decision_payoff,-46.1174165,-48.8495701,-43.5972377,0.0512474
+Perfect replication,One rival,by2010,13.122,9.0,18.0,0.0840129
+Perfect replication,One rival,outside,11.713,6.0,17.0,0.1101761
+Perfect replication,One rival,cash,4.2759981,0.9426534,7.4523428,0.0642831
+Perfect replication,One rival,mean_years_early,1.4959097,1.1870968,1.7680645,0.0056996
+Perfect replication,One rival,decision_payoff,52.5145738,50.3802726,54.670048,0.0419204
+Known step sizes,One rival,by2010,1.0,-3.0,5.0,0.0809231
+Known step sizes,One rival,outside,0.64,-4.0,5.0,0.0810862
+Known step sizes,One rival,cash,0.1247782,-1.8016953,2.0699657,0.0379598
+Known step sizes,One rival,mean_years_early,-0.1870968,-0.4583871,0.0580645,0.004978
+Known step sizes,One rival,decision_payoff,2.8477143,0.6585149,5.1527068,0.0432524
+Equal scores,One rival,by2010,1.441,-2.0,5.0,0.0759361
+Equal scores,One rival,outside,-4.352,-9.0,0.0,0.0867503
+Equal scores,One rival,cash,-1.2792258,-3.2753375,0.9591799,0.0395854
+Equal scores,One rival,mean_years_early,0.2426839,-0.0196774,0.5293548,0.0053763
+Equal scores,One rival,decision_payoff,-27.407548,-29.3932322,-25.5019868,0.0375514
+Wait for first example,One rival,by2010,0.07,-3.0,3.0,0.0603717
+Wait for first example,One rival,outside,0.007,-1.0,1.0,0.0285266
+Wait for first example,One rival,cash,0.0357749,-0.6142684,0.7701283,0.0134803
+Wait for first example,One rival,mean_years_early,-0.0613677,-0.2903226,0.116129,0.0038124
+Wait for first example,One rival,decision_payoff,0.1318167,-0.7571519,0.9630733,0.0165816
+Upper bound,One rival,by2010,69.287,65.0,73.0,0.0808156
+Upper bound,One rival,outside,-51.539,-57.0,-46.0,0.1090338
+Upper bound,One rival,cash,3.866933,1.4933403,6.4080893,0.048796
+Upper bound,One rival,mean_years_early,5.3670903,5.1029032,5.6064516,0.0049738
+Upper bound,One rival,decision_payoff,160.6712006,157.5832322,163.6742767,0.0599973

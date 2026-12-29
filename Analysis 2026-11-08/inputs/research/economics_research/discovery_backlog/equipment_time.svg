@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="433" viewBox="0 0 880 433" role="img" aria-label="Allocated shifts as a share of requested shifts at 19 ALS beamlines, January–June 2027 allocation cycle.">
+<rect width="880" height="433" fill="white"/>
+<text x="10" y="22" font-size="14" font-weight="700" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">OBSERVED   /   BERKELEY LAB ADVANCED LIGHT SOURCE</text>
+<text x="10" y="62" font-size="24" font-weight="700" font-family="Segoe UI, sans-serif" fill="#12304b" text-anchor="start">How much requested equipment time was allocated?</text>
+<text x="10" y="93" font-size="17" font-weight="400" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">2,005 of 6,442 requested shifts across 19 beamlines   ·   January–June 2027 allocation cycle</text>
+<line x1="63" y1="335.0" x2="861" y2="335.0" stroke="#d7e3e7" stroke-width="1"/>
+<text x="52" y="340.0" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">0%</text>
+<line x1="63" y1="283.25" x2="861" y2="283.25" stroke="#d7e3e7" stroke-width="1"/>
+<text x="52" y="288.25" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">25%</text>
+<line x1="63" y1="231.5" x2="861" y2="231.5" stroke="#d7e3e7" stroke-width="1"/>
+<text x="52" y="236.5" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">50%</text>
+<line x1="63" y1="179.75" x2="861" y2="179.75" stroke="#d7e3e7" stroke-width="1"/>
+<text x="52" y="184.75" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">75%</text>
+<line x1="63" y1="128.00000000000003" x2="861" y2="128.00000000000003" stroke="#d7e3e7" stroke-width="1"/>
+<text x="52" y="133.00000000000003" font-size="15" font-weight="500" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">100%</text>
+<rect x="68" y="314.3" width="28" height="20.69999999999999" fill="#00776f"/>
+<text x="82" y="307.3" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">10</text>
+<g transform="translate(85,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">7.0.2</text></g>
+<rect x="110" y="308.09000000000003" width="28" height="26.909999999999968" fill="#00776f"/>
+<text x="124" y="301.09000000000003" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">13</text>
+<g transform="translate(127,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">4.0.2</text></g>
+<rect x="152" y="301.88" width="28" height="33.120000000000005" fill="#00776f"/>
+<text x="166" y="294.88" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">16</text>
+<g transform="translate(169,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">4.0.3.2</text></g>
+<rect x="194" y="301.88" width="28" height="33.120000000000005" fill="#b54d23"/>
+<text x="208" y="294.88" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="middle">16</text>
+<g transform="translate(211,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#b54d23" text-anchor="end">8.3.2</text></g>
+<rect x="236" y="297.74" width="28" height="37.25999999999999" fill="#00776f"/>
+<text x="250" y="290.74" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">18</text>
+<g transform="translate(253,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">8.0.1</text></g>
+<rect x="278" y="297.74" width="28" height="37.25999999999999" fill="#00776f"/>
+<text x="292" y="290.74" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">18</text>
+<g transform="translate(295,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">11.0.2</text></g>
+<rect x="320" y="295.67" width="28" height="39.329999999999984" fill="#00776f"/>
+<text x="334" y="288.67" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">19</text>
+<g transform="translate(337,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">10.0.1</text></g>
+<rect x="362" y="287.39" width="28" height="47.610000000000014" fill="#00776f"/>
+<text x="376" y="280.39" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">23</text>
+<g transform="translate(379,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">7.0.1</text></g>
+<rect x="404" y="285.32" width="28" height="49.68000000000001" fill="#00776f"/>
+<text x="418" y="278.32" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">24</text>
+<g transform="translate(421,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">7.3.3</text></g>
+<rect x="446" y="283.25" width="28" height="51.75" fill="#00776f"/>
+<text x="460" y="276.25" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">25</text>
+<g transform="translate(463,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">9.3.2</text></g>
+<rect x="488" y="264.62" width="28" height="70.38" fill="#00776f"/>
+<text x="502" y="257.62" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">34</text>
+<g transform="translate(505,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">6.1.2</text></g>
+<rect x="530" y="260.48" width="28" height="74.51999999999998" fill="#00776f"/>
+<text x="544" y="253.48000000000002" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">36</text>
+<g transform="translate(547,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">5.3.2.2</text></g>
+<rect x="572" y="260.48" width="28" height="74.51999999999998" fill="#00776f"/>
+<text x="586" y="253.48000000000002" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">36</text>
+<g transform="translate(589,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">9.3.1</text></g>
+<rect x="614" y="256.34000000000003" width="28" height="78.65999999999997" fill="#00776f"/>
+<text x="628" y="249.34000000000003" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">38</text>
+<g transform="translate(631,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">7.3.1</text></g>
+<rect x="656" y="256.34000000000003" width="28" height="78.65999999999997" fill="#00776f"/>
+<text x="670" y="249.34000000000003" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">38</text>
+<g transform="translate(673,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">11.0.1</text></g>
+<rect x="698" y="237.71" width="28" height="97.28999999999999" fill="#00776f"/>
+<text x="712" y="230.71" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">47</text>
+<g transform="translate(715,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">6.3.2</text></g>
+<rect x="740" y="229.43" width="28" height="105.57" fill="#00776f"/>
+<text x="754" y="222.43" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">51</text>
+<g transform="translate(757,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">6.3.1.1</text></g>
+<rect x="782" y="167.33" width="28" height="167.67" fill="#00776f"/>
+<text x="796" y="160.33" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">81</text>
+<g transform="translate(799,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">9.0</text></g>
+<rect x="824" y="132.14000000000001" width="28" height="202.85999999999999" fill="#00776f"/>
+<text x="838" y="125.14000000000001" font-size="15" font-weight="700" font-family="Segoe UI, sans-serif" fill="#00776f" text-anchor="middle">98</text>
+<g transform="translate(841,347) rotate(-47)"><text x="0" y="0" font-size="14" font-weight="600" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="end">1.4</text></g>
+<text x="10" y="418" font-size="15" font-weight="400" font-family="Segoe UI, sans-serif" fill="#476276" text-anchor="start">Orange marks beamline 8.3.2, where only some proposals tied at the cutoff received time. Each bar is one beamline.</text>
+</svg>

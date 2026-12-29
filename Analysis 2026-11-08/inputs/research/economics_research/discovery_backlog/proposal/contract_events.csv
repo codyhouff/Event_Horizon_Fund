@@ -1,0 +1,7 @@
+pair,record,period,direction,usd_millions,meaning,accounting_rule,source
+PowerCo-QuantumScape,original_announcement,2025-07,to_QS,131,Additional conditional cap over two years,Do not sum with later amendment or with separate licensing amount,https://www.sec.gov/Archives/edgar/data/1811414/000095017025097898/qs-ex99_1.htm
+PowerCo-QuantumScape,other_conditional_licensing_amount,2025-07,to_QS,130,Other sum conditional on technical progress and execution of license,Separate from development contribution,https://www.sec.gov/Archives/edgar/data/1811414/000095017025097898/qs-ex99_1.htm
+PowerCo-QuantumScape,amended_cap,2026-07,to_QS,75.4,Maximum for revised program inclusive of paid sums,Superseded structure and later amended,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/qs-20260930.htm
+PowerCo-QuantumScape,year_to_date_receipts,2026-01_to_09,to_QS,28.9,Received. Recorded as capital contribution,Includes Q3. Cannot isolate testing fee,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/qs-20260930.htm
+PowerCo-QuantumScape,quarterly_receipts,2026-Q3,to_QS,18.5,Received. Recorded as capital contribution,Subset of YTD. Never add,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/qs-20260930.htm
+PowerCo-QuantumScape,transition_amount_removed,2026-10,removed,7,Removed transition payments. Milestones paused in negotiations,Change to terms and not a new transfer,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/qs-20260930.htm

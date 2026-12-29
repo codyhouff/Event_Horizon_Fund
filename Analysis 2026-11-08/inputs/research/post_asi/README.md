@@ -30,6 +30,10 @@ Our [AECI chart](../AECI_data_graph/README.md) marks ASI at 250 and extreme ASI 
 
 Five years of research could leave twenty years of validation work if funded projects arrive five times faster than labs can test them. Automated labs could also close that gap. This note examines who gets paid in either case, compares [12 U.S. employers](implementation/employers.csv), and calculates [what ten companies would need to earn](implementation/hurdles.csv) for their shares to appreciate 12% a year through 2030.
 
+[**Note 04 · Who gets to build the discoveries?**](Who_gets_to_build.md) · [Read the PDF](Who_gets_to_build.pdf)
+
+Which discoveries would the labs publish, license or build themselves? This follow-up examines who owns the results, when patents matter and how much faster four outside partners could clear the queue.
+
 ### New research on the compute buildout
 
 [**Note 02 · Could ASI trigger a record compute buildout?**](Compute_after_ASI.md) · [Read the PDF](Compute_after_ASI.pdf) · [Run the calculator](Compute_lab.html) · [13 company tests](compute/supplier_tests.csv)
