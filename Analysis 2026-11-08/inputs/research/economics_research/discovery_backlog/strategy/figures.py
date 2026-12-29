@@ -1,5 +1,5 @@
-"""Rebuild the two illustrative figures with Python 3.10+ and the standard library.
-The CSV contains scenario assumptions in percent. The timing calculation uses
+"""Rebuild the three illustrative figures with Python 3.10+ and the standard library.
+The two CSVs contain scenario assumptions in percent. The timing calculation uses
 a separate hypothetical battery project with its own product launch dates.
 """
 from pathlib import Path
@@ -69,6 +69,38 @@ def portfolio():
     save(fig, 'portfolio_shares.svg')
 
 
+def development_budget():
+    """Illustrative annual expenditure shares, distinct from counts of projects."""
+    with (ROOT / 'development_budget.csv').open(encoding='utf-8-sig', newline='') as f:
+        header, *rows = csv.reader(f)
+    palette = [INK, '#366b8f', TEAL, '#71b7ac', '#badcd5', '#f1c18c']
+    assert len(header) == len(palette)+1
+    assert [int(r[0]) for r in rows] == [1, 3, 5, 10]
+    fig = chart(980, 340, 'Hypothetical shares of annual development spending',
+                'Each bar sums to 100 percent. The first five areas support the lab’s own AI. '
+                'The sixth covers products for other industries. Shares are assumptions.')
+    label(fig, 4, 23, 'Share of the lab’s annual development budget', 22, INK, 600)
+    label(fig, 972, 22, 'Illustrative scenario', 19, GREY, 400, 'end')
+    for i, name in enumerate(header[1:]):
+        x = (4, 320, 632)[i % 3]
+        y = 48 + 34*(i//3)
+        rect(fig, x, y, 23, 20, palette[i])
+        label(fig, x+33, y+17, name, 20, INK, 500)
+    for i, (year, *values) in enumerate(rows):
+        shares = [int(value) for value in values]
+        assert len(shares) == len(palette) and sum(shares) == 100
+        assert min(shares) >= 5, 'A smaller share requires an external label.'
+        x, y = 112, 125+i*55
+        label(fig, 4, y+28, f'Year {year}', 21, INK, 600)
+        for j, pct in enumerate(shares):
+            width = 8.6*pct
+            rect(fig, x, y, width, 43, palette[j])
+            label(fig, x+width/2, y+28, f'{pct}%', 19 if pct < 10 else 20,
+                  'white' if j < 3 else '#102b40', 600, 'middle')
+            x += width
+    save(fig, 'development_budget.svg')
+
+
 # Years to first sale, present value in $bn if first, and chart color.
 OPTIONS = {'License': (.5, 1.5, GOLD), 'Partner': (1.5, 4, TEAL), 'Build': (5, 10, INK)}
 LATE = .2
@@ -134,4 +166,5 @@ def battery():
 
 if __name__ == '__main__':
     portfolio()
+    development_budget()
     battery()

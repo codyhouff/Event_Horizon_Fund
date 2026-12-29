@@ -2,36 +2,37 @@
 
 **The Discovery Backlog in the Age of ASI** · An economics perspective
 
-One sign of progress toward artificial general intelligence (AGI) is that AI now helps build its successors. At Anthropic, [AI agents under human supervision](https://www.anthropic.com/research/ai-changing-ai-research) led less than 1% of AI R&D in February 2026 and about half by November. Since late 2025, [Anthropic’s capabilities index (AECI)](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=8) has risen about 33 points a year, up from 15. Anthropic estimates AI assistance [may now double its pace of progress](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=15).
+One sign of progress toward artificial general intelligence (AGI) is that AI helps build its successors. At Anthropic, [supervised AI agents](https://www.anthropic.com/research/ai-changing-ai-research) led under 1% of AI R&D in February 2026 and about half by November. [Anthropic’s capabilities index (AECI)](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=8) now rises about 33 points a year, up from 15. AI assistance [may have doubled the lab’s pace of progress](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=15).
 
-Mathematicians are reviewing proposed solutions that AI helped produce for [three of the seven Millennium Prize Problems](https://www.claymath.org/news/millennium-prize-problems-update-2/), including the Riemann hypothesis. OpenAI shared its model’s proposed answers to [hundreds of open problems](https://agmai.org/statement-oct6/) and [pledged $5 million](https://openai.com/index/sharing-ai-progress-in-mathematics/) to help mathematicians assess AI results. In biology, Anthropic’s scientists and Claude agents identified [tens of thousands of candidate discoveries](https://www.anthropic.com/conjectures) in two months. Anthropic published several hundred as conjectures and offered up to $100 million in grants to test them. **The labs generating the ideas are helping pay to check them.**
+Mathematicians are reviewing AI-assisted solutions proposed for [three of the seven Millennium Prize Problems](https://www.claymath.org/news/millennium-prize-problems-update-2/), including the Riemann hypothesis. OpenAI [pledged $5 million](https://openai.com/index/sharing-ai-progress-in-mathematics/) to help assess [hundreds of proposed solutions](https://agmai.org/statement-oct6/). In biology, Anthropic scientists and Claude agents identified [tens of thousands of candidate discoveries](https://www.anthropic.com/conjectures) in two months. Anthropic offered up to $100 million to test them.
 
-Could artificial superintelligence (ASI) be just a few years away? Assuming no deliberate slowdown, [Anthropic Institute researchers](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=30) put the median date for reaching AECI 300 at **June 2028**. A lower estimate of recent acceleration shifts it to **March 2029**. [The authors](https://www.anthropic.com/research/acceleration-in-ai-capabilities) think AI at that level could surpass even the best human experts, though the score alone cannot tell us when ASI will arrive.
+Could artificial superintelligence (ASI) be close? Assuming no deliberate slowdown, [Anthropic Institute researchers](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=30) put the median date for AECI 300 at **June 2028**, or **March 2029** with less acceleration. [They think](https://www.anthropic.com/research/acceleration-in-ai-capabilities) AI at that level could surpass leading experts. The score alone cannot establish when ASI will arrive.
 
 > **What does an AI company do with twenty years’ worth of potential discoveries?**
 
-With rivals close behind, **I’d protect the research tools and work with specialists across industries.** I’d secure partners early for testing, validation, manufacturing and deployment.
+With rivals close behind, **I’d give priority to discoveries that improve the lab’s own AI and the infrastructure it runs on.** I’d work with specialists to test, validate, manufacture and deploy much of the rest.
 
-### The seven answers at a glance
+### The eight questions at a glance
 
 | Weight | Research question | My answer |
 | ---: | --- | --- |
-| **25%** | 1. What is the optimal strategy for an AI company possessing decades' worth of potential discoveries, designs and inventions? | Protect shared research tools. Choose partners who can validate, manufacture and deploy products sooner. |
-| **20%** | 2. Who captures the economic value of innovation when scientific ideas become abundant but validation and deployment capacity remain scarce? | Bargaining power follows the best alternative. An irreplaceable factory may keep much of the gain. |
-| **15%** | 3. Under what conditions do AI companies transition from charging others for discoveries to paying others to validate and implement them? | Pay when rights alone cannot secure a critical step and doing it sooner is worth the fee. |
-| **15%** | 4. How does competition between multiple ASI companies change the incentives to commercialize, disclose, withhold or accelerate discoveries? | Sign partners early for easy-to-copy products. Limit what a trial reveals about the underlying process. |
-| **10%** | 5. How quickly do unimplemented discoveries lose economic value through technological obsolescence, independent rediscovery and competition? | Rivals can erase a lead in design while production experience still earns profits. |
-| **10%** | 6. How much of an increase in scientific discovery translates into actual economic productivity and growth, and with what delay? | Follow designs through repeat orders. Adoption, scale and cost savings determine the gain. |
-| **5%** | 7. Under what conditions would investing in additional validation and deployment capacity generate greater economic returns than investing in additional AI capabilities? | Compare the value of better designs with the gain from removing the delay that keeps products out of use. |
+| **20%** | 1. What is the optimal strategy for an AI company possessing decades’ worth of potential discoveries, designs and inventions across multiple industries? | Keep reusable research tools. License or co-develop most products with specialists. |
+| **20%** | 2. When artificial intelligence can accelerate technological progress across nearly every industry, will competing AI companies disproportionately direct their research and investment toward technologies that accelerate the expansion of artificial intelligence itself? | Probably. Better AI, chips and power systems can bring hundreds of other projects forward. |
+| **15%** | 3. How does competition between multiple ASI companies change the incentives to commercialize, disclose, withhold or accelerate discoveries before competitors independently develop them? | Sign partners early for easy-to-copy designs. Guard methods that would help rivals across many products. |
+| **10%** | 4. Will the emergence of artificial superintelligence cause leading AI companies to evolve into vertically integrated industrial conglomerates spanning energy, semiconductor manufacturing, robotics, construction and scientific research? | I expect selective ownership. Labs could operate robotic factories and hire specialists to fabricate chips. |
+| **10%** | 5. Who captures the economic value of innovation when scientific ideas become abundant but validation, manufacturing and deployment capacity remain scarce? | A factory with few substitutes can claim much of the gain when several labs bid for access. |
+| **10%** | 6. Under what conditions do AI companies transition from charging others for discoveries to paying others to validate, manufacture and implement them? | Pay when rights alone cannot secure a critical step and the time saved is worth the fee. |
+| **10%** | 7. How much of an increase in scientific discovery translates into actual economic productivity and growth, and with what delay? | Gains can take years. Measure actual adoption, output and savings after installation and training. |
+| **5%** | 8. Under what conditions would investing in additional validation, manufacturing and deployment capacity generate greater economic returns than investing in additional AI capabilities? | Expand the stage delaying delivery if the gain beats what better AI could deliver for the same cost. |
 | **100%** | **Total** | |
 
-**The backlog** includes each viable project still waiting for testing, validation, production or installation.
+**The backlog** includes viable projects awaiting testing, validation, manufacturing or deployment.
 
 ---
 
-### 1. What is the optimal strategy for an AI company possessing decades' worth of potential discoveries, designs and inventions?
+### 1. What is the optimal strategy for an AI company possessing decades’ worth of potential discoveries, designs and inventions across multiple industries?
 
-**I would plan as if I had just one month before another lab caught up.** I would reserve trials and negotiate options for factory time and installation crews. I would exercise those options only when the design meets performance targets and customers are ready.
+**I’d ask which inventions would let my lab finish other projects sooner.** I’d keep those methods close, license other products and reserve trials, factory time and installation crews early. I’d make large orders conditional on performance and customer demand.
 
 #### What I would keep, share or sell
 
@@ -85,75 +86,68 @@ Counts are rounded. A design that arrives before a rival catches up may still ne
 
 ---
 
-### 2. Who captures the economic value of innovation when scientific ideas become abundant but validation and deployment capacity remain scarce?
+### 2. When artificial intelligence can accelerate technological progress across nearly every industry, will competing AI companies disproportionately direct their research and investment toward technologies that accelerate the expansion of artificial intelligence itself?
 
-**I would look for the party that can walk away most cheaply.** A scarce pilot line can command a high price when several labs need it urgently. If only one lab has workable designs and three factories can run them, the lab may keep most of the gain. A manufacturer expecting a competing offer next month may demand better terms today, even while the first lab is still ahead.
+**I expect a lab facing a close rival to spend a larger share of its early budget on improving AI than the same lab would spend with a secure lead.** A better research agent can improve thousands of designs. A faster way to connect a data center to power can put those agents to work months earlier. Either invention could be worth more to the lab than the royalties it could earn by selling it.
 
-#### What changes the division of the gains?
+#### Which discovery gets the next pilot run?
 
-| Market conditions | Who has leverage? | Evidence I would look for |
-| --- | --- | --- |
-| Several labs can design a similar chip. One plant can make it. | The facility and its skilled team | Higher margins on production runs, competing bids and paid reservations |
-| Several lines can run the process. One lab controls an essential design. | The lab | Higher royalties, narrower licenses and rejected offers from manufacturers |
-| A lab and a plant have each made investments useful only to the other. | Both depend on the contract | Ownership of improvements, exclusivity, termination terms and access to failures |
-| Factories can ship equipment, but few teams can install it. | The integrator with trained crews | Installation premiums and waits between delivery and first use |
-| New plants enter and multiple suppliers offer similar products. | Buyers may capture more | Falling quality-adjusted prices, improved warranties and wider adoption |
+Imagine two inventions competing for one engineering team. A factory retrofit would earn the lab $80 million. A new power system would earn $30 million from outside buyers and might bring the lab’s next computing cluster online three months early. All amounts are hypothetical present values after costs.
 
-[David Teece](https://doi.org/10.1016/0048-7333(86)90027-2) explains how control of manufacturing or distribution can determine who profits from an invention. In a [US study linking patents, firms and workers](https://www.nber.org/papers/w25245), some gains reached employees through higher earnings. I would include engineers and operators in the accounting.
+**The power system wins if earlier access to computing adds more than $50 million in expected profit.** Suppose the chance of saving three months is 50%. If the team misses that deadline, there is no timing benefit.
 
-#### Why take equity instead of a license fee?
+- **With a secure lead**, opening early would save $80 million on rented computing. The power project is worth $30 million + ½ × $80 million = **$70 million**. I’d take the $80 million retrofit.
+- **With a close rival**, opening early also wins a customer contract worth $40 million in profit that the rival would otherwise get. The project is now worth $30 million + ½ × $120 million = **$90 million**. I’d choose power.
 
-Suppose a battery producer offers either $5 million today or a 20% stake in a new venture. Ignoring dilution, further funding and other contract differences, the stake wins if the risk-adjusted present value of all equity exceeds **$25 million**. The lab would ask who controls future improvements and whether the venture must spend money to bring the battery to market. A stake alone cannot guarantee a launch.
+Winning a contract shifts profit between firms. To measure the wider economic gain, I’d ask whether customers receive a better product sooner and how much each supplier spends to deliver it.
 
-#### Follow the money past the test invoice
+#### Would I redesign the most expensive part first?
 
-Suppose an early test lets a lab meet a factory deadline, worth $12 million after allowing for the rights it grants. The facility values those rights at $3 million and incurs $8 million in costs, including work it must turn away. If the lab pays **$7 million** in cash, it keeps **$5 million** and the facility gains **$2 million**. The cash payer earns more in this example.
+Suppose a new data center needs all three items below. Each team can bring its own completion date forward by three months. Only one team can use the prototype facility this quarter.
 
-The parties together gain $7 million relative to their alternatives. A higher fee redistributes that gain. Estimating the public benefit also requires customer gains, lost benefits on displaced projects and real resource costs. Count each cost once.
-
-**My prediction.** Returns to specialized facilities rise when qualified demand outruns entry. If labs buy facilities after the shortage is obvious, the purchase price may already transfer much of the gain to the previous owners.
-
----
-
-### 3. Under what conditions do AI companies transition from charging others for discoveries to paying others to validate and implement them?
-
-**I expect both kinds of deal to coexist.** A lab can pay for independent validation, help a factory retool and fund the first installations while collecting royalties on every unit sold. To see whether the price has changed, hold the work, deadline, data access and commercial rights fixed.
-
-#### What is the most the lab should pay?
-
-Let **B** be the lab’s expected gain before cash relative to its best alternative, after giving up the agreed rights. Let **V** be what the facility expects those rights to earn and **C** its full incremental cost, including displaced work. Measure all three in present value.
-
-- The facility needs at least **C − V** in cash from the lab. The lab can offer at most **B**.
-- If **0 < C − V ≤ B**, the lab must pay for a voluntary deal on those terms. If **C − V > B**, the deal fails.
-- When rights more than cover costs, the facility can pay the inventor. Bargaining determines the price within the feasible range.
-
-In the example in Question 2, the facility needs $5 million and the lab can pay $12 million. A $7 million fee is feasible. If the factory cannot start any sooner, the lab loses the timing benefit. An early failure may still save costly follow-up work.
-
-#### How a rival could reverse the payment
-
-Suppose a facility can earn $3 million from the rights to a design. Hold the agreement and test date fixed. A competing lab now wants the same slot. Turning it away makes the slot more costly to give up.
-
-| Hypothetical case | Facility cost C | Value of rights V | Minimum payment from lab |
+| Item | Planned delivery | After redesign | Time gained at opening |
 | --- | ---: | ---: | ---: |
-| Spare capacity | $2 million | $3 million | −$1 million |
-| Another bidder | $3 million | $3 million | $0 |
-| Valuable competing project | $8 million | $3 million | +$5 million |
+| AI accelerators | Month 9 | Month 6 | None |
+| Racks and cooling | Month 12 | Month 9 | None |
+| Electrical connection | Month 18 | Month 15 | **3 months** |
 
-With spare capacity, the facility could pay up to $1 million for the design and still break even. In the last case the lab must pay at least $5 million to secure the test. The actual deal still depends on bargaining and the lab’s alternatives.
+If opening sooner is the goal, I’d give the slot to the electrical team. A chip redesign could still win if it cuts the cost of every future installation or improves machines already in service. I’d ask for both the savings per site and the earliest date each change would let us run useful work.
 
-#### Who pays after the prototype works?
+[Google’s Brazos cooling system](https://cloud.google.com/blog/topics/systems/brazos-liquid-cooling-system-for-air-cooled-data-centers) illustrates another option. It lets suitable air-cooled sites run liquid-cooled equipment one rack at a time. A lab with power available at an existing site could avoid waiting for a building-wide cooling retrofit.
 
-Suppose independent validation takes four months, but the next factory opening is nine months away. Cutting validation to two months leaves the factory start unchanged. I would pay for an earlier production run if the customer could install the product sooner.
+#### When could competition reverse my prediction?
 
-#### How to tell whether the price really changed
-
-A lab can also reduce its cash payment by granting broader rights. At the same $8 million cost, rights worth $9 million would let the facility pay up to $1 million. The direction of cash flips again even though the value of the displaced test has stayed fixed.
-
-A [study of 858 university licenses](https://www.nber.org/papers/w35515) finds that payment terms and commercial rights vary together. I would track royalties, rights to improvements and access to failed tests alongside the cash price.
+If a rival can copy the process before the first factory opens, the lab may never earn back its investment. I’d expect the strongest shift toward projects the lab can use quickly and keep improving privately.
 
 ---
 
-### 4. How does competition between multiple ASI companies change the incentives to commercialize, disclose, withhold or accelerate discoveries?
+## How much would the lab spend on expanding AI?
+
+Consider each $100 the lab spends on development in a given year. It can improve its own AI, expand the facilities that run it or bring products to market in other industries. **In this example, the share going to other industries rises from 10% to 50%** as the lab clears its most costly bottlenecks.
+
+![Hypothetical shares of the lab’s annual development budget. The five areas supporting its own AI program receive 90%, 85%, 70% and 50% in years 1, 3, 5 and 10. Other industries receive the balance.](strategy/development_budget.svg)
+
+**These [budget shares](strategy/development_budget.csv) are assumptions.** The first five categories cover work aimed at expanding the lab’s own AI. Count a robot assembling the lab’s servers there. Count a robot designed for a customer’s warehouse under other industries. Split shared costs by expected use.
+
+The earlier chart counts designs. This one tracks spending shares. Even a falling share can mean more dollars if the total budget grows. A lab could license thousands of inventions to outside companies while a handful of chip and power projects absorb most of its budget.
+
+### What would show that competition changes priorities?
+
+Give each lab the same initial discoveries, costs and budget. Let the labs decide what to fund. Compare their spending in five settings.
+
+| Competitive setting | What I’d look for |
+| --- | --- |
+| One lab with a durable lead | How much would it reinvest just to make its own research cheaper? |
+| Two labs about three months apart | Does the leader move money into projects that could extend its lead? |
+| Five labs reaching ASI within months | Do they order capacity sooner or abandon projects that rivals can copy? |
+| Widely available advanced models | Does spending shift toward factories and power that rivals cannot replicate quickly? |
+| Several labs sharing scarce infrastructure | Do higher payments buy additional capacity or just move a lab ahead in line? |
+
+**The comparison that matters.** If the lone lab spends 85% on expanding AI and the leader in a two-lab race spends 90%, the estimated shift is five percentage points. A 90% share by itself tells us little about competition. I’d also track when customers in other industries receive their first working products.
+
+---
+
+### 3. How does competition between multiple ASI companies change the incentives to commercialize, disclose, withhold or accelerate discoveries before competitors independently develop them?
 
 **I would move quickly on agreements that keep future choices open.** A competitor can secure the next factory run or the only installation team while my lab is still testing. I would negotiate conditional reservations across the stages that could delay delivery.
 
@@ -175,6 +169,8 @@ A [study of 858 university licenses](https://www.nber.org/papers/w35515) finds t
 #### What would I publish or withhold?
 
 I would publish an interface if adoption increases demand for equipment I own. I would withhold the manufacturing recipe if a demonstration could help a partner compete across multiple products. For a design that rivals could independently reproduce next month, I would favor an early license unless disclosure creates an even larger loss elsewhere.
+
+**How long can I afford to wait?** I’d estimate when rivals can rediscover the design, when they can sell a proven substitute and when a successor will make it obsolete. Those dates can be years apart. The following examples show how they affect the decision to sign.
 
 [Aghion and colleagues](https://www.nber.org/papers/w19987) found that competition increased research investment by closely matched experimental firms and reduced it among laggards. I would test whether closely matched AI labs also sign production agreements sooner when they expect a rival to enter.
 
@@ -214,11 +210,11 @@ This one-round game isolates the incentive to sign. Testing the prediction requi
 
 ---
 
-### 5. How quickly do unimplemented discoveries lose economic value through technological obsolescence, independent rediscovery and competition?
+## How fast does an unused discovery lose value?
 
 **Matching the first lab’s AI capability is only the first step.** A rival still has to prove the design works, manufacture it reliably and get customers to use it. I would license early when those steps are fast. If copying a design takes days but learning to operate a plant takes years, I would invest first in production experience. An unbuilt invention can even gain value while the firm waits for cheaper inputs.
 
-#### Three clocks to measure
+### Three clocks to measure
 
 | What is at risk? | What would I measure? |
 | --- | --- |
@@ -226,7 +222,7 @@ This one-round game isolates the incentive to sign. Testing the prediction requi
 | Private profit | Change in expected discounted earnings if the firm delays a launch, allowing for licensing, imitation and remaining advantages |
 | Technical usefulness | Time until a feasible substitute delivers the same performance at lower cost, including switching costs |
 
-#### How long does a particular design stay exclusive?
+### How long does a particular design stay exclusive?
 
 Start the clock once the rivals have comparable AI. Suppose each independently has a 20% chance per year of rediscovering one particular design, at a constant rate. With *n* rivals, the chance that the idea stays exclusive for *t* years is **0.8 raised to the power (n × t)**.
 
@@ -241,9 +237,37 @@ Start the clock once the rivals have comparable AI. Suppose each independently h
 
 **Why profits can last longer.** Suppose the lab keeps 60% of its annual profit after any rediscovery thanks to manufacturing experience. With three rivals it expects to retain **80.5%** after a year, since 0.512 × 100% + 0.488 × 60% = 80.48%. Rediscovery alone never halves profit in this example. If all rivals rely on one shared breakthrough, adding more of them need not shorten the wait.
 
-#### What does the evidence support?
+### What does the evidence support?
 
 Using revenue data linked to Australian patent applications, [de Rassenfosse and Jaffe](https://doi.org/10.1016/j.euroecorev.2017.11.005) estimate depreciation of **2–7%**. Their study measures the erosion of returns on existing innovations. For untested ASI designs, the 20% assumption above is a sensitivity exercise. I would need dated rival attempts, shelved projects and earnings after entry to estimate how much profit the lab loses by waiting.
+
+---
+
+### 4. Will the emergence of artificial superintelligence cause leading AI companies to evolve into vertically integrated industrial conglomerates spanning energy, semiconductor manufacturing, robotics, construction and scientific research?
+
+**I expect several labs to own parts of their supply chains. I doubt most will run businesses in all five industries.** A lab could design every component of its data centers and still rely on other firms to produce most of them.
+
+#### Which operations would I bring inside the company?
+
+| Industry | My first move | What could justify ownership? |
+| --- | --- | --- |
+| Energy | Secure power at existing sites and finance additional supply in return for delivery commitments. | Repeated delays across several sites make control of generation valuable, provided the grid can deliver the power. |
+| Semiconductor manufacturing | Design chips internally. Reserve fabrication and packaging runs with specialists. | A proprietary packaging process needs constant changes that suppliers cannot accommodate or protect. |
+| Robotics | Operate a pilot line and buy standard machinery. | Each run teaches the lab how to automate the next factory, and suppliers cannot guarantee access to the data. |
+| Construction | Standardize modules and hire local crews to install them. | Enough sites use the same design to keep a dedicated module factory busy year-round. |
+| Scientific research | Own the research software and use independent teams to validate results. | Several programs repeatedly compete for the same instruments, engineers and confidential experiments. |
+
+#### What would make a purchase worthwhile?
+
+Compare ownership with the best supplier contract. Suppose a line costs **$60 million more** to own in present value, including staffing and allowing for resale. Each launch earns an extra $15 million in present value if the lab controls scheduling. Four launches cover the premium. A fifth puts ownership ahead by $15 million. If two of those five would still be delayed by a shortage of parts, ownership loses $15 million.
+
+There is a middle ground. [OpenAI and Foxconn](https://openai.com/index/openai-and-foxconn-collaborate/) announced plans to design several generations of racks together, with Foxconn manufacturing equipment. The initial agreement gave OpenAI an option to buy. It illustrates how a lab can shape the hardware while a supplier operates the factories.
+
+#### How would we know whether a conglomerate had emerged?
+
+I’d record who employs the engineers, decides which orders run first, owns the equipment and absorbs losses when it sits idle. Track those rights across industries over time. A long-term power purchase, a minority stake and a factory the lab operates itself give it different kinds of control. Only the last clearly brings production inside the firm.
+
+**My test for the stronger claim.** I’d count a lab as spanning all five industries if it directly runs an operation in each. A lab that writes software, designs chips and buys electricity from a utility has yet to cross that threshold. I’d report the number of industries separately so partial integration is visible.
 
 ---
 
@@ -269,11 +293,79 @@ Assume the first rival launch has a constant arrival rate. If its mean waiting t
 
 **What could reverse the choice?** At two years, partnership earns about $1.99 billion versus $1.00 billion for building. If either outside deal exposes other products to $1.1 billion in expected losses, building wins even with the same deadline.
 
-The switch points of **0.93 and 3.69 years** depend on the assumed payoffs. This [calculation](strategy/figures.py) holds rival behavior fixed. Question 4 explores what changes when each lab anticipates the other’s choice.
+The switch points of **0.93 and 3.69 years** depend on the assumed payoffs. This [calculation](strategy/figures.py) holds rival behavior fixed. Question 3 explores what changes when each lab anticipates the other’s choice.
 
 ---
 
-### 6. How much of an increase in scientific discovery translates into actual economic productivity and growth, and with what delay?
+### 5. Who captures the economic value of innovation when scientific ideas become abundant but validation, manufacturing and deployment capacity remain scarce?
+
+**I would look for the party that can walk away most cheaply.** A scarce pilot line can command a high price when several labs need it urgently. If only one lab has workable designs and three factories can run them, the lab may keep most of the gain. A manufacturer expecting a competing offer next month may demand better terms today, even while the first lab is still ahead.
+
+#### What changes the division of the gains?
+
+| Market conditions | Who has leverage? | Evidence I would look for |
+| --- | --- | --- |
+| Several labs can design a similar chip. One plant can make it. | The facility and its skilled team | Higher margins on production runs, competing bids and paid reservations |
+| Several lines can run the process. One lab controls an essential design. | The lab | Higher royalties, narrower licenses and rejected offers from manufacturers |
+| A lab and a plant have each made investments useful only to the other. | Both depend on the contract | Ownership of improvements, exclusivity, termination terms and access to failures |
+| Factories can ship equipment, but few teams can install it. | The integrator with trained crews | Installation premiums and waits between delivery and first use |
+| New plants enter and multiple suppliers offer similar products. | Buyers may capture more | Falling quality-adjusted prices, improved warranties and wider adoption |
+
+[David Teece](https://doi.org/10.1016/0048-7333(86)90027-2) explains how control of manufacturing or distribution can determine who profits from an invention. In a [US study linking patents, firms and workers](https://www.nber.org/papers/w25245), some gains reached employees through higher earnings. I would include engineers and operators in the accounting.
+
+#### Why take equity instead of a license fee?
+
+Suppose a battery producer offers either $5 million today or a 20% stake in a new venture. Ignoring dilution, further funding and other contract differences, the stake wins if the risk-adjusted present value of all equity exceeds **$25 million**. The lab would ask who controls future improvements and whether the venture must spend money to bring the battery to market. A stake alone cannot guarantee a launch.
+
+#### Follow the money past the test invoice
+
+Suppose an early test lets a lab meet a factory deadline, worth $12 million after allowing for the rights it grants. The facility values those rights at $3 million and incurs $8 million in costs, including work it must turn away. If the lab pays **$7 million** in cash, it keeps **$5 million** and the facility gains **$2 million**. The cash payer earns more in this example.
+
+The parties together gain $7 million relative to their alternatives. A higher fee redistributes that gain. Estimating the public benefit also requires customer gains, lost benefits on displaced projects and real resource costs. Count each cost once.
+
+**My prediction.** Returns to specialized facilities rise when qualified demand outruns entry. If labs buy facilities after the shortage is obvious, the purchase price may already transfer much of the gain to the previous owners.
+
+---
+
+### 6. Under what conditions do AI companies transition from charging others for discoveries to paying others to validate, manufacture and implement them?
+
+**I expect both kinds of deal to coexist.** A lab can pay for independent validation, help a factory retool and fund the first installations while collecting royalties on every unit sold. To see whether the price has changed, hold the work, deadline, data access and commercial rights fixed.
+
+#### What is the most the lab should pay?
+
+Let **B** be the lab’s expected gain before cash relative to its best alternative, after giving up the agreed rights. Let **V** be what the facility expects those rights to earn and **C** its full incremental cost, including displaced work. Measure all three in present value.
+
+- The facility needs at least **C − V** in cash from the lab. The lab can offer at most **B**.
+- If **0 < C − V ≤ B**, the lab must pay for a voluntary deal on those terms. If **C − V > B**, the deal fails.
+- When rights more than cover costs, the facility can pay the inventor. Bargaining determines the price within the feasible range.
+
+In the example in Question 5, the facility needs $5 million and the lab can pay $12 million. A $7 million fee is feasible. If the factory cannot start any sooner, the lab loses the timing benefit. An early failure may still save costly follow-up work.
+
+#### How a rival could reverse the payment
+
+Suppose a facility can earn $3 million from the rights to a design. Hold the agreement and test date fixed. A competing lab now wants the same slot. Turning it away makes the slot more costly to give up.
+
+| Hypothetical case | Facility cost C | Value of rights V | Minimum payment from lab |
+| --- | ---: | ---: | ---: |
+| Spare capacity | $2 million | $3 million | −$1 million |
+| Another bidder | $3 million | $3 million | $0 |
+| Valuable competing project | $8 million | $3 million | +$5 million |
+
+With spare capacity, the facility could pay up to $1 million for the design and still break even. In the last case the lab must pay at least $5 million to secure the test. The actual deal still depends on bargaining and the lab’s alternatives.
+
+#### Who pays after the prototype works?
+
+Suppose independent validation takes four months, but the next factory opening is nine months away. Cutting validation to two months leaves the factory start unchanged. I would pay for an earlier production run if the customer could install the product sooner.
+
+#### How to tell whether the price really changed
+
+A lab can also reduce its cash payment by granting broader rights. At the same $8 million cost, rights worth $9 million would let the facility pay up to $1 million. The direction of cash flips again even though the value of the displaced test has stayed fixed.
+
+A [study of 858 university licenses](https://www.nber.org/papers/w35515) finds that payment terms and commercial rights vary together. I would track royalties, rights to improvements and access to failed tests alongside the cash price.
+
+---
+
+### 7. How much of an increase in scientific discovery translates into actual economic productivity and growth, and with what delay?
 
 **I would measure when customers put a product to work and what it saves them.** A prototype can pass a laboratory test, fail under operating conditions, or prove too expensive to make. Even a reliable product can sit in a warehouse for months while customers prepare sites and train staff.
 
@@ -297,19 +389,23 @@ Imagine one cohort of industrial equipment designs. Give the lab one year and en
 
 With the same selection quality, pass rates and capacities, a million candidates would still yield **80 deployed designs** in this example. Better designs might deliver greater value per installation even if that count stays fixed. A [study of AI coding tools](https://www.nber.org/papers/w35275) illustrates a similar measurement issue in software, where increases in commits exceeded increases in releases.
 
+#### Would a race to expand AI hold back other industries?
+
+I’d track the date of first use for the same outside projects with and without a close rival. A lab might divert engineering teams to its own data centers this year, then license better automation tools to many factories next year. Measure both the early delay and any later catch-up.
+
 #### From use to productivity
 
-If factories producing 20% of sector output cut labor hours per unit by 10%, equal initial labor intensity implies **2% fewer hours** for the same sector output. That is a one-time gain. Measure equipment, installation and training costs as well. The [Productivity J-Curve](https://www.nber.org/papers/w25148) explains why organizational investment can precede measured gains.
+If factories producing 20% of sector output cut labor hours per unit by 10%, equal initial labor intensity implies **2% fewer hours** for the same sector output. That raises productivity once. Sustained growth requires further improvements. Include equipment, installation and training costs. The [Productivity J-Curve](https://www.nber.org/papers/w25148) explains why organizational investment can precede measured gains.
 
 ---
 
-### 7. Under what conditions would investing in additional validation and deployment capacity generate greater economic returns than investing in additional AI capabilities?
+### 8. Under what conditions would investing in additional validation, manufacturing and deployment capacity generate greater economic returns than investing in additional AI capabilities?
 
-**I would identify the constraint that delays actual use, then check what will become scarce next.** Extra validation capacity helps when promising prototypes wait months for field trials. If validated products are waiting for a factory or a customer site, a faster trial alone may leave the delivery date unchanged.
+**I’d pay to clear a queue when proven designs are waiting and a faster trial, production run or installation would bring sales forward.** If validated products are waiting for a factory or a customer site, a faster trial alone may leave the delivery date unchanged.
 
 #### Where would I spend the next dollar?
 
-Continue the example in Question 6. The lab has 100 validated designs, factories can produce 90 and customers can put 80 into service. Suppose the budget buys 20 extra slots. Each slot covers either a first production batch or a customer installation, at the same cost. Assume equal value per deployed design and enough time to use the added capacity.
+Continue the example in Question 7. The lab has 100 validated designs, factories can produce 90 and customers can put 80 into service. Suppose the budget buys 20 extra slots. Each slot covers either a first production batch or a customer installation, at the same cost. Assume equal value per deployed design and enough time to use the added capacity.
 
 | Use of the budget | Validated | Factory limit | Deployment limit | In use |
 | --- | ---: | ---: | ---: | ---: |
@@ -334,41 +430,42 @@ I would reserve factory time and deployment teams now, with payment conditional 
 
 ## How would we test the company’s strategy?
 
-**Start with the portfolio decision in Question 1.** Measure which route the lab chooses for each design, how long it takes to reach routine use and what the lab earns. Compare those outcomes as the rival’s arrival moves closer.
+**I’d compare labs with the same starting portfolio but different leads over their rivals.** Does the lab move more money into its own AI, chips and infrastructure? Does it start buying suppliers? What happens to the time it takes the first customer outside AI to receive a working product?
 
-[Agrawal, McHale and Oettl](https://doi.org/10.1016/j.respol.2024.104989) model how predictions help scientists prioritize costly tests. I would ask who pays for each subsequent stage and who retains the commercial rights.
+[Agrawal, McHale and Oettl](https://doi.org/10.1016/j.respol.2024.104989) model how predictions help scientists prioritize costly tests. I’d also consider inventions that change how quickly the lab can carry out its next experiment or manufacture its next product.
 
 ### The first study I would run
 
-1. **Give competing teams the same opportunity set.** In independent, paid experimental markets, give the leading team a mix of products and shared research tools. Include costly prerequisites, duplicates and permanent failures. Pay teams on realized portfolio profits.
-2. **Randomize the gap.** Compare rivals reaching ASI after one, two and three months. Also try simultaneous arrival and a year’s lead. Vary how quickly the first lab generates its designs. Keep the illustrative shares hidden. Vary how much a trial reveals and how quickly a rival can reproduce the design and launch.
-3. **Vary capacity at each stage.** Give testing, validation, manufacturing and deployment separate costs, delays and capacity limits. A failed field trial can force a redesign. A factory can reject an order. A customer may need trained installers before using a product.
-4. **Follow every design.** Record contracts, failed attempts, waiting time at each stage, production yield, first use, repeat orders and profit. Compare results by project count and economic value. Measure uncertainty across independent markets.
+1. **Give teams a common starting portfolio.** In independent experimental markets, pay teams based on profits. Include saleable products, research tools, duplicates, prerequisites and failures. Let a better tool reduce future costs only after it works in practice.
+2. **Randomize competition.** Assign each market either one lab throughout or a second lab arriving simultaneously or after one, two, three or twelve months. Hold the project mix fixed. Separately vary how quickly rivals can copy a design, validate it and bring it to market.
+3. **Offer real choices about control.** Let teams rent a line, reserve time, fund an expansion, acquire a supplier or build their own plant. Charge for idle capacity and construction delays. Vary how well contracts protect access to experiments and production data.
+4. **Track money and results separately.** Record annual spending shares, the number of designs in each deal, control of facilities, failures, production yields, first use, repeat orders and profits. Estimate uncertainty across independent markets.
 
 ### Would the choices maximize profit?
 
-Observed behavior tells us what firms choose. To estimate what they should choose, simulate the same portfolios under alternative policies, allowing rivals to respond. Start with two labs, a few projects, a fixed capital budget and repeated opportunities to test, sign or wait. Solve backward from the last period. At each stage compare current cash flows plus the expected discounted value of the remaining opportunities.
+Simulate two labs with limited capital and a few projects. At each date let them fund, license, acquire or wait. Work backward from the final period, including the remaining value of equipment and unfinished projects. Compare immediate income with the expected discounted gains from a better research tool or an earlier opening.
 
-At every decision, check whether one lab could profit by changing course while its rival follows its strategy. Report multiple equilibria where they arise. Then vary construction delays, the resale value of equipment and the risk of losing a process secret. A strategy worth recommending should still earn a premium across plausible assumptions.
+Check whether either lab could earn more by changing course while the other follows its strategy. Report multiple equilibria when they arise. Compare what the model predicts with the teams’ choices. Keep the illustrative chart values hidden from participants.
 
 ### What would change my mind?
 
-I expect more early capacity reservations and less internal development of easy-to-copy products when the lead falls from three months to one. I expect the lab to keep control of technology that improves its entire research program. If the two groups respond equally, the distinction between products and research tools would need rethinking.
+If competition raises the price of electricity and factory time but leaves research effort and usable capacity unchanged, suppliers may be capturing the gains. If contracts give labs the same delivery dates and learning opportunities as ownership, I’d expect few acquisitions.
 
-**A field check.** Link prototype records to validation reports, factory orders and installation logs. A signed license can sit unused. Verify when the customer starts operating the product, then measure output, costs and quality.
+**A field check.** Match prototype records and validation reports to factory orders, installation dates and ownership filings. Measure output, costs and quality after customers start using the product.
 
 ---
 
 ## What I consider the most likely findings of the eventual research paper
 
-These percentages reflect my confidence in each prediction if competing labs reach ASI within a few months of each other. Several predictions could come true together.
+These are my judgments if labs reach ASI within months of each other. Several can come true together.
 
 | Finding | My subjective confidence |
 | --- | ---: |
 | A lab with decades of designs combines internal development, licensing, partnerships, acquisitions and paid implementation. | **95%** |
-| Labs disproportionately retain control of advances that improve their own AI, experimentation and manufacturing. | **90%** |
+| Labs are more likely to keep control of tools that improve their AI, experiments or factories than of individual products. | **90%** |
 | A shorter expected lead makes labs more willing to give up a share of future profits to reach buyers sooner. | **90%** |
 | Labs reserve validation, manufacturing and deployment capacity before most designs are ready. | **85%** |
+| A close rival leads a lab to spend a larger share of its early budget on expanding its own AI than it would with a secure lead. | **80%** |
 | Outside companies develop most commercially promising products beyond the lab’s strategic core. | **80%** |
 | Labs exchange designs and continuing research support for equity, royalties or both. | **80%** |
 | Labs skip intermediate product generations when the successor can be built directly and the skipped trials teach little. | **80%** |
@@ -377,19 +474,17 @@ These percentages reflect my confidence in each prediction if competing labs rea
 | Labs buy operating firms when ownership secures a lasting advantage that contracts cannot protect. | **75%** |
 | A growing backlog prompts investment in validation facilities, factories and deployment teams. | **70%** |
 | Labs release some designs for free when wider adoption increases demand for products they retain. | **70%** |
-| Leading ASI labs eventually become some of the world’s largest diversified industrial companies. | **55%** |
+| Within a decade of ASI, a leading lab runs operations in at least three of the five industries in Question 4. | **55%** |
 
-**Why only 55%?** Rivals can fund a supplier together and leave it independent. Under [ASML’s 2012 agreement](https://www.sec.gov/Archives/edgar/data/937966/000119312512444096/d431549dex991.htm), three competing chipmakers committed €1.38 billion over five years to its research.
+**Why only 55%?** Rivals can share suppliers. Intel, TSMC and Samsung [committed €1.38 billion](https://www.sec.gov/Archives/edgar/data/937966/000119312512444096/d431549dex991.htm) to ASML’s research over five years while ASML stayed independent.
 
 ### What does an AI company actually do with twenty years of discoveries?
 
-**I expect the company to keep a few critical technologies and rely on partners for most products.** I’d license the best battery design and keep the robotic lab that can test materials for batteries, chips and aircraft. That facility could help develop hundreds of products at once.
+**I’d expect the first big investment to go toward expanding the lab’s own AI.** A better training method can improve every research team. If new chips are sitting idle, getting power to the site could do more for the next round of research than designing another chip.
 
-I expect the lab to **sign deals for inventions it hasn’t made yet.** A factory may commit its next year of production before the lab has even chosen a design. The lab could offer a battery producer future designs and engineering support in exchange for equity, trial data and priority on the production line.
+At the same time, I’d offer manufacturers licenses, engineering help and financing for the first production runs. I might even sign deals for inventions the lab hasn’t made yet. A battery producer could give the lab priority on a line and a stake in the venture in exchange for help upgrading the factory today.
 
-Why would the producer sign if a rival might offer better terms next month? The first lab could pay for field validation, factory upgrades and the first installations now while letting the producer work with rivals.
-
-**I expect deals like these to turn the first lab into a major industrial investor.** If a rival later invents a better battery, the first lab could still profit through its stake in the company that makes it.
+**The lab could become a major industrial investor while owning relatively few factories.** I’d buy a facility when the data from each run are valuable and hard to secure by contract. I’d let partners take thousands of other designs to market. The question for the wider economy is how long customers wait while labs compete for the same equipment, power and engineers.
 
 #### Why I’d want to own the autonomous industrial R&D lab
 
@@ -397,15 +492,15 @@ Why would the producer sign if a rival might offer better terms next month? The 
 
 ##### The five research areas I’d prioritize
 
-I’d pursue all five in parallel, ranking them by how much sooner they yield repeatable results. Agents can test AI training methods in software. The other four areas also need physical trials.
+I’d work on all five in parallel. I’d start with software and chips, then ask what keeps better designs from reaching working data centers. The order can change from one site to the next.
 
 | Priority | Why it matters | What teams of AI agents would test |
 | --- | --- | --- |
 | **1. AI R&D and self-improvement** | Stronger agents can choose more informative experiments in every field. | Test new training methods on small models. Compare how often each solves unfamiliar research problems on the same computing budget. |
-| **2. Semiconductor and AI chip development** | More computing power per watt lets more agents work in parallel. | Simulate memory designs and emulate chip logic on programmable hardware. Fabricate the best designs to measure speed and power. |
-| **3. Computing hardware and cooling systems** | Better cooling lets more chips run at full speed. | Have robots build cooling plates and compare temperatures and pump power under the same workload. |
-| **4. Power generation and energy technology** | More reliable power keeps computing capacity available around the clock. | Screen turbine blade coatings on small samples. Send the most durable ones for testing on actual components. |
-| **5. Robotics and automated manufacturing** | Faster assembly shortens the wait for a prototype. | Try different grippers and assembly sequences on parallel workstations. Measure cycle time, damage and defects. |
+| **2. Chip design and manufacturing** | More computing power per watt lets more agents work in parallel. | Simulate memory designs and emulate chip logic. Fabricate promising designs to measure speed, power and yield. |
+| **3. Power and electrical infrastructure** | Earlier connections can bring entire clusters online. | Compare transformer layouts, test power modules under load and measure losses and delivery times. |
+| **4. Data centers, networking and cooling** | Standard modules can shorten construction and installation. | Prototype preassembled racks. Measure data transfer, cooling demand and time from delivery to operation. |
+| **5. Robotics and automated manufacturing** | Faster assembly shortens the wait for prototypes and repeat orders. | Try different grippers and assembly sequences. Measure cycle time, damage and defects. |
 
 **What would change the ranking?** If new chips sat idle for lack of electricity, I’d move power generation up. If setting up each test took longer than running it, I’d put robotics first.
 
@@ -423,17 +518,33 @@ One design keeps the chip cooler but makes the pump work too hard. The agents wi
 
 ## How soon could the discovery backlog matter?
 
-The Anthropic Epoch Capabilities Index (AECI) tracks AI performance across tasks. The four paths cross the chart’s illustrative “ASI” marker at 250 between **October 2027 and November 2028**. On the green path, the climb from 250 to 300 takes just six months.
+**By mid-2027, the backlog could shape investment across several industries.** Suppose an AI lab has a promising cooling plate design but can’t build and validate a prototype before a rival catches up. It might license the design to a manufacturer with spare capacity, even if it would prefer to keep it.
 
-![Four AECI scenarios through 2030. The projected dates for reaching 300 range from January 2028 to June 2030.](../../AECI_data_graph/AECI_100-450_four_forecasts.png)
+### Early signs of a discovery backlog
 
-| AECI score | Rising elasticity | Pooled median | Constant elasticity | Steady 2026 pace |
-| --- | --- | --- | --- | --- |
-| 250 | Oct 2027 | Dec 2027 | Apr 2028 | Nov 2028 |
-| 300 | Jan 2028 | Jun 2028 | Feb 2029 | Jun 2030 |
+[Anthropic](https://www.anthropic.com/conjectures) selected several hundred ideas from tens of thousands of leads in biology and offered up to **$100 million** to test them. [Google DeepMind](https://storage.googleapis.com/deepmind-media/DeepMind.com/Public-Policy/conjecture-machines-ai-agents-and-the-new-validation-bottleneck-in-science/conjecture-machines-ai-agents-and-the-new-validation-bottleneck-in-science.pdf#page=12) opened a lab at the Francis Crick Institute and funds independent experiments. [OpenAI](https://openai.com/index/sharing-ai-progress-in-mathematics/) pledged **$5 million** to help mathematicians study AI results.
 
-**When would competition start?** The chart tracks the leading models. It cannot tell us how quickly a second lab will catch up. If the first lab reached ASI in December 2027, our one-to-three-month assumption would put the next in January–March 2028, with December 2028 as the latest date in our scenarios.
+The funding shows demand for validation. **Are queues growing?** I’d measure the wait from approval to first test before and after labs adopt AI, then compare the change with similar labs that haven’t.
 
-**How to read the dates.** The green line shows the median across [216 reconstructed scenarios](../../AECI_data_graph/AECI_reconstructed_cases.csv) assuming no deliberate slowdown. The fund extrapolated the curves above 300. No AECI score establishes when ASI will arrive.
+### How the pressure could build
 
-*Chart by Event Horizon Fund, 23 December 2026. Based on Jones et al., [Recursive Self-Improvement and the Pace of AI Progress](https://www.anthropic.com/research/working-papers/2026-04), Anthropic Institute Working Paper 2026-04, [Figure 2](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=5) and [p. 30](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=30). [Chart data](../../AECI_data_graph/AECI_crossings.csv).*
+**There’s no known AECI threshold.** I used the [fund’s pooled forecast](../../AECI_data_graph/AECI_2030.html) to put dates to my hypotheses. If 120 designs pass review each month and a lab can prototype only 100, it must defer, outsource or drop 20. A lab with spare capacity could face that choice much later.
+
+| AECI | Approx. timing | What to watch for |
+| --- | --- | --- |
+| 170–190 | Late 2026 | Researchers assess hundreds of AI proposals in math and biology. |
+| 190–210 | Early 2027 | Approved experiments wait longer for specialist facilities. |
+| **210–230** | **Mid-2027** | **Firms across industries delay or license designs they would have built.** |
+| 230–250 | Late 2027 | Rival labs pay for earlier prototype runs or finance new pilot lines. |
+| 250–300 | Dec 2027–Jun 2028 | At current capacity, some labs could need years to test their best ideas. |
+| 300+ | Mid-2028 onward | Manufacturing and deployment could become the main constraints. |
+
+**What does AECI 300 mean?** Anthropic’s researchers use 300 as a reference point for AI that could surpass leading experts. Without a deliberate slowdown, 69% of their 216 baseline scenarios exceed 300 by the end of 2028. The scenarios carry no assigned probabilities.
+
+![Anthropic’s paths to AECI 300. By the end of 2028, 44% of constant-elasticity cases, 94% of rising-elasticity cases and one of three uneven-progress examples reach 300.](../../AECI_data_graph/AECI_anthropic_ranges.png)
+
+*Chart adapted from Jones et al., [Recursive Self-Improvement and the Pace of AI Progress](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=5), Figure 2. See [the pooled median](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=30) and [the limits of predicting economic gains](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=32). [Chart data](../../AECI_data_graph/AECI_anthropic_ranges.csv).*
+
+![Event Horizon Fund’s four AECI paths from 100 to 450 through 2030, with horizontal lines comparing illustrative AI capabilities and workforce scales. Dashed curves above 300 show the fund’s extrapolations.](../../AECI_data_graph/AECI_100-450_four_forecasts.png)
+
+**How to read the horizontal lines.** Event Horizon Fund added the capability and workforce comparisons for context. Labels such as “ASI” at 250 and “Extreme ASI” at 300 are illustrative. The dashed curves above 300 extend beyond [Anthropic’s Figure 2](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=5).
